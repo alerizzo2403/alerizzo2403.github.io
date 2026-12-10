@@ -3,36 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TechPulse | Noticias de Hardware, Software y Criptomonedas</title>
-  <meta name="description" content="Portal diario de tecnología actualizado automáticamente: novedades de hardware, software, inteligencia artificial y criptomonedas." />
-  <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="TechPulse | Hardware, Software y Cripto" />
-  <meta property="og:description" content="Noticias tecnológicas actualizadas todos los días." />
+  <title>TechPulse | Noticias de Tecnología, Hardware, Software, Internet y Criptomonedas</title>
+  <meta name="description" content="Portal diario de noticias tecnológicas actualizado automáticamente: última hora en hardware, software, inteligencia artificial, internet, ciberseguridad y criptomonedas." />
+  <meta name="keywords" content="noticias de tecnologia, hardware, software, internet, criptomonedas, bitcoin, ethereum, inteligencia artificial, ciberseguridad, actualidad tech" />
+  <meta name="author" content="TechPulse" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="bingbot" content="index, follow" />
+  <link rel="canonical" href="https://alerizzo2403.github.io/" />
+  <link rel="alternate" type="application/json" title="TechPulse JSON Feed" href="https://alerizzo2403.github.io/noticias.json" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://alerizzo2403.github.io/sitemap.xml" />
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:locale" content="es_AR" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TechPulse" />
+  <meta property="og:title" content="TechPulse | Noticias de Tecnología, Hardware, Software, Internet y Cripto" />
+  <meta property="og:description" content="Actualidad tecnológica automatizada todos los días: hardware, software, internet y criptomonedas." />
+  <meta property="og:url" content="https://alerizzo2403.github.io/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TechPulse | Tecnología, Software, Internet y Cripto" />
+  <meta name="twitter:description" content="Noticias diarias sobre hardware, software, internet y criptomonedas." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" />
 
   <!-- Datos estructurados SEO (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "NewsMediaOrganization",
-    "name": "TechPulse",
-    "description": "Noticias diarias sobre hardware, software y criptomonedas."
+    "@graph": [
+      {
+        "@type": "NewsMediaOrganization",
+        "@id": "https://alerizzo2403.github.io/#organization",
+        "name": "TechPulse",
+        "url": "https://alerizzo2403.github.io/",
+        "description": "Portal diario de noticias sobre tecnología, hardware, software, internet y criptomonedas."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://alerizzo2403.github.io/#website",
+        "url": "https://alerizzo2403.github.io/",
+        "name": "TechPulse",
+        "inLanguage": "es",
+        "publisher": { "@id": "https://alerizzo2403.github.io/#organization" }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://alerizzo2403.github.io/#webpage",
+        "url": "https://alerizzo2403.github.io/",
+        "name": "TechPulse | Noticias de Tecnología, Hardware, Software, Internet y Criptomonedas",
+        "isPartOf": { "@id": "https://alerizzo2403.github.io/#website" },
+        "about": ["Tecnología", "Hardware", "Software", "Internet", "Criptomonedas"],
+        "inLanguage": "es"
+      }
+    ]
   }
   </script>
+  <script type="application/ld+json" id="dynamic-news-schema">{}</script>
 
   <style>
     :root {
-      --bg-page: #f1f5f9;        /* Gris claro de fondo */
-      --bg-card: #ffffff;        /* Blanco limpio para tarjetas */
-      --bg-soft: #e2e8f0;        /* Gris suave secundario */
-      --blue-deep: #0f3d6e;      /* Azul oscuro institucional */
-      --blue-primary: #1d4ed8;   /* Azul vibrante */
-      --sky-accent: #0ea5e9;     /* Celeste destacado */
-      --sky-light: #e0f2fe;      /* Celeste muy claro */
+      --bg-page: #0b192c;
+      --bg-card: rgba(255, 255, 255, 0.94);
+      --bg-soft: #e2e8f0;
+      --blue-deep: #0f3d6e;
+      --blue-primary: #1d4ed8;
+      --sky-accent: #0ea5e9;
+      --sky-light: #e0f2fe;
       --text-main: #0f172a;
       --text-muted: #475569;
-      --border-color: #cbd5e1;
-      --shadow: 0 4px 14px rgba(15, 61, 110, 0.08);
+      --border-color: rgba(148, 163, 184, 0.45);
+      --shadow: 0 8px 24px rgba(2, 12, 27, 0.16);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -42,24 +85,63 @@
       background-color: var(--bg-page);
       color: var(--text-main);
       line-height: 1.6;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Fondo tecnológico de código blurreado */
+    .code-bg-layer {
+      position: fixed;
+      inset: -24px;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(14, 165, 233, 0.24), transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(29, 78, 216, 0.28), transparent 50%),
+        linear-gradient(160deg, #071324 0%, #0d223d 55%, #09182c 100%);
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .code-bg-stream {
+      position: absolute;
+      inset: 0;
+      padding: 24px;
+      font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
+      font-size: 0.92rem;
+      line-height: 1.75;
+      color: rgba(125, 211, 252, 0.22);
+      white-space: pre-wrap;
+      user-select: none;
+      filter: blur(2.6px);
+      transform: scale(1.04);
+    }
+
+    .code-bg-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: rgba(226, 232, 240, 0.72);
+      backdrop-filter: blur(4px);
+      pointer-events: none;
     }
 
     /* Barra superior de cotizaciones */
     .ticker-bar {
-      background: var(--blue-deep);
+      background: rgba(15, 61, 110, 0.96);
       color: #f8fafc;
       font-size: 0.82rem;
-      padding: 6px 16px;
+      padding: 7px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 10px;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
     }
     .ticker-items { display: flex; gap: 18px; flex-wrap: wrap; }
     .ticker-badge {
-      background: rgba(14, 165, 233, 0.22);
-      border: 1px solid rgba(56, 189, 248, 0.4);
+      background: rgba(14, 165, 233, 0.24);
+      border: 1px solid rgba(56, 189, 248, 0.45);
       padding: 2px 8px;
       border-radius: 999px;
       color: #bae6fd;
@@ -68,10 +150,11 @@
 
     /* Cabecera y Navegación */
     header {
-      background: linear-gradient(135deg, var(--blue-deep) 0%, var(--blue-primary) 60%, var(--sky-accent) 100%);
+      background: linear-gradient(135deg, rgba(15, 61, 110, 0.96) 0%, rgba(29, 78, 216, 0.94) 60%, rgba(14, 165, 233, 0.92) 100%);
       color: #ffffff;
       padding: 22px 16px;
       box-shadow: var(--shadow);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
     }
     .header-inner {
       max-width: 1200px;
@@ -95,6 +178,7 @@
       height: 11px;
       border-radius: 50%;
       background: #38bdf8;
+      box-shadow: 0 0 10px #38bdf8;
     }
     .brand p { font-size: 0.9rem; color: #e0f2fe; }
 
@@ -106,12 +190,12 @@
     .filter-btn {
       background: rgba(255, 255, 255, 0.16);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 8px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 8px 14px;
       border-radius: 8px;
       cursor: pointer;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       transition: all 0.2s;
     }
     .filter-btn:hover, .filter-btn.active {
@@ -129,37 +213,40 @@
     /* Espacios Publicitarios */
     .ad-box {
       background: var(--bg-card);
-      border: 1px dashed var(--sky-accent);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-color);
       border-radius: 10px;
-      padding: 12px;
+      padding: 10px;
       text-align: center;
       margin-bottom: 22px;
       position: relative;
+      box-shadow: var(--shadow);
+      overflow-x: auto;
     }
     .ad-label {
-      display: inline-block;
-      font-size: 0.7rem;
+      display: block;
+      width: fit-content;
+      margin: 0 auto 6px auto;
+      font-size: 0.68rem;
       text-transform: uppercase;
       letter-spacing: 1px;
       color: var(--blue-primary);
       background: var(--sky-light);
       padding: 2px 8px;
       border-radius: 4px;
-      margin-bottom: 6px;
       font-weight: 700;
     }
-    .ad-placeholder {
-      background: linear-gradient(90deg, #f8fafc, #e0f2fe, #f8fafc);
-      color: var(--text-muted);
-      padding: 18px;
-      border-radius: 6px;
-      font-size: 0.88rem;
+    .ad-slot-inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 50px;
     }
 
     /* Layout Grid */
     .main-grid {
       display: grid;
-      grid-template-columns: 1fr 320px;
+      grid-template-columns: 1fr 325px;
       gap: 24px;
     }
     @media (max-width: 900px) {
@@ -169,7 +256,11 @@
     /* Barra de estado de actualización */
     .status-bar {
       background: var(--bg-card);
+      backdrop-filter: blur(8px);
       border-left: 4px solid var(--sky-accent);
+      border-top: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
       padding: 10px 14px;
       border-radius: 8px;
       margin-bottom: 18px;
@@ -191,6 +282,7 @@
     }
     article.card {
       background: var(--bg-card);
+      backdrop-filter: blur(8px);
       border: 1px solid var(--border-color);
       border-radius: 12px;
       overflow: hidden;
@@ -257,6 +349,7 @@
     /* Sidebar */
     aside .widget {
       background: var(--bg-card);
+      backdrop-filter: blur(8px);
       border: 1px solid var(--border-color);
       border-radius: 12px;
       padding: 16px;
@@ -270,20 +363,32 @@
       padding-bottom: 8px;
       margin-bottom: 12px;
     }
-    .metric-row {
+    .topic-links {
       display: flex;
-      justify-content: space-between;
-      padding: 8px 0;
-      border-bottom: 1px solid var(--bg-soft);
-      font-size: 0.9rem;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
     }
-    .metric-row strong { color: var(--blue-primary); }
+    .topic-pill {
+      background: var(--sky-light);
+      color: var(--blue-deep);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+    }
+    .topic-pill:hover {
+      background: var(--sky-accent);
+      color: #ffffff;
+    }
 
-    /* Modal de Anuncio Corto + Lectura de Artículo */
+    /* Modal de Lectura de Artículo */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.75);
+      background: rgba(15, 23, 42, 0.78);
       display: none;
       align-items: center;
       justify-content: center;
@@ -292,50 +397,41 @@
     }
     .modal-backdrop.open { display: flex; }
     .modal-box {
-      background: var(--bg-card);
-      max-width: 640px;
+      background: #ffffff;
+      max-width: 660px;
       width: 100%;
       border-radius: 14px;
       padding: 24px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
       border-top: 5px solid var(--sky-accent);
       max-height: 90vh;
       overflow-y: auto;
     }
-    .interstitial-box {
-      background: linear-gradient(135deg, #f0f9ff, #e2e8f0);
-      border: 2px solid var(--sky-accent);
-      border-radius: 10px;
-      padding: 22px;
-      text-align: center;
-      margin: 14px 0;
-    }
-    .skip-btn {
-      background: var(--blue-deep);
-      color: #fff;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 8px;
-      font-weight: 600;
-      cursor: pointer;
-      margin-top: 12px;
-    }
-    .skip-btn:disabled {
-      background: #94a3b8;
-      cursor: not-allowed;
-    }
 
     footer {
-      background: var(--blue-deep);
+      background: rgba(15, 61, 110, 0.96);
       color: #cbd5e1;
       text-align: center;
       padding: 24px 16px;
       margin-top: 40px;
       font-size: 0.88rem;
+      border-top: 1px solid rgba(56, 189, 248, 0.25);
     }
+    footer a {
+      color: #7dd3fc;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
+
+  <!-- Fondo de código desenfocado -->
+  <div class="code-bg-layer" aria-hidden="true">
+    <div class="code-bg-stream" id="codeBackgroundStream"></div>
+  </div>
+  <div class="code-bg-overlay" aria-hidden="true"></div>
 
   <!-- Barra superior -->
   <div class="ticker-bar">
@@ -344,7 +440,7 @@
       <span><strong>ETH:</strong> $3,410 <span class="ticker-badge">+1.8%</span></span>
       <span><strong>SOL:</strong> $215 <span class="ticker-badge">+4.1%</span></span>
     </div>
-    <div>Edición Automática Diaria • Hardware, Software & Cripto</div>
+    <div>Edición Automática Diaria • Tecnología, Hardware, Software, Internet &amp; Cripto</div>
   </div>
 
   <!-- Cabecera -->
@@ -352,110 +448,181 @@
     <div class="header-inner">
       <div class="brand">
         <h1><span class="dot"></span> TechPulse</h1>
-        <p>Actualidad tecnológica automatizada todos los días</p>
+        <p>Noticias de tecnología, hardware, software, internet y criptomonedas</p>
       </div>
       <nav aria-label="Categorías de noticias">
         <button class="filter-btn active" data-cat="Todas">Todas</button>
         <button class="filter-btn" data-cat="Hardware">Hardware</button>
         <button class="filter-btn" data-cat="Software">Software</button>
+        <button class="filter-btn" data-cat="Internet">Internet</button>
         <button class="filter-btn" data-cat="Cripto">Criptomonedas</button>
       </nav>
     </div>
   </header>
 
   <div class="container">
-    <!-- BANNER SUPERIOR (Pegar aquí el script 728x90 de Adsterra / Monetag / AdSense) -->
+    <!-- BANNER SUPERIOR 728x90 -->
     <div class="ad-box" id="ad-slot-top">
-      <span class="ad-label">Publicidad • Banner Superior 728x90</span>
-      <div class="ad-placeholder">
-        Espacio reservado para tu código de anuncio superior (impresiones CPM).
+      <span class="ad-label">Publicidad</span>
+      <div class="ad-slot-inner">
+        <script>
+          atOptions = {
+            'key' : '63c150e4ba1a98f0c3cda3a3c225a340',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://bauval.org/22/63c150e4ba1a98f0c3cda3a3c225a340"></script>
       </div>
     </div>
 
     <div class="status-bar">
       <span id="last-update-label">Cargando últimas noticias...</span>
-      <span>Fuente: Feed RSS Automático</span>
+      <span>Cobertura: Tecnología • Software • Internet • Cripto</span>
     </div>
 
     <div class="main-grid">
       <main>
-        <section class="news-grid" id="news-container"></section>
+        <section class="news-grid" id="news-container-top" aria-label="Noticias destacadas"></section>
 
-        <!-- ANUNCIO NATIVO INFERIOR -->
-        <div class="ad-box" id="ad-slot-native" style="margin-top: 22px;">
-          <span class="ad-label">Publicidad • Anuncio Nativo</span>
-          <div class="ad-placeholder">
-            Espacio reservado para bloque nativo / recomendado al finalizar el listado.
+        <!-- BANNER INTERMEDIO 320x50 -->
+        <div class="ad-box" id="ad-slot-mid-feed" style="margin-top: 22px;">
+          <span class="ad-label">Publicidad</span>
+          <div class="ad-slot-inner">
+            <script>
+              atOptions = {
+                'key' : '233cadc24cf5d90fff9cf4fe3e97b2bf',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/22/233cadc24cf5d90fff9cf4fe3e97b2bf"></script>
           </div>
+        </div>
+
+        <section class="news-grid" id="news-container-bottom" style="margin-top: 20px;" aria-label="Más noticias tecnológicas"></section>
+
+        <!-- NATIVE BANNER INFERIOR -->
+        <div class="ad-box" id="ad-slot-native" style="margin-top: 22px;">
+          <span class="ad-label">Contenido Patrocinado</span>
+          <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/34d7fdc8c4b9e4582bd6b99e4d58abb9"></script>
+          <div id="container-34d7fdc8c4b9e4582bd6b99e4d58abb9"></div>
         </div>
       </main>
 
       <!-- Barra lateral -->
       <aside>
-        <!-- BANNER LATERAL 300x250 -->
+        <!-- BANNER LATERAL 1: 300x250 -->
         <div class="ad-box" id="ad-slot-sidebar">
-          <span class="ad-label">Publicidad • 300x250</span>
-          <script>
-  atOptions = {
-    'key' : '5f9ce690c443bb54279a1e9371ca7b31',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script data-cfasync="false" src="https://bauval.org/22/5f9ce690c443bb54279a1e9371ca7b31"></script>
+          <span class="ad-label">Publicidad</span>
+          <div class="ad-slot-inner" style="min-height: 250px;">
+            <script>
+              atOptions = {
+                'key' : '5f9ce690c443bb54279a1e9371ca7b31',
+                'format' : 'iframe',
+                'height' : 250,
+                'width' : 300,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/22/5f9ce690c443bb54279a1e9371ca7b31"></script>
+          </div>
         </div>
 
         <div class="widget">
-          <h3>Monitor de Vistas (Demo Local)</h3>
-          <div class="metric-row"><span>Impresiones de Banners:</span> <strong id="stat-banners">0</strong></div>
-          <div class="metric-row"><span>Anuncios Cortos Abiertos:</span> <strong id="stat-interstitials">0</strong></div>
-          <p style="font-size:0.8rem; color:var(--text-muted); margin-top:10px;">
-            Cuando pegues los scripts de Adsterra, Monetag o AdSense en los contenedores marcados, las vistas reales se acreditarán directamente en tu panel de editor.
+          <h3>Temas Indexados</h3>
+          <p style="font-size:0.86rem; color:var(--text-muted);">
+            Filtrá las noticias diarias por vertical tecnológica o explorá nuestro índice estructurado:
           </p>
+          <div class="topic-links">
+            <button class="topic-pill" onclick="seleccionarCategoria('Todas')">#Tecnología</button>
+            <button class="topic-pill" onclick="seleccionarCategoria('Hardware')">#Hardware</button>
+            <button class="topic-pill" onclick="seleccionarCategoria('Software')">#Software</button>
+            <button class="topic-pill" onclick="seleccionarCategoria('Internet')">#Internet</button>
+            <button class="topic-pill" onclick="seleccionarCategoria('Cripto')">#Criptomonedas</button>
+          </div>
+        </div>
+
+        <!-- BANNER LATERAL 2: 160x300 -->
+        <div class="ad-box" id="ad-slot-sidebar-bottom">
+          <span class="ad-label">Publicidad</span>
+          <div class="ad-slot-inner" style="min-height: 300px;">
+            <script>
+              atOptions = {
+                'key' : '0f1fb4b5082b5a63d1401782efba8360',
+                'format' : 'iframe',
+                'height' : 300,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/22/0f1fb4b5082b5a63d1401782efba8360"></script>
+          </div>
         </div>
       </aside>
     </div>
   </div>
 
-  <!-- MODAL DE ANUNCIO CORTO + ARTÍCULO -->
+  <!-- MODAL DE LECTURA DE ARTÍCULO -->
   <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true">
     <div class="modal-box">
-      <!-- Paso 1: Anuncio corto intersticial al abrir la noticia -->
-      <div id="interstitialStep">
-        <span class="ad-label">Anuncio Corto Patrocinado</span>
-        <div class="interstitial-box" id="interstitialAdModal">
-          <h3 style="color:var(--blue-deep); margin-bottom:8px;">Espacio para Anuncio Intersticial / Vignette</h3>
-          <p style="font-size:0.9rem; color:var(--text-muted);">
-            Pegá aquí el script de anuncio corto (Vignette / Interstitial) de tu red publicitaria para monetizar cada apertura de noticia.
-          </p>
-        </div>
-        <div style="text-align:center;">
-          <button class="skip-btn" id="skipAdBtn" disabled>Continuar a la noticia en 4s...</button>
-        </div>
-      </div>
-
-      <!-- Paso 2: Contenido de la noticia -->
-      <div id="articleContentStep" style="display:none;">
-        <span class="cat-tag" id="modalCat">Categoría</span>
-        <h2 id="modalTitle" style="color:var(--blue-deep); margin:10px 0;">Título</h2>
-        <p id="modalMeta" style="font-size:0.82rem; color:var(--text-muted); margin-bottom:14px;"></p>
-        <img id="modalImg" src="" alt="" style="width:100%; max-height:260px; object-fit:cover; border-radius:8px; margin-bottom:14px;" />
-        <p id="modalSummary" style="font-size:1rem; color:var(--text-main); margin-bottom:18px;"></p>
-        <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
-          <a id="modalOriginalLink" href="#" target="_blank" rel="noopener noreferrer" class="read-btn" style="text-decoration:none;">Leer fuente original completa ↗</a>
-          <button class="filter-btn" style="background:var(--bg-soft); color:var(--text-main);" onclick="cerrarModal()">Cerrar</button>
-        </div>
+      <span class="cat-tag" id="modalCat">Categoría</span>
+      <h2 id="modalTitle" style="color:var(--blue-deep); margin:10px 0;">Título</h2>
+      <p id="modalMeta" style="font-size:0.82rem; color:var(--text-muted); margin-bottom:14px;"></p>
+      <img id="modalImg" src="" alt="" style="width:100%; max-height:260px; object-fit:cover; border-radius:8px; margin-bottom:14px;" />
+      <p id="modalSummary" style="font-size:1rem; color:var(--text-main); margin-bottom:18px;"></p>
+      <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+        <a id="modalOriginalLink" href="#" target="_blank" rel="noopener noreferrer" class="read-btn" style="text-decoration:none;">Leer fuente original completa ↗</a>
+        <button class="filter-btn" style="background:var(--bg-soft); color:var(--text-main);" onclick="cerrarModal()">Cerrar</button>
       </div>
     </div>
   </div>
 
   <footer>
     <p>&copy; 2026 TechPulse • Portal Tecnológico Automatizado • Todos los derechos reservados.</p>
+    <p style="margin-top:8px;">
+      <a href="https://alerizzo2403.github.io/">Inicio</a> •
+      <a href="https://alerizzo2403.github.io/noticias.json">Feed JSON</a> •
+      <a href="https://alerizzo2403.github.io/sitemap.xml">Sitemap XML</a>
+    </p>
   </footer>
 
   <script>
+    const SNIPPET_CODIGO = `const pipeline = async (feeds) => {
+  const batch = await Promise.all(feeds.map(f => fetch(f.endpoint, { cache: 'no-store' })));
+  return batch.flatMap(res => res.items).filter(item => item.verified && item.latencyMs < 180);
+};
+
+class KernelTelemetry {
+  constructor(nodeId, arch = 'arm64-2nm') {
+    this.nodeId = nodeId;
+    this.arch = arch;
+    this.hashRate = 0x7f4a9c2e;
+  }
+  tick(cycles = 1024) {
+    const entropy = (this.hashRate ^ (cycles << 3)) >>> 0;
+    return { node: this.nodeId, arch: this.arch, digest: entropy.toString(16) };
+  }
+}
+
+export function verifyBlockProof(merkleRoot, nonce) {
+  const targetPrefix = '0000x';
+  const payload = \`\${merkleRoot}:\${nonce}:\${Date.now().toString(36)}\`;
+  return payload.length > 16 ? targetPrefix + payload.slice(-12) : null;
+}
+
+`;
+
+    function poblarFondoCodigo() {
+      const target = document.getElementById("codeBackgroundStream");
+      if (!target) return;
+      target.textContent = SNIPPET_CODIGO.repeat(18);
+    }
+
     const RESPALDO_NOTICIAS = [
       {
         id: 1,
@@ -463,7 +630,7 @@
         titulo: "Nuevos procesadores de 2nm prometen un salto de 35% en eficiencia energética",
         resumen: "Los fabricantes de semiconductores aceleran la transición hacia nodos de 2 nanómetros con transistores Gate-All-Around para servidores y portátiles de próxima generación.",
         fuente: "TechPulse Archivo",
-        url_original: "#",
+        url_original: "https://alerizzo2403.github.io/",
         imagen: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
         fecha: "Edición inicial"
       },
@@ -473,17 +640,27 @@
         titulo: "El kernel de Linux amplía el soporte nativo en Rust para controladores críticos",
         resumen: "La comunidad de desarrollo integra nuevos módulos escritos en Rust para reducir vulnerabilidades de memoria en subsistemas de red y almacenamiento.",
         fuente: "TechPulse Archivo",
-        url_original: "#",
+        url_original: "https://alerizzo2403.github.io/",
         imagen: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
         fecha: "Edición inicial"
       },
       {
         id: 3,
+        categoria: "Internet",
+        titulo: "Nuevos protocolos de enrutamiento cifrado mejoran la latencia y privacidad en la web",
+        resumen: "Proveedores globales de infraestructura despliegan mejoras en DNS cifrado y transporte QUIC para acelerar la carga de aplicaciones web en redes móviles.",
+        fuente: "TechPulse Archivo",
+        url_original: "https://alerizzo2403.github.io/",
+        imagen: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+        fecha: "Edición inicial"
+      },
+      {
+        id: 4,
         categoria: "Cripto",
         titulo: "Las redes de Capa 2 en Ethereum alcanzan nuevo récord de transacciones diarias",
         resumen: "La reducción de tarifas tras las últimas mejoras de disponibilidad de datos impulsa la adopción de rollups en aplicaciones descentralizadas.",
         fuente: "TechPulse Archivo",
-        url_original: "#",
+        url_original: "https://alerizzo2403.github.io/",
         imagen: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=80",
         fecha: "Edición inicial"
       }
@@ -491,91 +668,100 @@
 
     let todasLasNoticias = [];
     let categoriaActiva = "Todas";
-    let vistasBanners = 3; // 3 espacios visibles al cargar
-    let vistasCortos = 0;
-    let timerInterval = null;
 
-    function actualizarContadores() {
-      document.getElementById("stat-banners").textContent = vistasBanners;
-      document.getElementById("stat-interstitials").textContent = vistasCortos;
+    function actualizarEsquemaDinamico(noticias) {
+      const schemaEl = document.getElementById("dynamic-news-schema");
+      if (!schemaEl || !noticias.length) return;
+      const itemList = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Últimas noticias de tecnología, software, internet y criptomonedas",
+        "itemListElement": noticias.slice(0, 15).map((n, index) => ({
+          "@type": "ListItem",
+          "position": index + 1,
+          "item": {
+            "@type": "NewsArticle",
+            "headline": n.titulo,
+            "description": n.resumen,
+            "articleSection": n.categoria,
+            "image": n.imagen,
+            "url": n.url_original && n.url_original !== "#" ? n.url_original : "https://alerizzo2403.github.io/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "TechPulse"
+            }
+          }
+        }))
+      };
+      schemaEl.textContent = JSON.stringify(itemList);
     }
 
-    function renderizarNoticias() {
-      const contenedor = document.getElementById("news-container");
-      const filtradas = categoriaActiva === "Todas"
-        ? todasLasNoticias
-        : todasLasNoticias.filter(n => n.categoria.toLowerCase() === categoriaActiva.toLowerCase());
-
-      if (!filtradas.length) {
-        contenedor.innerHTML = "<p>No hay noticias disponibles en esta categoría por el momento.</p>";
-        return;
-      }
-
-      contenedor.innerHTML = filtradas.map(noticia => `
+    function plantillaTarjeta(noticia) {
+      return `
         <article class="card">
           <img src="${noticia.imagen}" alt="${noticia.titulo}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'" />
           <div class="card-body">
             <div class="card-meta">
               <span class="cat-tag">${noticia.categoria}</span>
-              <span>${noticia.fecha}</span>
+              <time>${noticia.fecha}</time>
             </div>
             <h2>${noticia.titulo}</h2>
             <p>${noticia.resumen}</p>
-            <button class="read-btn" onclick="abrirNoticiaConAnuncio(${noticia.id})">Leer noticia completa</button>
+            <button class="read-btn" onclick="abrirNoticia(${noticia.id})">Leer noticia completa</button>
           </div>
         </article>
-      `).join("");
+      `;
     }
 
-    function abrirNoticiaConAnuncio(id) {
+    function renderizarNoticias() {
+      const topCont = document.getElementById("news-container-top");
+      const bottomCont = document.getElementById("news-container-bottom");
+      const midBanner = document.getElementById("ad-slot-mid-feed");
+
+      const filtradas = categoriaActiva === "Todas"
+        ? todasLasNoticias
+        : todasLasNoticias.filter(n => n.categoria.toLowerCase() === categoriaActiva.toLowerCase());
+
+      if (!filtradas.length) {
+        topCont.innerHTML = "<p>No hay noticias disponibles en esta categoría por el momento.</p>";
+        bottomCont.innerHTML = "";
+        midBanner.style.display = "none";
+        return;
+      }
+
+      const corte = Math.ceil(filtradas.length / 2);
+      const primeraMitad = filtradas.slice(0, corte);
+      const segundaMitad = filtradas.slice(corte);
+
+      topCont.innerHTML = primeraMitad.map(plantillaTarjeta).join("");
+      bottomCont.innerHTML = segundaMitad.map(plantillaTarjeta).join("");
+      midBanner.style.display = segundaMitad.length ? "block" : "none";
+    }
+
+    function seleccionarCategoria(cat) {
+      categoriaActiva = cat;
+      document.querySelectorAll(".filter-btn[data-cat]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat.toLowerCase() === cat.toLowerCase());
+      });
+      renderizarNoticias();
+    }
+
+    function abrirNoticia(id) {
       const noticia = todasLasNoticias.find(n => n.id === id);
       if (!noticia) return;
 
-      vistasCortos++;
-      actualizarContadores();
-
-      // Preparar contenido del artículo
       document.getElementById("modalCat").textContent = noticia.categoria;
       document.getElementById("modalTitle").textContent = noticia.titulo;
       document.getElementById("modalMeta").textContent = `Publicado: ${noticia.fecha} • Fuente: ${noticia.fuente}`;
       document.getElementById("modalImg").src = noticia.imagen;
+      document.getElementById("modalImg").alt = noticia.titulo;
       document.getElementById("modalSummary").textContent = noticia.resumen;
       document.getElementById("modalOriginalLink").href = noticia.url_original;
 
-      // Mostrar primero el anuncio corto con cuenta regresiva
-      const modal = document.getElementById("articleModal");
-      const stepAd = document.getElementById("interstitialStep");
-      const stepArticle = document.getElementById("articleContentStep");
-      const skipBtn = document.getElementById("skipAdBtn");
-
-      stepAd.style.display = "block";
-      stepArticle.style.display = "none";
-      modal.classList.add("open");
-
-      let segundos = 4;
-      skipBtn.disabled = true;
-      skipBtn.textContent = `Continuar a la noticia en ${segundos}s...`;
-
-      clearInterval(timerInterval);
-      timerInterval = setInterval(() => {
-        segundos--;
-        if (segundos > 0) {
-          skipBtn.textContent = `Continuar a la noticia en ${segundos}s...`;
-        } else {
-          clearInterval(timerInterval);
-          skipBtn.disabled = false;
-          skipBtn.textContent = "Ver noticia ahora →";
-        }
-      }, 1000);
-
-      skipBtn.onclick = () => {
-        stepAd.style.display = "none";
-        stepArticle.style.display = "block";
-      };
+      document.getElementById("articleModal").classList.add("open");
     }
 
     function cerrarModal() {
-      clearInterval(timerInterval);
       document.getElementById("articleModal").classList.remove("open");
     }
 
@@ -589,22 +775,26 @@
         label.textContent = `Última actualización automática: ${data.ultima_actualizacion}`;
       } catch (e) {
         todasLasNoticias = RESPALDO_NOTICIAS;
-        label.textContent = "Modo inicial activo (ejecutá el workflow en GitHub Actions para cargar el feed diario)";
+        label.textContent = "Edición tecnológica activa";
       }
-      actualizarContadores();
+      actualizarEsquemaDinamico(todasLasNoticias);
       renderizarNoticias();
     }
 
     document.querySelectorAll(".filter-btn[data-cat]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn[data-cat]").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        categoriaActiva = btn.dataset.cat;
-        renderizarNoticias();
-      });
+      btn.addEventListener("click", () => seleccionarCategoria(btn.dataset.cat));
     });
 
-    document.addEventListener("DOMContentLoaded", cargarNoticias);
+    document.addEventListener("DOMContentLoaded", () => {
+      poblarFondoCodigo();
+      cargarNoticias();
+    });
   </script>
+
+  <!-- Popunder automático -->
+  <script data-cfasync="false" src="https://abscloud.org/1/1d59d0111d833a25ca701d2d15c3fb80"></script>
+
+  <!-- Social Bar automática -->
+  <script data-cfasync="false" src="https://bauval.org/14/6d58112dede817e0a802db0c500a4969"></script>
 </body>
 </html>
