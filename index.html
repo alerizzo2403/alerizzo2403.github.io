@@ -3,30 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TechPulse | Noticias de Tecnología, IA y Ciberseguridad</title>
-  <meta name="description" content="Portal dinámico y fácil de usar con noticias de tecnología, IA y ciberseguridad. Leé notas completas, buscá por tema y navegá sin pop-ups invasivos." />
+  <title>TechPulse | Noticias, Ciencia, Cripto y Juegos</title>
+  <meta name="description" content="Portal tecnológico con noticias actualizadas sobre avances tecnológicos, biotecnología, criptomonedas, nuevo software, datos curiosos y novedades de juegos con reseñas y guías." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://alerizzo2403.github.io/" />
   <meta name="google-site-verification" content="LG-QbHUUF62hqaNE5S1v8Gi50l9lrwJre0Kd5YDwDnI" />
 
-  <!-- Seguridad: Política de Referrer y CSP compatible con HTTPS y Adsterra -->
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self' https://alerizzo2403.github.io; script-src 'self' 'unsafe-inline' https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://*.unsplash.com https:; frame-src https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com; connect-src 'self' https://alerizzo2403.github.io;" />
 
-  <!-- Open Graph -->
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="TechPulse" />
-  <meta property="og:title" content="TechPulse | Noticias de Tecnología, IA y Ciberseguridad" />
-  <meta property="og:description" content="Noticias completas en modal interactivo, buscador en vivo y filtros rápidos." />
+  <meta property="og:title" content="TechPulse | Noticias, Ciencia, Cripto y Juegos" />
+  <meta property="og:description" content="Noticias frescas cada 2 horas, buscador en vivo, categorías laterales y reseñas de juegos." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://alerizzo2403.github.io/" />
   <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" />
 
-  <!-- Datos estructurados base para SEO -->
   <script type="application/ld+json" id="org-jsonld">
   {
     "@context": "https://schema.org",
-    "@type": "NewsMediaOrganization",
+    "@type": "WebSite",
     "name": "TechPulse",
     "url": "https://alerizzo2403.github.io/",
     "inLanguage": "es"
@@ -36,170 +33,179 @@
   <style>
     :root {
       --bg: #0b0f17;
-      --surface: #131a26;
-      --surface-2: #192232;
-      --border: #243044;
-      --text: #e6edf7;
+      --surface: #121926;
+      --surface-2: #182234;
+      --border: #24324a;
+      --text: #e8eef7;
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-2: #818cf8;
       --ok: #4ade80;
-      --warn: #fbbf24;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.6;
       min-height: 100vh;
     }
 
     header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
       background: rgba(11, 15, 23, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 30;
     }
 
-    .nav-container {
-      max-width: 1160px;
+    .topbar {
+      max-width: 1320px;
       margin: 0 auto;
-      padding: 0.95rem 1.25rem;
+      padding: 0.85rem 1.25rem;
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-
-    .brand-group {
-      display: flex;
-      align-items: center;
-      gap: 0.7rem;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-size: 1.45rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .brand span { color: var(--accent); }
-
-    .security-badge {
-      font-size: 0.75rem;
-      color: var(--ok);
-      background: rgba(74, 222, 128, 0.1);
-      border: 1px solid rgba(74, 222, 128, 0.25);
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-      font-weight: 600;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-    }
-
-    .meta-status {
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .refresh-btn {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 0.38rem 0.75rem;
-      border-radius: 8px;
-      font-size: 0.8rem;
-      cursor: pointer;
-      transition: border-color 0.2s, transform 0.15s;
-    }
-
-    .refresh-btn:hover {
-      border-color: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    .container {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 1.5rem 1.25rem 3rem;
-    }
-
-    .hero-box {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.10), rgba(129, 140, 248, 0.08));
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.35rem 1.5rem;
-      margin-bottom: 1.35rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
       gap: 1rem;
       flex-wrap: wrap;
     }
 
-    .hero-title {
-      font-size: 1.6rem;
-      line-height: 1.25;
-      margin-bottom: 0.3rem;
+    .brand {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.4px;
     }
 
-    .hero-subtitle {
+    .brand span { color: var(--accent); }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      background: transparent;
       color: var(--muted);
-      font-size: 0.94rem;
-    }
-
-    .surprise-btn {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #06101c;
-      border: none;
-      padding: 0.65rem 1.1rem;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.88rem;
+      border: 1px solid transparent;
+      padding: 0.4rem 0.7rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
       cursor: pointer;
-      transition: opacity 0.2s, transform 0.15s;
+      transition: all 0.18s;
     }
 
-    .surprise-btn:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
+    .nav-btn:hover, .nav-btn.active {
+      color: var(--text);
+      background: var(--surface-2);
+      border-color: var(--border);
     }
 
-    /* 3 Bloques estáticos de Adsterra */
-    .ad-container {
-      margin: 1.3rem auto;
-      padding: 0.65rem;
-      background: rgba(19, 26, 38, 0.75);
+    .nav-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .pill-live {
+      color: var(--ok);
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.25);
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .btn-action {
+      background: var(--surface-2);
+      color: var(--text);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      text-align: center;
+      padding: 0.42rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .btn-action:hover { border-color: var(--accent); }
+
+    .layout {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      display: grid;
+      grid-template-columns: 344px minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+      position: sticky;
+      top: 4.75rem;
+    }
+
+    .sidebar-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+      font-weight: 700;
+    }
+
+    .side-list {
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
+      gap: 0.35rem;
+      margin-bottom: 1.1rem;
     }
 
-    .ad-label {
-      font-size: 0.68rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 0.4rem;
+    .side-btn {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      color: var(--text);
+      border: 1px solid transparent;
+      padding: 0.5rem 0.7rem;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .side-btn:hover, .side-btn.active {
+      background: var(--surface-2);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .ad-slot {
+      margin: 1rem auto;
+      padding: 0.55rem;
+      background: rgba(18, 25, 38, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
     }
 
     .ad-frame {
@@ -208,47 +214,38 @@
       max-width: 100%;
     }
 
-    /* Barra de búsqueda y filtros */
-    .toolbar {
+    .hero {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.11), rgba(129, 140, 248, 0.09));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.25rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 0.85rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.4rem;
-    }
-
-    .filters {
-      display: flex;
-      gap: 0.45rem;
+      gap: 1rem;
       flex-wrap: wrap;
     }
 
-    .filter-btn {
-      background: var(--surface);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
+    .hero h1 { font-size: 1.55rem; line-height: 1.25; margin-bottom: 0.25rem; }
+    .hero p { color: var(--muted); font-size: 0.92rem; }
 
-    .filter-btn.active, .filter-btn:hover {
-      background: var(--accent);
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
       color: #06101c;
-      border-color: var(--accent);
+      border: none;
+      padding: 0.6rem 1.05rem;
+      border-radius: 10px;
       font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
     }
 
-    .search-wrap {
+    .search-bar {
       display: flex;
+      gap: 0.65rem;
       align-items: center;
-      gap: 0.5rem;
-      flex: 1;
-      min-width: 240px;
-      max-width: 360px;
+      margin-bottom: 1rem;
     }
 
     .search-input {
@@ -257,38 +254,23 @@
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 0.5rem 0.85rem;
-      font-size: 0.9rem;
+      padding: 0.55rem 0.9rem;
+      font-size: 0.92rem;
       outline: none;
     }
 
-    .search-input:focus {
-      border-color: var(--accent);
-    }
+    .search-input:focus { border-color: var(--accent); }
 
-    .results-count {
+    .status-line {
       font-size: 0.84rem;
       color: var(--muted);
       margin-bottom: 0.9rem;
     }
 
-    .status-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.1rem 1.25rem;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .status-box strong {
-      color: var(--warn);
-    }
-
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
-      gap: 1.35rem;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.2rem;
     }
 
     .card {
@@ -298,99 +280,94 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      transition: transform 0.18s, border-color 0.18s;
     }
 
     .card:hover {
-      transform: translateY(-4px);
+      transform: translateY(-3px);
       border-color: var(--accent);
-      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
     }
 
     .card-img {
       width: 100%;
-      height: 180px;
+      height: 170px;
       object-fit: cover;
-      background: #1e293b;
+      background: var(--surface-2);
       cursor: pointer;
     }
 
     .card-body {
-      padding: 1.15rem;
+      padding: 1.05rem;
       display: flex;
       flex-direction: column;
       flex: 1;
     }
 
-    .card-meta {
+    .card-top {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      gap: 0.5rem;
       font-size: 0.76rem;
       color: var(--accent);
-      margin-bottom: 0.5rem;
       font-weight: 700;
+      margin-bottom: 0.45rem;
+      gap: 0.5rem;
     }
 
-    .read-time {
-      color: var(--muted);
-      font-weight: 500;
-    }
+    .card-date { color: var(--muted); font-weight: 500; }
 
     .card-title {
-      font-size: 1.12rem;
+      font-size: 1.08rem;
       font-weight: 700;
-      margin-bottom: 0.55rem;
-      color: var(--text);
+      margin-bottom: 0.5rem;
       cursor: pointer;
     }
 
-    .card-title:hover {
-      color: var(--accent);
-    }
+    .card-title:hover { color: var(--accent); }
 
-    .card-excerpt {
-      font-size: 0.92rem;
+    .card-summary {
+      font-size: 0.9rem;
       color: var(--muted);
-      margin-bottom: 1.1rem;
+      margin-bottom: 1rem;
       flex: 1;
     }
 
-    .card-footer {
+    .card-actions {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
     }
 
-    .read-more-btn {
+    .btn-read {
       background: var(--accent);
       color: #06101c;
       border: none;
-      padding: 0.5rem 1rem;
-      border-radius: 9px;
-      font-size: 0.88rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
       font-weight: 700;
       cursor: pointer;
-      transition: opacity 0.2s;
     }
 
-    .read-more-btn:hover {
-      opacity: 0.9;
+    .btn-save {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.42rem 0.7rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      cursor: pointer;
     }
 
-    .source-tag {
-      font-size: 0.78rem;
-      color: var(--muted);
+    .btn-save.saved {
+      border-color: var(--ok);
+      color: var(--ok);
     }
 
-    /* Modal de lectura completa y cómoda */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       background: rgba(5, 8, 15, 0.88);
-      backdrop-filter: blur(5px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -400,107 +377,39 @@
 
     .modal-backdrop.open { display: flex; }
 
-    .modal-content {
+    .modal-box {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
-      max-width: 780px;
+      max-width: 760px;
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
-      padding: 1.5rem;
-      position: relative;
+      padding: 1.4rem;
     }
 
-    .reading-progress-bar {
-      position: sticky;
-      top: -1.5rem;
-      margin: -1.5rem -1.5rem 1rem;
-      height: 4px;
-      background: rgba(148, 163, 184, 0.15);
-      z-index: 10;
-    }
-
-    .reading-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2));
-      transition: width 0.12s linear;
-    }
-
-    .modal-topbar {
+    .modal-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.85rem;
     }
 
-    .font-controls {
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-
-    .mini-btn {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.35rem 0.65rem;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .mini-btn:hover {
-      border-color: var(--accent);
-    }
-
-    .modal-close {
-      background: #1e293b;
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.38rem 0.8rem;
-      cursor: pointer;
-      font-weight: 700;
-    }
-
-    .modal-source {
-      font-size: 0.84rem;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-      font-weight: 600;
-    }
-
-    .modal-title {
-      font-size: 1.5rem;
-      line-height: 1.3;
-      margin-bottom: 0.75rem;
-    }
+    .modal-title { font-size: 1.45rem; line-height: 1.3; margin-bottom: 0.75rem; }
+    .modal-meta { font-size: 0.84rem; color: var(--accent); margin-bottom: 0.4rem; font-weight: 600; }
 
     .modal-img {
       width: 100%;
-      max-height: 330px;
+      max-height: 320px;
       object-fit: cover;
       border-radius: 12px;
-      margin-bottom: 1.1rem;
+      margin-bottom: 1rem;
     }
 
-    .modal-body-text {
-      color: var(--text);
-      font-size: 1.03rem;
-      line-height: 1.75;
-      margin-bottom: 1.5rem;
-    }
+    .modal-content p { margin-bottom: 0.9rem; line-height: 1.72; }
 
-    .modal-body-text p {
-      margin-bottom: 0.95rem;
-    }
-
-    .modal-actions {
+    .modal-foot {
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -510,182 +419,186 @@
       border-top: 1px solid var(--border);
     }
 
-    .nav-story-group {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-    }
-
-    .original-link {
-      display: inline-block;
+    .source-link {
       background: var(--accent);
       color: #06101c;
       text-decoration: none;
-      padding: 0.55rem 1.05rem;
-      border-radius: 9px;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     .toast {
       position: fixed;
-      bottom: 1.25rem;
-      right: 1.25rem;
+      bottom: 1rem;
+      right: 1rem;
       background: var(--surface-2);
       color: var(--text);
       border: 1px solid var(--accent);
-      padding: 0.65rem 1rem;
+      padding: 0.6rem 0.95rem;
       border-radius: 10px;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       opacity: 0;
       pointer-events: none;
-      transform: translateY(8px);
-      transition: opacity 0.2s, transform 0.2s;
+      transition: opacity 0.2s;
       z-index: 80;
     }
 
-    .toast.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .toast.show { opacity: 1; }
 
     footer {
       border-top: 1px solid var(--border);
-      padding: 1.5rem;
+      padding: 1.4rem;
       text-align: center;
       color: var(--muted);
       font-size: 0.85rem;
     }
 
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-      margin: 0 0.5rem;
+    footer a { color: var(--accent); text-decoration: none; margin: 0 0.5rem; }
+
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
     }
   </style>
 </head>
 <body>
-
   <header>
-    <div class="nav-container">
-      <div class="brand-group">
-        <a href="https://alerizzo2403.github.io/" class="brand">Tech<span>Pulse</span></a>
-        <span class="security-badge">HTTPS Seguro</span>
-      </div>
-      <div class="header-actions">
-        <span class="meta-status" id="last-updated">Cargando noticias...</span>
-        <button class="refresh-btn" id="refresh-btn" title="Recargar noticias">↻ Actualizar</button>
+    <div class="topbar">
+      <a href="https://alerizzo2403.github.io/" class="brand">Tech<span>Pulse</span></a>
+
+      <nav class="main-nav" aria-label="Menú principal" id="top-nav">
+        <button class="nav-btn active" data-cat="Todas" type="button">Inicio</button>
+        <button class="nav-btn" data-cat="Avances Tecnológicos" type="button">Avances</button>
+        <button class="nav-btn" data-cat="Biotecnología" type="button">Biotecnología</button>
+        <button class="nav-btn" data-cat="Criptomonedas" type="button">Cripto</button>
+        <button class="nav-btn" data-cat="Nuevo Software" type="button">Software</button>
+        <button class="nav-btn" data-cat="Nueva Tecnología" type="button">Nueva Tech</button>
+        <button class="nav-btn" data-cat="Datos Curiosos" type="button">Curiosidades</button>
+        <button class="nav-btn" data-cat="Juegos y Reseñas" type="button">Juegos</button>
+      </nav>
+
+      <div class="header-meta">
+        <span class="pill-live">Auto 2h</span>
+        <span id="last-update">Cargando...</span>
+        <button class="btn-action" id="btn-refresh" type="button">Actualizar</button>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <div class="hero-box">
-      <div>
-        <h1 class="hero-title">Noticias de Tecnología, IA y Ciberseguridad</h1>
-        <p class="hero-subtitle">Leé notas enteras en el lector interactivo, filtrá por tema o descubrí una nota al azar sin pop-ups invasivos.</p>
-      </div>
-      <button class="surprise-btn" id="random-btn">✦ Sorprendeme con una nota</button>
-    </div>
-
-    <!-- ANUNCIO ADSTERRA 1 (Superior - Banner 300x250) -->
-    <div class="ad-container" id="ad-top">
-      <span class="ad-label">Publicidad • Adsterra (300x250)</span>
-      <iframe
-        class="ad-frame"
-        width="300"
-        height="250"
-        scrolling="no"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
-        srcdoc='<!DOCTYPE html><html><body style="margin:0;padding:0;background:transparent;overflow:hidden;"><script>atOptions={"key":"5f9ce690c443bb54279a1e9371ca7b31","format":"iframe","height":250,"width":300,"params":{}};</script><script data-cfasync="false" src="https://bauval.org/22/5f9ce690c443bb54279a1e9371ca7b31"></script></body></html>'
-      ></iframe>
-    </div>
-
-    <div class="toolbar">
-      <div class="filters" id="category-filters">
-        <button class="filter-btn active" data-cat="Todas">Todas</button>
-        <button class="filter-btn" data-cat="IA">IA</button>
-        <button class="filter-btn" data-cat="Tecnología">Tecnología</button>
-        <button class="filter-btn" data-cat="Ciberseguridad">Ciberseguridad</button>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Categorías y secciones">
+      <div class="sidebar-title">Categorías</div>
+      <div class="side-list" id="side-categories">
+        <button class="side-btn active" data-cat="Todas" type="button">Todas las notas</button>
+        <button class="side-btn" data-cat="Avances Tecnológicos" type="button">Avances tecnológicos</button>
+        <button class="side-btn" data-cat="Biotecnología" type="button">Biotecnología</button>
+        <button class="side-btn" data-cat="Criptomonedas" type="button">Criptomonedas</button>
+        <button class="side-btn" data-cat="Nuevo Software" type="button">Nuevo software</button>
+        <button class="side-btn" data-cat="Nueva Tecnología" type="button">Nueva tecnología</button>
+        <button class="side-btn" data-cat="Datos Curiosos" type="button">Datos curiosos</button>
+        <button class="side-btn" data-cat="Juegos y Reseñas" type="button">Juegos, reseñas y guías</button>
       </div>
 
-      <div class="search-wrap">
+      <div class="sidebar-title">Tu lectura</div>
+      <div class="side-list">
+        <button class="side-btn" id="btn-filter-saved" type="button">Guardadas</button>
+        <button class="side-btn" id="btn-clear-filters" type="button">Limpiar filtros</button>
+      </div>
+
+      <!-- Espacio lateral (320x500) -->
+      <div class="ad-slot">
+        <iframe
+          class="ad-frame"
+          width="320"
+          height="500"
+          scrolling="no"
+          sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+          srcdoc='<!DOCTYPE html><html><body style="margin:0;padding:0;background:transparent;overflow:hidden;"><script>atOptions={"key":"63c150e4ba1a98f0c3cda3a3c225a340","format":"iframe","height":500,"width":320,"params":{}};</script><script data-cfasync="false" src="https://bauval.org/22/63c150e4ba1a98f0c3cda3a3c225a340"></script></body></html>'
+        ></iframe>
+      </div>
+    </aside>
+
+    <main>
+      <div class="hero">
+        <div>
+          <h1 id="section-heading">Últimas novedades en tecnología, ciencia y juegos</h1>
+          <p>Actualización automática cada 2 horas, reseñas y técnicas para ganar o superar juegos, más buscador interactivo.</p>
+        </div>
+        <button class="btn-primary" id="btn-random" type="button">Nota aleatoria</button>
+      </div>
+
+      <!-- Espacio superior del feed (320x50) -->
+      <div class="ad-slot">
+        <iframe
+          class="ad-frame"
+          width="320"
+          height="50"
+          scrolling="no"
+          sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+          srcdoc='<!DOCTYPE html><html><body style="margin:0;padding:0;background:transparent;overflow:hidden;"><script>atOptions={"key":"233cadc24cf5d90fff9cf4fe3e97b2bf","format":"iframe","height":50,"width":320,"params":{}};</script><script data-cfasync="false" src="https://bauval.org/22/233cadc24cf5d90fff9cf4fe3e97b2bf"></script></body></html>'
+        ></iframe>
+      </div>
+
+      <div class="search-bar">
         <input
           type="search"
           class="search-input"
           id="search-input"
-          placeholder="Buscar por palabra clave, tema o medio..."
-          aria-label="Buscar noticias"
+          placeholder="Buscar noticias, juegos, reseñas, estrategias o temas..."
+          aria-label="Buscar en el sitio"
         />
       </div>
-    </div>
 
-    <div class="results-count" id="results-count"></div>
-    <section class="grid" id="news-grid" aria-live="polite"></section>
+      <div class="status-line" id="results-info"></div>
+      <section class="grid" id="articles-grid" aria-live="polite"></section>
 
-    <!-- ANUNCIO ADSTERRA 2 (Intermedio - Banner 320x50) -->
-    <div class="ad-container" id="ad-middle">
-      <span class="ad-label">Publicidad • Adsterra (320x50)</span>
-      <iframe
-        class="ad-frame"
-        width="320"
-        height="50"
-        scrolling="no"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
-        srcdoc='<!DOCTYPE html><html><body style="margin:0;padding:0;background:transparent;overflow:hidden;"><script>atOptions={"key":"233cadc24cf5d90fff9cf4fe3e97b2bf","format":"iframe","height":50,"width":320,"params":{}};</script><script data-cfasync="false" src="https://bauval.org/22/233cadc24cf5d90fff9cf4fe3e97b2bf"></script></body></html>'
-      ></iframe>
-    </div>
-
-    <!-- ANUNCIO ADSTERRA 3 (Inferior - Banner 160x300) -->
-    <div class="ad-container" id="ad-bottom">
-      <span class="ad-label">Publicidad • Adsterra (160x300)</span>
-      <iframe
-        class="ad-frame"
-        width="160"
-        height="300"
-        scrolling="no"
-        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
-        srcdoc='<!DOCTYPE html><html><body style="margin:0;padding:0;background:transparent;overflow:hidden;"><script>atOptions={"key":"0f1fb4b5082b5a63d1401782efba8360","format":"iframe","height":300,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bauval.org/22/0f1fb4b5082b5a63d1401782efba8360"></script></body></html>'
-      ></iframe>
-    </div>
-  </main>
-
-  <!-- Lector completo de noticias -->
-  <div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-content" id="modal-scroll-box">
-      <div class="reading-progress-bar">
-        <div class="reading-progress-fill" id="reading-progress"></div>
+      <!-- Espacio inferior del feed (160x300) -->
+      <div class="ad-slot">
+        <iframe
+          class="ad-frame"
+          width="160"
+          height="300"
+          scrolling="no"
+          sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+          srcdoc='<!DOCTYPE html><html><body style="margin:0;padding:0;background:transparent;overflow:hidden;"><script>atOptions={"key":"0f1fb4b5082b5a63d1401782efba8360","format":"iframe","height":300,"width":160,"params":{}};</script><script data-cfasync="false" src="https://bauval.org/22/0f1fb4b5082b5a63d1401782efba8360"></script></body></html>'
+        ></iframe>
       </div>
+    </main>
+  </div>
 
-      <div class="modal-topbar">
-        <div class="font-controls">
-          <button class="mini-btn" id="font-dec" title="Reducir tamaño de letra">A-</button>
-          <button class="mini-btn" id="font-inc" title="Aumentar tamaño de letra">A+</button>
-          <button class="mini-btn" id="copy-link-btn" title="Copiar enlace de la nota">Copiar enlace</button>
+  <div class="modal-backdrop" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div style="display:flex;gap:0.4rem;">
+          <button class="btn-action" id="font-smaller" type="button">A-</button>
+          <button class="btn-action" id="font-larger" type="button">A+</button>
+          <button class="btn-action" id="btn-copy-url" type="button">Copiar enlace</button>
         </div>
-        <button class="modal-close" id="close-modal" aria-label="Cerrar nota">Cerrar ✕</button>
+        <button class="btn-action" id="btn-close-modal" type="button">Cerrar</button>
       </div>
 
-      <div class="modal-source" id="modal-source"></div>
+      <div class="modal-meta" id="modal-meta"></div>
       <h2 class="modal-title" id="modal-title"></h2>
       <img class="modal-img" id="modal-img" src="" alt="" />
-      <div class="modal-body-text" id="modal-text"></div>
+      <div class="modal-content" id="modal-body"></div>
 
-      <div class="modal-actions">
-        <div class="nav-story-group">
-          <button class="mini-btn" id="prev-story-btn">← Nota anterior</button>
-          <button class="mini-btn" id="next-story-btn">Siguiente nota →</button>
+      <div class="modal-foot">
+        <div style="display:flex;gap:0.4rem;">
+          <button class="btn-action" id="btn-prev" type="button">Anterior</button>
+          <button class="btn-action" id="btn-next" type="button">Siguiente</button>
         </div>
-        <a class="original-link" id="modal-link" href="#" target="_blank" rel="noopener noreferrer nofollow">Leer en fuente original ↗</a>
+        <a class="source-link" id="modal-link" href="#" target="_blank" rel="noopener noreferrer nofollow">Ver fuente</a>
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toast-msg"></div>
+  <div class="toast" id="toast"></div>
 
   <footer>
-    <p>TechPulse &copy; 2026 &mdash; Portal tecnológico dinámico y seguro.</p>
-    <p style="margin-top:0.4rem;">
+    <p>TechPulse &copy; 2026</p>
+    <p style="margin-top:0.35rem;">
       <a href="https://alerizzo2403.github.io/">Inicio</a>
       <a href="https://alerizzo2403.github.io/sitemap.xml" target="_blank" rel="noopener noreferrer">Sitemap</a>
       <a href="https://alerizzo2403.github.io/robots.txt" target="_blank" rel="noopener noreferrer">Robots.txt</a>
@@ -693,297 +606,205 @@
   </footer>
 
   <script>
+    const FALLBACK_IMG = "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80";
     let allArticles = [];
-    let filteredArticles = [];
-    let currentModalIndex = -1;
-    let activeArticleRef = null;
-    let modalFontSize = 1.03;
-    const fallbackImg = "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80";
+    let visibleArticles = [];
+    let selectedCategory = "Todas";
+    let onlySaved = false;
+    let currentIndex = -1;
+    let activeArticle = null;
+    let fontSizeRem = 1.02;
 
-    function safeHttpsUrl(rawUrl, defaultUrl = "") {
-      if (!rawUrl || typeof rawUrl !== "string") return defaultUrl;
+    function getSavedIds() {
       try {
-        const parsed = new URL(rawUrl.trim(), window.location.origin);
-        if (parsed.protocol === "https:") return parsed.href;
-        if (parsed.protocol === "http:") {
-          parsed.protocol = "https:";
-          return parsed.href;
-        }
-        return defaultUrl;
+        const raw = localStorage.getItem("techpulse_saved");
+        const arr = JSON.parse(raw || "[]");
+        return new Set(Array.isArray(arr) ? arr : []);
       } catch {
-        return defaultUrl;
+        return new Set();
       }
+    }
+
+    function toggleSaved(id) {
+      const saved = getSavedIds();
+      if (saved.has(id)) {
+        saved.delete(id);
+        showToast("Quitada de guardadas");
+      } else {
+        saved.add(id);
+        showToast("Guardada para leer luego");
+      }
+      try {
+        localStorage.setItem("techpulse_saved", JSON.stringify([...saved]));
+      } catch {}
+      renderGrid(visibleArticles);
+    }
+
+    function safeHttps(raw, fallback = "") {
+      if (!raw || typeof raw !== "string") return fallback;
+      try {
+        const u = new URL(raw.trim(), window.location.origin);
+        if (u.protocol === "https:") return u.href;
+        if (u.protocol === "http:") {
+          u.protocol = "https:";
+          return u.href;
+        }
+        return fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function getArticleUrl(item) {
+      return item?.url || item?.url_original || "";
     }
 
     function showToast(msg) {
-      const toast = document.getElementById("toast-msg");
-      toast.textContent = msg;
-      toast.classList.add("show");
-      clearTimeout(showToast._timer);
-      showToast._timer = setTimeout(() => toast.classList.remove("show"), 2200);
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove("show"), 2000);
     }
 
-    function estimateReadTime(article) {
-      const text = `${article.resumen || ""} ${article.contenido || ""} ${article.contenido_completo || ""} ${article.cuerpo || ""}`.trim();
-      const words = text.split(/\s+/).filter(Boolean).length;
-      const mins = Math.max(1, Math.round(words / 180));
-      return `${mins} min de lectura`;
-    }
-
-    function getFullArticleText(article) {
-      const raw = article.contenido_completo || article.contenido || article.cuerpo || article.resumen || "Sin contenido disponible.";
-      return String(raw).trim();
-    }
-
-    function renderParagraphs(container, text) {
-      container.innerHTML = "";
-      const cleanText = String(text || "").trim();
-      let parts = cleanText.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
-
-      if (parts.length === 1 && cleanText.length > 360) {
-        const sentences = cleanText.match(/[^.!?]+[.!?]+(\s|$)/g) || [cleanText];
-        parts = [];
-        let chunk = "";
-        for (const s of sentences) {
-          chunk += s;
-          if (chunk.length > 320) {
-            parts.push(chunk.trim());
-            chunk = "";
-          }
-        }
-        if (chunk.trim()) parts.push(chunk.trim());
-      }
-
-      parts.forEach(par => {
-        const pEl = document.createElement("p");
-        pEl.textContent = par;
-        container.appendChild(pEl);
+    function syncActiveCategoryUI() {
+      document.querySelectorAll("#top-nav .nav-btn, #side-categories .side-btn").forEach(btn => {
+        btn.classList.toggle("active", !onlySaved && btn.dataset.cat === selectedCategory);
       });
+      document.getElementById("btn-filter-saved").classList.toggle("active", onlySaved);
+      document.getElementById("section-heading").textContent = onlySaved
+        ? "Notas guardadas"
+        : (selectedCategory === "Todas"
+            ? "Últimas novedades en tecnología, ciencia y juegos"
+            : selectedCategory);
     }
 
-    function injectItemListSchema(list) {
-      const existing = document.getElementById("dynamic-itemlist-ld");
-      if (existing) existing.remove();
+    function filterArticles() {
+      const q = (document.getElementById("search-input").value || "").trim().toLowerCase();
+      const saved = getSavedIds();
 
-      const items = list.slice(0, 10).map((item, idx) => ({
-        "@type": "ListItem",
-        "position": idx + 1,
-        "name": item.titulo || "Noticia TechPulse",
-        "url": safeHttpsUrl(item.url, "https://alerizzo2403.github.io/")
-      }));
-
-      const script = document.createElement("script");
-      script.type = "application/ld+json";
-      script.id = "dynamic-itemlist-ld";
-      script.textContent = JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "itemListElement": items
-      });
-      document.head.appendChild(script);
-    }
-
-    function extractArticlesArray(data) {
-      if (Array.isArray(data)) return data;
-      if (data && typeof data === "object") {
-        for (const key of ["noticias", "articles", "items", "news", "data"]) {
-          if (Array.isArray(data[key])) return data[key];
-        }
-      }
-      return [];
-    }
-
-    function renderErrorBox(title, detail) {
-      const grid = document.getElementById("news-grid");
-      grid.innerHTML = "";
-      const box = document.createElement("div");
-      box.className = "status-box";
-      const strong = document.createElement("strong");
-      strong.textContent = title;
-      const p = document.createElement("p");
-      p.style.marginTop = "0.35rem";
-      p.textContent = detail;
-      box.append(strong, p);
-      grid.appendChild(box);
-    }
-
-    async function loadNews(manual = false) {
-      const statusEl = document.getElementById("last-updated");
-      statusEl.textContent = "Cargando noticias...";
-
-      try {
-        const feedUrl = new URL("noticias.json", window.location.href);
-        feedUrl.searchParams.set("v", Date.now().toString());
-
-        const res = await fetch(feedUrl.toString(), { cache: "no-store" });
-        if (!res.ok) {
-          throw new Error(`HTTP ${res.status} al solicitar noticias.json`);
-        }
-
-        const rawText = await res.text();
-        let data;
-        try {
-          data = JSON.parse(rawText);
-        } catch (parseErr) {
-          throw new Error(`JSON inválido en noticias.json (${parseErr.message})`);
-        }
-
-        allArticles = extractArticlesArray(data);
-        if (!allArticles.length) {
-          statusEl.textContent = "0 notas en el feed";
-          filteredArticles = [];
-          renderArticles([]);
-          renderErrorBox(
-            "Feed vacío o estructura no reconocida:",
-            "Se cargó noticias.json pero no contiene elementos en un array raíz ni en 'noticias'."
-          );
-          return;
-        }
-
-        statusEl.textContent = data.actualizado
-          ? "Actualizado: " + data.actualizado
-          : allArticles.length + " notas disponibles";
-
-        applyFilters();
-        injectItemListSchema(allArticles);
-        if (manual) showToast("Noticias actualizadas");
-      } catch (err) {
-        console.error("[TechPulse] Error cargando noticias.json:", err);
-        statusEl.textContent = "Error al cargar el feed";
-        document.getElementById("results-count").textContent = "";
-        renderErrorBox(
-          "No se pudieron cargar las noticias:",
-          `${err.message}. Verificá que noticias.json exista en la misma carpeta que index.html y tenga formato JSON válido.`
-        );
-      }
-    }
-
-    function applyFilters() {
-      const activeBtn = document.querySelector(".filter-btn.active");
-      const cat = activeBtn ? activeBtn.dataset.cat : "Todas";
-      const query = (document.getElementById("search-input").value || "").trim().toLowerCase();
-
-      filteredArticles = allArticles.filter(item => {
-        const matchCat = cat === "Todas" || (item.categoria || "").toLowerCase() === cat.toLowerCase();
-        const haystack = `${item.titulo || ""} ${item.resumen || ""} ${item.contenido || ""} ${item.contenido_completo || ""} ${item.cuerpo || ""} ${item.fuente || ""} ${item.categoria || ""}`.toLowerCase();
-        const matchQuery = !query || haystack.includes(query);
-        return matchCat && matchQuery;
+      visibleArticles = allArticles.filter(item => {
+        const id = String(item.id || item.titulo || "");
+        if (onlySaved && !saved.has(id)) return false;
+        if (!onlySaved && selectedCategory !== "Todas" && item.categoria !== selectedCategory) return false;
+        if (!q) return true;
+        const bag = `${item.titulo || ""} ${item.resumen || ""} ${item.contenido || ""} ${item.categoria || ""} ${item.fuente || ""}`.toLowerCase();
+        return bag.includes(q);
       });
 
-      if (activeArticleRef) {
-        const idxInFiltered = filteredArticles.indexOf(activeArticleRef);
-        if (idxInFiltered >= 0) {
-          currentModalIndex = idxInFiltered;
-        } else {
-          closeModal();
-        }
+      if (activeArticle) {
+        const idx = visibleArticles.indexOf(activeArticle);
+        if (idx >= 0) currentIndex = idx;
+        else closeModal();
       }
 
-      renderArticles(filteredArticles);
+      syncActiveCategoryUI();
+      renderGrid(visibleArticles);
     }
 
-    function renderArticles(list) {
-      const grid = document.getElementById("news-grid");
-      const countEl = document.getElementById("results-count");
+    function renderGrid(list) {
+      const grid = document.getElementById("articles-grid");
+      const info = document.getElementById("results-info");
+      const saved = getSavedIds();
       grid.innerHTML = "";
 
-      countEl.textContent = list.length === 1
-        ? "Mostrando 1 noticia"
-        : `Mostrando ${list.length} noticias`;
+      info.textContent = list.length === 1 ? "1 nota disponible" : `${list.length} notas disponibles`;
 
       if (!list.length) {
-        renderErrorBox(
-          "Sin resultados:",
-          "No encontramos notas con ese filtro o búsqueda. Probá limpiando el buscador."
-        );
+        const p = document.createElement("p");
+        p.style.color = "var(--muted)";
+        p.textContent = "No hay notas para mostrar con este filtro o búsqueda.";
+        grid.appendChild(p);
         return;
       }
 
       list.forEach((item, idx) => {
+        const id = String(item.id || item.titulo || idx);
         const card = document.createElement("article");
         card.className = "card";
 
-        const imgUrl = safeHttpsUrl(item.imagen, fallbackImg);
-        const categoria = item.categoria || "Tecnología";
-        const readTime = estimateReadTime(item);
-        const resumen = item.resumen || getFullArticleText(item).slice(0, 150) + "...";
-
         const img = document.createElement("img");
         img.className = "card-img";
-        img.src = imgUrl;
-        img.alt = item.titulo || "Imagen de la noticia";
+        img.src = safeHttps(item.imagen, FALLBACK_IMG);
+        img.alt = item.titulo || "Noticia";
         img.referrerPolicy = "no-referrer";
         img.addEventListener("error", () => {
-          if (img.src !== fallbackImg) img.src = fallbackImg;
+          if (img.src !== FALLBACK_IMG) img.src = FALLBACK_IMG;
         });
-        img.addEventListener("click", () => openModalByIndex(idx));
+        img.addEventListener("click", () => openModal(idx));
 
         const body = document.createElement("div");
         body.className = "card-body";
 
-        const meta = document.createElement("div");
-        meta.className = "card-meta";
-        const catSpan = document.createElement("span");
-        catSpan.textContent = categoria;
-        const timeSpan = document.createElement("span");
-        timeSpan.className = "read-time";
-        timeSpan.textContent = readTime;
-        meta.append(catSpan, timeSpan);
+        const top = document.createElement("div");
+        top.className = "card-top";
+        const cat = document.createElement("span");
+        cat.textContent = item.categoria || "Tecnología";
+        const date = document.createElement("span");
+        date.className = "card-date";
+        date.textContent = item.fecha || "";
+        top.append(cat, date);
 
-        const title = document.createElement("h2");
-        title.className = "card-title";
-        title.textContent = item.titulo || "Sin título";
-        title.addEventListener("click", () => openModalByIndex(idx));
+        const h2 = document.createElement("h2");
+        h2.className = "card-title";
+        h2.textContent = item.titulo || "Sin título";
+        h2.addEventListener("click", () => openModal(idx));
 
-        const excerpt = document.createElement("p");
-        excerpt.className = "card-excerpt";
-        excerpt.textContent = resumen;
+        const p = document.createElement("p");
+        p.className = "card-summary";
+        p.textContent = item.resumen || "";
 
-        const footer = document.createElement("div");
-        footer.className = "card-footer";
-        const btn = document.createElement("button");
-        btn.className = "read-more-btn";
-        btn.type = "button";
-        btn.textContent = "Leer nota completa";
-        btn.addEventListener("click", () => openModalByIndex(idx));
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
 
-        const source = document.createElement("span");
-        source.className = "source-tag";
-        source.textContent = item.fuente || "TechPulse";
+        const readBtn = document.createElement("button");
+        readBtn.className = "btn-read";
+        readBtn.type = "button";
+        readBtn.textContent = "Leer nota";
+        readBtn.addEventListener("click", () => openModal(idx));
 
-        footer.append(btn, source);
-        body.append(meta, title, excerpt, footer);
+        const saveBtn = document.createElement("button");
+        saveBtn.className = "btn-save" + (saved.has(id) ? " saved" : "");
+        saveBtn.type = "button";
+        saveBtn.textContent = saved.has(id) ? "Guardada" : "Guardar";
+        saveBtn.addEventListener("click", () => toggleSaved(id));
+
+        actions.append(readBtn, saveBtn);
+        body.append(top, h2, p, actions);
         card.append(img, body);
         grid.appendChild(card);
       });
     }
 
-    function openModalByIndex(index) {
-      if (!filteredArticles.length) return;
-      currentModalIndex = (index + filteredArticles.length) % filteredArticles.length;
-      const item = filteredArticles[currentModalIndex];
-      activeArticleRef = item;
+    function openModal(index) {
+      if (!visibleArticles.length) return;
+      currentIndex = (index + visibleArticles.length) % visibleArticles.length;
+      const item = visibleArticles[currentIndex];
+      activeArticle = item;
 
-      const modal = document.getElementById("article-modal");
-      const scrollBox = document.getElementById("modal-scroll-box");
-      const textBox = document.getElementById("modal-text");
-
-      document.getElementById("modal-source").textContent =
-        `${item.fuente || "TechPulse"} • ${estimateReadTime(item)}${item.fecha ? " • " + item.fecha : ""}`;
+      document.getElementById("modal-meta").textContent =
+        `${item.categoria || "General"} • ${item.fuente || "TechPulse"}${item.fecha ? " • " + item.fecha : ""}`;
       document.getElementById("modal-title").textContent = item.titulo || "";
 
-      const imgEl = document.getElementById("modal-img");
-      imgEl.src = safeHttpsUrl(item.imagen, fallbackImg);
-      imgEl.alt = item.titulo || "Imagen de la noticia";
-      imgEl.onerror = () => {
-        if (imgEl.src !== fallbackImg) imgEl.src = fallbackImg;
+      const img = document.getElementById("modal-img");
+      img.src = safeHttps(item.imagen, FALLBACK_IMG);
+      img.alt = item.titulo || "Imagen de la nota";
+      img.onerror = () => {
+        if (img.src !== FALLBACK_IMG) img.src = FALLBACK_IMG;
       };
 
-      renderParagraphs(textBox, getFullArticleText(item));
-      textBox.style.fontSize = modalFontSize + "rem";
+      const bodyEl = document.getElementById("modal-body");
+      bodyEl.innerHTML = "";
+      const fullText = String(item.contenido || item.resumen || "").trim();
+      fullText.split(/\n\s*\n/).filter(Boolean).forEach(par => {
+        const p = document.createElement("p");
+        p.textContent = par.trim();
+        bodyEl.appendChild(p);
+      });
+      bodyEl.style.fontSize = fontSizeRem + "rem";
 
       const linkEl = document.getElementById("modal-link");
-      const safeLink = safeHttpsUrl(item.url, "");
+      const safeLink = safeHttps(getArticleUrl(item), "");
       if (safeLink) {
         linkEl.href = safeLink;
         linkEl.style.display = "inline-block";
@@ -991,83 +812,96 @@
         linkEl.style.display = "none";
       }
 
-      modal.classList.add("open");
-      scrollBox.scrollTop = 0;
-      document.getElementById("reading-progress").style.width = "0%";
+      document.getElementById("reader-modal").classList.add("open");
     }
 
     function closeModal() {
-      activeArticleRef = null;
-      document.getElementById("article-modal").classList.remove("open");
+      activeArticle = null;
+      document.getElementById("reader-modal").classList.remove("open");
     }
 
-    document.getElementById("close-modal").addEventListener("click", closeModal);
-
-    document.getElementById("article-modal").addEventListener("click", (e) => {
-      if (e.target.id === "article-modal") closeModal();
-    });
-
-    document.addEventListener("keydown", (e) => {
-      const isOpen = document.getElementById("article-modal").classList.contains("open");
-      if (!isOpen) return;
-      if (e.key === "Escape") closeModal();
-      if (e.key === "ArrowRight") openModalByIndex(currentModalIndex + 1);
-      if (e.key === "ArrowLeft") openModalByIndex(currentModalIndex - 1);
-    });
-
-    document.getElementById("modal-scroll-box").addEventListener("scroll", (e) => {
-      const el = e.currentTarget;
-      const maxScroll = el.scrollHeight - el.clientHeight;
-      const pct = maxScroll > 0 ? Math.min(100, Math.round((el.scrollTop / maxScroll) * 100)) : 100;
-      document.getElementById("reading-progress").style.width = pct + "%";
-    });
-
-    document.getElementById("font-inc").addEventListener("click", () => {
-      modalFontSize = Math.min(1.35, +(modalFontSize + 0.08).toFixed(2));
-      document.getElementById("modal-text").style.fontSize = modalFontSize + "rem";
-    });
-
-    document.getElementById("font-dec").addEventListener("click", () => {
-      modalFontSize = Math.max(0.9, +(modalFontSize - 0.08).toFixed(2));
-      document.getElementById("modal-text").style.fontSize = modalFontSize + "rem";
-    });
-
-    document.getElementById("copy-link-btn").addEventListener("click", async () => {
-      const item = filteredArticles[currentModalIndex];
-      const urlToCopy = safeHttpsUrl(item?.url, "https://alerizzo2403.github.io/");
+    async function loadFeed(manual = false) {
+      const statusEl = document.getElementById("last-update");
       try {
-        await navigator.clipboard.writeText(urlToCopy);
-        showToast("Enlace copiado al portapapeles");
-      } catch {
-        showToast("No se pudo copiar automáticamente");
+        const url = new URL("noticias.json", window.location.href);
+        url.searchParams.set("t", Date.now().toString());
+        const res = await fetch(url.toString(), { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allArticles = Array.isArray(data) ? data : (data.noticias || []);
+        statusEl.textContent = data.ultima_actualizacion ? `Actualizado: ${data.ultima_actualizacion}` : `${allArticles.length} notas`;
+        filterArticles();
+        if (manual) showToast("Feed actualizado");
+      } catch (err) {
+        statusEl.textContent = "Sin conexión al feed";
+        document.getElementById("articles-grid").innerHTML = "";
+        const msg = document.createElement("p");
+        msg.style.color = "var(--muted)";
+        msg.textContent = `No se pudo cargar noticias.json (${err.message}).`;
+        document.getElementById("articles-grid").appendChild(msg);
       }
-    });
+    }
 
-    document.getElementById("prev-story-btn").addEventListener("click", () => openModalByIndex(currentModalIndex - 1));
-    document.getElementById("next-story-btn").addEventListener("click", () => openModalByIndex(currentModalIndex + 1));
-
-    document.getElementById("random-btn").addEventListener("click", () => {
-      if (!filteredArticles.length) {
-        showToast("No hay notas disponibles para elegir al azar");
-        return;
-      }
-      const randomIdx = Math.floor(Math.random() * filteredArticles.length);
-      openModalByIndex(randomIdx);
-    });
-
-    document.getElementById("refresh-btn").addEventListener("click", () => loadNews(true));
-
-    document.getElementById("search-input").addEventListener("input", applyFilters);
-
-    document.querySelectorAll(".filter-btn").forEach(btn => {
+    document.querySelectorAll("#top-nav .nav-btn, #side-categories .side-btn").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        applyFilters();
+        onlySaved = false;
+        selectedCategory = btn.dataset.cat || "Todas";
+        filterArticles();
       });
     });
 
-    loadNews();
+    document.getElementById("btn-filter-saved").addEventListener("click", () => {
+      onlySaved = !onlySaved;
+      filterArticles();
+    });
+
+    document.getElementById("btn-clear-filters").addEventListener("click", () => {
+      onlySaved = false;
+      selectedCategory = "Todas";
+      document.getElementById("search-input").value = "";
+      filterArticles();
+    });
+
+    document.getElementById("search-input").addEventListener("input", filterArticles);
+    document.getElementById("btn-refresh").addEventListener("click", () => loadFeed(true));
+    document.getElementById("btn-random").addEventListener("click", () => {
+      if (!visibleArticles.length) return showToast("No hay notas disponibles");
+      openModal(Math.floor(Math.random() * visibleArticles.length));
+    });
+
+    document.getElementById("btn-close-modal").addEventListener("click", closeModal);
+    document.getElementById("reader-modal").addEventListener("click", e => {
+      if (e.target.id === "reader-modal") closeModal();
+    });
+    document.getElementById("btn-prev").addEventListener("click", () => openModal(currentIndex - 1));
+    document.getElementById("btn-next").addEventListener("click", () => openModal(currentIndex + 1));
+
+    document.getElementById("font-larger").addEventListener("click", () => {
+      fontSizeRem = Math.min(1.35, +(fontSizeRem + 0.08).toFixed(2));
+      document.getElementById("modal-body").style.fontSize = fontSizeRem + "rem";
+    });
+    document.getElementById("font-smaller").addEventListener("click", () => {
+      fontSizeRem = Math.max(0.88, +(fontSizeRem - 0.08).toFixed(2));
+      document.getElementById("modal-body").style.fontSize = fontSizeRem + "rem";
+    });
+    document.getElementById("btn-copy-url").addEventListener("click", async () => {
+      const target = safeHttps(getArticleUrl(activeArticle), window.location.href);
+      try {
+        await navigator.clipboard.writeText(target);
+        showToast("Enlace copiado");
+      } catch {
+        showToast("No se pudo copiar");
+      }
+    });
+
+    document.addEventListener("keydown", e => {
+      if (!document.getElementById("reader-modal").classList.contains("open")) return;
+      if (e.key === "Escape") closeModal();
+      if (e.key === "ArrowRight") openModal(currentIndex + 1);
+      if (e.key === "ArrowLeft") openModal(currentIndex - 1);
+    });
+
+    loadFeed();
   </script>
 </body>
 </html>
