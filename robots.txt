@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://alerizzo2403.github.io/sitemap.xml
