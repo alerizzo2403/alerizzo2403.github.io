@@ -11,7 +11,7 @@
 
   <!-- Seguridad: Política de Referrer y CSP compatible con HTTPS y Adsterra -->
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self' https:; script-src 'self' 'unsafe-inline' https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; frame-src https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com https:; connect-src 'self' https:;" />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self' https://alerizzo2403.github.io; script-src 'self' 'unsafe-inline' https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://*.unsplash.com https:; frame-src https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com; connect-src 'self' https://alerizzo2403.github.io;" />
 
   <!-- Open Graph -->
   <meta property="og:locale" content="es_AR" />
@@ -20,6 +20,7 @@
   <meta property="og:description" content="Noticias completas en modal interactivo, buscador en vivo y filtros rápidos." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://alerizzo2403.github.io/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" />
 
   <!-- Datos estructurados base para SEO -->
   <script type="application/ld+json" id="org-jsonld">
@@ -43,6 +44,7 @@
       --accent: #38bdf8;
       --accent-2: #818cf8;
       --ok: #4ade80;
+      --warn: #fbbf24;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -268,6 +270,19 @@
       font-size: 0.84rem;
       color: var(--muted);
       margin-bottom: 0.9rem;
+    }
+
+    .status-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.25rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .status-box strong {
+      color: var(--warn);
     }
 
     .grid {
@@ -681,13 +696,14 @@
     let allArticles = [];
     let filteredArticles = [];
     let currentModalIndex = -1;
+    let activeArticleRef = null;
     let modalFontSize = 1.03;
     const fallbackImg = "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80";
 
     function safeHttpsUrl(rawUrl, defaultUrl = "") {
       if (!rawUrl || typeof rawUrl !== "string") return defaultUrl;
       try {
-        const parsed = new URL(rawUrl.trim());
+        const parsed = new URL(rawUrl.trim(), window.location.origin);
         if (parsed.protocol === "https:") return parsed.href;
         if (parsed.protocol === "http:") {
           parsed.protocol = "https:";
@@ -697,15 +713,6 @@
       } catch {
         return defaultUrl;
       }
-    }
-
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
     }
 
     function showToast(msg) {
@@ -776,16 +783,63 @@
       document.head.appendChild(script);
     }
 
-    async function loadNews(manual = false) {
+    function extractArticlesArray(data) {
+      if (Array.isArray(data)) return data;
+      if (data && typeof data === "object") {
+        for (const key of ["noticias", "articles", "items", "news", "data"]) {
+          if (Array.isArray(data[key])) return data[key];
+        }
+      }
+      return [];
+    }
+
+    function renderErrorBox(title, detail) {
       const grid = document.getElementById("news-grid");
+      grid.innerHTML = "";
+      const box = document.createElement("div");
+      box.className = "status-box";
+      const strong = document.createElement("strong");
+      strong.textContent = title;
+      const p = document.createElement("p");
+      p.style.marginTop = "0.35rem";
+      p.textContent = detail;
+      box.append(strong, p);
+      grid.appendChild(box);
+    }
+
+    async function loadNews(manual = false) {
       const statusEl = document.getElementById("last-updated");
+      statusEl.textContent = "Cargando noticias...";
 
       try {
-        const res = await fetch("noticias.json?v=" + Date.now(), { cache: "no-store" });
-        if (!res.ok) throw new Error("No se pudo leer noticias.json");
-        const data = await res.json();
+        const feedUrl = new URL("noticias.json", window.location.href);
+        feedUrl.searchParams.set("v", Date.now().toString());
 
-        allArticles = Array.isArray(data) ? data : (data.noticias || []);
+        const res = await fetch(feedUrl.toString(), { cache: "no-store" });
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status} al solicitar noticias.json`);
+        }
+
+        const rawText = await res.text();
+        let data;
+        try {
+          data = JSON.parse(rawText);
+        } catch (parseErr) {
+          throw new Error(`JSON inválido en noticias.json (${parseErr.message})`);
+        }
+
+        allArticles = extractArticlesArray(data);
+        if (!allArticles.length) {
+          statusEl.textContent = "0 notas en el feed";
+          filteredArticles = [];
+          renderArticles([]);
+          renderErrorBox(
+            "Feed vacío o estructura no reconocida:",
+            "Se cargó noticias.json pero no contiene elementos en un array raíz ni en 'noticias'."
+          );
+          return;
+        }
+
         statusEl.textContent = data.actualizado
           ? "Actualizado: " + data.actualizado
           : allArticles.length + " notas disponibles";
@@ -794,8 +848,13 @@
         injectItemListSchema(allArticles);
         if (manual) showToast("Noticias actualizadas");
       } catch (err) {
-        statusEl.textContent = "Sin conexión al feed";
-        grid.innerHTML = "<p style='color:#94a3b8;'>No se pudieron cargar las noticias. Verificá que exista noticias.json en el repositorio.</p>";
+        console.error("[TechPulse] Error cargando noticias.json:", err);
+        statusEl.textContent = "Error al cargar el feed";
+        document.getElementById("results-count").textContent = "";
+        renderErrorBox(
+          "No se pudieron cargar las noticias:",
+          `${err.message}. Verificá que noticias.json exista en la misma carpeta que index.html y tenga formato JSON válido.`
+        );
       }
     }
 
@@ -806,10 +865,19 @@
 
       filteredArticles = allArticles.filter(item => {
         const matchCat = cat === "Todas" || (item.categoria || "").toLowerCase() === cat.toLowerCase();
-        const haystack = `${item.titulo || ""} ${item.resumen || ""} ${item.contenido || ""} ${item.fuente || ""} ${item.categoria || ""}`.toLowerCase();
+        const haystack = `${item.titulo || ""} ${item.resumen || ""} ${item.contenido || ""} ${item.contenido_completo || ""} ${item.cuerpo || ""} ${item.fuente || ""} ${item.categoria || ""}`.toLowerCase();
         const matchQuery = !query || haystack.includes(query);
         return matchCat && matchQuery;
       });
+
+      if (activeArticleRef) {
+        const idxInFiltered = filteredArticles.indexOf(activeArticleRef);
+        if (idxInFiltered >= 0) {
+          currentModalIndex = idxInFiltered;
+        } else {
+          closeModal();
+        }
+      }
 
       renderArticles(filteredArticles);
     }
@@ -824,7 +892,10 @@
         : `Mostrando ${list.length} noticias`;
 
       if (!list.length) {
-        grid.innerHTML = "<p style='color:#94a3b8;'>No encontramos notas con ese filtro o búsqueda. Probá limpiando el buscador.</p>";
+        renderErrorBox(
+          "Sin resultados:",
+          "No encontramos notas con ese filtro o búsqueda. Probá limpiando el buscador."
+        );
         return;
       }
 
@@ -837,25 +908,52 @@
         const readTime = estimateReadTime(item);
         const resumen = item.resumen || getFullArticleText(item).slice(0, 150) + "...";
 
-        card.innerHTML = `
-          <img class="card-img" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(item.titulo)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.src='${fallbackImg}'" />
-          <div class="card-body">
-            <div class="card-meta">
-              <span>${escapeHtml(categoria)}</span>
-              <span class="read-time">${escapeHtml(readTime)}</span>
-            </div>
-            <h2 class="card-title">${escapeHtml(item.titulo)}</h2>
-            <p class="card-excerpt">${escapeHtml(resumen)}</p>
-            <div class="card-footer">
-              <button class="read-more-btn">Leer nota completa</button>
-              <span class="source-tag">${escapeHtml(item.fuente || "TechPulse")}</span>
-            </div>
-          </div>
-        `;
+        const img = document.createElement("img");
+        img.className = "card-img";
+        img.src = imgUrl;
+        img.alt = item.titulo || "Imagen de la noticia";
+        img.referrerPolicy = "no-referrer";
+        img.addEventListener("error", () => {
+          if (img.src !== fallbackImg) img.src = fallbackImg;
+        });
+        img.addEventListener("click", () => openModalByIndex(idx));
 
-        card.querySelector(".card-img").addEventListener("click", () => openModalByIndex(idx));
-        card.querySelector(".card-title").addEventListener("click", () => openModalByIndex(idx));
-        card.querySelector(".read-more-btn").addEventListener("click", () => openModalByIndex(idx));
+        const body = document.createElement("div");
+        body.className = "card-body";
+
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+        const catSpan = document.createElement("span");
+        catSpan.textContent = categoria;
+        const timeSpan = document.createElement("span");
+        timeSpan.className = "read-time";
+        timeSpan.textContent = readTime;
+        meta.append(catSpan, timeSpan);
+
+        const title = document.createElement("h2");
+        title.className = "card-title";
+        title.textContent = item.titulo || "Sin título";
+        title.addEventListener("click", () => openModalByIndex(idx));
+
+        const excerpt = document.createElement("p");
+        excerpt.className = "card-excerpt";
+        excerpt.textContent = resumen;
+
+        const footer = document.createElement("div");
+        footer.className = "card-footer";
+        const btn = document.createElement("button");
+        btn.className = "read-more-btn";
+        btn.type = "button";
+        btn.textContent = "Leer nota completa";
+        btn.addEventListener("click", () => openModalByIndex(idx));
+
+        const source = document.createElement("span");
+        source.className = "source-tag";
+        source.textContent = item.fuente || "TechPulse";
+
+        footer.append(btn, source);
+        body.append(meta, title, excerpt, footer);
+        card.append(img, body);
         grid.appendChild(card);
       });
     }
@@ -864,6 +962,7 @@
       if (!filteredArticles.length) return;
       currentModalIndex = (index + filteredArticles.length) % filteredArticles.length;
       const item = filteredArticles[currentModalIndex];
+      activeArticleRef = item;
 
       const modal = document.getElementById("article-modal");
       const scrollBox = document.getElementById("modal-scroll-box");
@@ -876,7 +975,9 @@
       const imgEl = document.getElementById("modal-img");
       imgEl.src = safeHttpsUrl(item.imagen, fallbackImg);
       imgEl.alt = item.titulo || "Imagen de la noticia";
-      imgEl.onerror = () => { imgEl.src = fallbackImg; };
+      imgEl.onerror = () => {
+        if (imgEl.src !== fallbackImg) imgEl.src = fallbackImg;
+      };
 
       renderParagraphs(textBox, getFullArticleText(item));
       textBox.style.fontSize = modalFontSize + "rem";
@@ -896,6 +997,7 @@
     }
 
     function closeModal() {
+      activeArticleRef = null;
       document.getElementById("article-modal").classList.remove("open");
     }
 
