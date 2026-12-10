@@ -3,690 +3,219 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <!-- Política de seguridad de contenido (CSP): ajustá dominios según los bloques de anuncios que apruebe tu red -->
-  <meta
-    http-equiv="Content-Security-Policy"
-    content="default-src 'self' https:; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; connect-src 'self' https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net;"
-  />
-  <title>TechPulse | Noticias de Tecnología, Hardware, Software, Internet y Criptomonedas</title>
+  <title>TechPulse | Noticias de Tecnología, IA y Ciberseguridad</title>
+  <meta name="description" content="Portal dinámico y fácil de usar con noticias de tecnología, IA y ciberseguridad. Leé notas completas, buscá por tema y navegá sin pop-ups invasivos." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://alerizzo2403.github.io/" />
+  <meta name="google-site-verification" content="LG-QbHUUF62hqaNE5S1v8Gi50l9lrwJre0Kd5YDwDnI" />
 
-  <!-- Script global de Google AdSense: reemplazá ca-pub-0000000000000000 por tu ID de editor aprobado -->
-  <script
-    async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000"
-    crossorigin="anonymous"
-  ></script>
+  <!-- Seguridad: Política de Referrer y CSP compatible con HTTPS y Adsterra -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests; default-src 'self' https:; script-src 'self' 'unsafe-inline' https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; frame-src https://bauval.org https://*.bauval.org https://*.adsterra.com https://*.highperformanceformat.com https://*.effectivegatecpm.com https:; connect-src 'self' https:;" />
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="TechPulse" />
+  <meta property="og:title" content="TechPulse | Noticias de Tecnología, IA y Ciberseguridad" />
+  <meta property="og:description" content="Noticias completas en modal interactivo, buscador en vivo y filtros rápidos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alerizzo2403.github.io/" />
+
+  <!-- Datos estructurados base para SEO -->
+  <script type="application/ld+json" id="org-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "TechPulse",
+    "url": "https://alerizzo2403.github.io/",
+    "inLanguage": "es"
+  }
+  </script>
 
   <style>
     :root {
-      --bg: #0b1020;
-      --surface: #121a31;
-      --surface-2: #192442;
-      --text: #eef2ff;
-      --muted: #9fb0d6;
-      --accent: #3b82f6;
-      --accent-hover: #2563eb;
-      --border: rgba(255, 255, 255, 0.09);
-      --ok: #22c55e;
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-2: #192232;
+      --border: #243044;
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --ok: #4ade80;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
-      line-height: 1.55;
-    }
-
-    .ticker {
-      background: #070b16;
-      border-bottom: 1px solid var(--border);
-      padding: 8px 16px;
-      font-size: 0.85rem;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .ticker-items {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .ticker strong {
-      color: var(--text);
-    }
-
-    .up {
-      color: var(--ok);
-      font-weight: 600;
+      line-height: 1.65;
+      min-height: 100vh;
     }
 
     header {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 24px 16px 12px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand h1 {
-      font-size: 1.8rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .brand .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #38bdf8;
-      display: inline-block;
-    }
-
-    .brand p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      transition: background 0.2s, border-color 0.2s;
-    }
-
-    .filter-btn:hover {
-      background: var(--surface-2);
-    }
-
-    .filter-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-      font-weight: 600;
-    }
-
-    .ad-slot {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      text-align: center;
-      color: var(--muted);
-    }
-
-    .ad-label {
-      display: block;
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .ad-banner-top-wrap {
-      max-width: 1160px;
-      margin: 8px auto 0;
-      padding: 0 16px;
-    }
-
-    .ad-banner-top {
-      min-height: 90px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .layout {
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 12px 16px 40px;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 300px;
-      gap: 24px;
-      align-items: start;
-    }
-
-    @media (max-width: 900px) {
-      .layout {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .edition-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 10px 0 18px;
+      background: rgba(11, 15, 23, 0.95);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      margin-bottom: 22px;
-      font-size: 0.88rem;
-      color: var(--muted);
+      position: sticky;
+      top: 0;
+      z-index: 30;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .card-body {
-      padding: 18px;
-    }
-
-    .meta {
+    .nav-container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.95rem 1.25rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    .tag {
-      background: rgba(59, 130, 246, 0.16);
-      color: #93c5fd;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-weight: 600;
-    }
-
-    .card h2 {
-      font-size: 1.08rem;
-      margin-bottom: 10px;
-      line-height: 1.35;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    .card-footer {
-      padding: 0 18px 18px;
-    }
-
-    .btn-read {
-      width: 100%;
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 10px 14px;
-      border-radius: 8px;
-      font-size: 0.92rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-
-    .btn-read:hover {
-      background: var(--accent-hover);
-    }
-
-    .sidebar {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .ad-sidebar {
-      min-height: 250px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .topics {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-    }
-
-    .topics h3 {
-      margin-bottom: 6px;
-      font-size: 1.05rem;
-    }
-
-    .topics p {
-      color: var(--muted);
-      font-size: 0.88rem;
-      margin-bottom: 14px;
-    }
-
-    .topic-list {
-      display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 0.75rem;
     }
 
-    .topic-chip {
-      background: var(--surface-2);
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
       color: var(--text);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-
-    .topic-chip:hover {
-      border-color: var(--accent);
-    }
-
-    footer {
-      max-width: 1160px;
-      margin: 16px auto 0;
-      padding: 20px 16px 36px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.86rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    footer a {
-      color: var(--muted);
       text-decoration: none;
     }
 
-    footer a:hover {
-      color: var(--text);
+    .brand span { color: var(--accent); }
+
+    .security-badge {
+      font-size: 0.75rem;
+      color: var(--ok);
+      background: rgba(74, 222, 128, 0.1);
+      border: 1px solid rgba(74, 222, 128, 0.25);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
     }
 
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(3, 7, 18, 0.78);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 100;
-    }
-
-    .modal-backdrop.open {
+    .header-actions {
       display: flex;
-    }
-
-    .modal {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      max-width: 680px;
-      width: 100%;
-      max-height: 85vh;
-      overflow-y: auto;
-      padding: 24px;
-    }
-
-    .modal-top {
-      display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
+      gap: 0.6rem;
+      flex-wrap: wrap;
     }
 
-    .close-btn {
+    .meta-status {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .refresh-btn {
       background: var(--surface-2);
       color: var(--text);
       border: 1px solid var(--border);
+      padding: 0.38rem 0.75rem;
       border-radius: 8px;
-      padding: 6px 12px;
+      font-size: 0.8rem;
       cursor: pointer;
-      font-size: 0.9rem;
+      transition: border-color 0.2s, transform 0.15s;
     }
 
-    .modal h2 {
-      font-size: 1.35rem;
-      margin-bottom: 12px;
-      line-height: 1.3;
+    .refresh-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
     }
 
-    .modal-content p {
-      color: var(--text);
-      margin-bottom: 12px;
-      font-size: 0.98rem;
-    }
-  </style>
-</head>
-<body id="top">
-  <div class="ticker">
-    <div class="ticker-items">
-      <span><strong>BTC:</strong> $96,420 <span class="up">+2.4%</span></span>
-      <span><strong>ETH:</strong> $3,410 <span class="up">+1.8%</span></span>
-      <span><strong>SOL:</strong> $215 <span class="up">+4.1%</span></span>
-    </div>
-    <div>Edición tecnológica • Hardware, Software, Internet &amp; Cripto</div>
-  </div>
-
-  <header>
-    <div class="brand">
-      <h1><span class="dot"></span> TechPulse</h1>
-      <p>Noticias de tecnología, hardware, software, internet y criptomonedas</p>
-    </div>
-    <nav aria-label="Categorías">
-      <button class="filter-btn active" type="button" data-category="Todas">Todas</button>
-      <button class="filter-btn" type="button" data-category="Hardware">Hardware</button>
-      <button class="filter-btn" type="button" data-category="Software">Software</button>
-      <button class="filter-btn" type="button" data-category="Internet">Internet</button>
-      <button class="filter-btn" type="button" data-category="Criptomonedas">Criptomonedas</button>
-    </nav>
-  </header>
-
-  <!-- Bloque de anuncio superior (Google AdSense): reemplazá data-ad-client y data-ad-slot por los de tu cuenta -->
-  <div class="ad-banner-top-wrap">
-    <aside class="ad-slot ad-banner-top" aria-label="Publicidad superior">
-      <span class="ad-label">Publicidad</span>
-      <ins
-        class="adsbygoogle"
-        style="display:block"
-        data-ad-client="ca-pub-0000000000000000"
-        data-ad-slot="1111111111"
-        data-ad-format="auto"
-        data-full-width-responsive="true"
-      ></ins>
-    </aside>
-  </div>
-
-  <div class="layout">
-    <main>
-      <div class="edition-bar">
-        <span>Edición activa</span>
-        <span>Cobertura: Hardware • Software • Internet • Criptomonedas</span>
-      </div>
-
-      <section class="grid" id="articles-grid" aria-label="Noticias"></section>
-    </main>
-
-    <aside class="sidebar">
-      <!-- Bloque de anuncio lateral (Google AdSense): reemplazá data-ad-client y data-ad-slot por los de tu cuenta -->
-      <div class="ad-slot ad-sidebar" aria-label="Publicidad lateral">
-        <span class="ad-label">Publicidad</span>
-        <ins
-          class="adsbygoogle"
-          style="display:block"
-          data-ad-client="ca-pub-0000000000000000"
-          data-ad-slot="2222222222"
-          data-ad-format="auto"
-          data-full-width-responsive="true"
-        ></ins>
-      </div>
-
-      <section class="topics">
-        <h3>Temas Indexados</h3>
-        <p>Filtrá las noticias por vertical tecnológica:</p>
-        <div class="topic-list">
-          <button class="topic-chip" type="button" data-category="Todas">#Tecnología</button>
-          <button class="topic-chip" type="button" data-category="Hardware">#Hardware</button>
-          <button class="topic-chip" type="button" data-category="Software">#Software</button>
-          <button class="topic-chip" type="button" data-category="Internet">#Internet</button>
-          <button class="topic-chip" type="button" data-category="Criptomonedas">#Criptomonedas</button>
-        </div>
-      </section>
-    </aside>
-  </div>
-
-  <footer>
-    <div>© 2026 TechPulse • Todos los derechos reservados.</div>
-    <div>
-      <a href="#top">Inicio</a> •
-      <a href="./feed.json">Feed JSON</a> •
-      <a href="./sitemap.xml">Sitemap XML</a>
-    </div>
-  </footer>
-
-  <div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal">
-      <div class="modal-top">
-        <span class="tag" id="modal-category"></span>
-        <button class="close-btn" id="close-modal" type="button">Cerrar</button>
-      </div>
-      <h2 id="modal-title"></h2>
-      <div class="modal-content" id="modal-body"></div>
-    </div>
-  </div>
-
-  <script>
-    const ARTICLES = [
-      {
-        id: "2nm-gaa",
-        category: "Hardware",
-        readTime: "3 min de lectura",
-        title: "Nuevos procesadores de 2nm prometen un salto de 35% en eficiencia energética",
-        summary: "Los fabricantes de semiconductores aceleran la transición hacia nodos de 2 nanómetros con transistores Gate-All-Around para servidores y portátiles de próxima generación.",
-        paragraphs: [
-          "El paso a los nodos de 2 nanómetros marca un cambio estructural en el diseño de semiconductores al reemplazar las arquitecturas FinFET tradicionales por transistores Gate-All-Around (GAA), que rodean el canal por los cuatro lados para mejorar el control electrostático y reducir las fugas de corriente.",
-          "En equipos portátiles y estaciones de trabajo, esta mayor eficiencia se traduce en menor temperatura sostenida y mayor autonomía bajo cargas exigentes como compilación, edición multimedia o inferencia local de modelos.",
-          "En centros de datos, reducir el consumo por operación permite elevar la densidad de cómputo sin superar los límites térmicos y eléctricos de las instalaciones actuales."
-        ]
-      },
-      {
-        id: "linux-rust-drivers",
-        category: "Software",
-        readTime: "4 min de lectura",
-        title: "El kernel de Linux amplía el soporte nativo en Rust para controladores críticos",
-        summary: "La comunidad de desarrollo integra nuevos módulos escritos en Rust para reducir vulnerabilidades de memoria en subsistemas de red y almacenamiento.",
-        paragraphs: [
-          "La incorporación progresiva de Rust en el kernel de Linux busca mitigar una de las fuentes históricas de fallos de seguridad en sistemas operativos: los errores de gestión de memoria en código escrito en C.",
-          "Las nuevas abstracciones y controladores permiten aprovechar las garantías del compilador en tiempo de compilación sin renunciar al rendimiento ni a la compatibilidad con los subsistemas existentes.",
-          "Para administradores de sistemas y equipos de ingeniería, una base de controladores más segura reduce superficies de ataque y facilita el mantenimiento a largo plazo."
-        ]
-      },
-      {
-        id: "encrypted-routing-quic",
-        category: "Internet",
-        readTime: "3 min de lectura",
-        title: "Nuevos protocolos de enrutamiento cifrado mejoran la latencia y privacidad en la web",
-        summary: "Proveedores globales de infraestructura despliegan mejoras en DNS cifrado y transporte QUIC para acelerar la carga de aplicaciones web en redes móviles.",
-        paragraphs: [
-          "La combinación de QUIC sobre UDP y protocolos de resolución DNS cifrada (como DoH y DoT) reduce la cantidad de viajes de ida y vuelta necesarios para establecer conexiones seguras.",
-          "En redes celulares con mayor pérdida de paquetes o cambios frecuentes entre Wi-Fi y datos móviles, mantener el estado de conexión mejora la estabilidad y evita cortes perceptibles al usuario.",
-          "Además, cifrar las consultas y metadatos de conexión protege mejor la actividad de navegación frente a interferencias en redes intermedias."
-        ]
-      },
-      {
-        id: "ethereum-l2-throughput",
-        category: "Criptomonedas",
-        readTime: "4 min de lectura",
-        title: "Las redes de Capa 2 en Ethereum alcanzan nuevo récord de transacciones diarias",
-        summary: "La reducción de tarifas tras las últimas mejoras de disponibilidad de datos impulsa la adopción de rollups en aplicaciones descentralizadas.",
-        paragraphs: [
-          "Las soluciones de escalabilidad de Capa 2 (rollups optimistas y de conocimiento cero) continúan concentrando la mayor parte de la actividad transaccional del ecosistema Ethereum al procesar operaciones fuera de la cadena principal y publicar pruebas o datos comprimidos en ella.",
-          "Con costos de transacción más bajos y predecibles, aplicaciones de pagos, exchanges descentralizados y herramientas de gestión de activos resultan más viables para operaciones frecuentes de bajo monto.",
-          "El desafío clave para los próximos meses sigue siendo mejorar la interoperabilidad entre redes y simplificar la experiencia de usuario al mover fondos entre distintas capas."
-        ]
-      },
-      {
-        id: "pcie-gen6-ssds",
-        category: "Hardware",
-        readTime: "3 min de lectura",
-        title: "Unidades SSD PCIe 6.0 comienzan a llegar a entornos de trabajo de alto rendimiento",
-        summary: "El nuevo estándar duplica el ancho de banda por carril respecto a PCIe 5.0 y exige disipación térmica optimizada en controladoras de almacenamiento.",
-        paragraphs: [
-          "La interfaz PCIe 6.0 eleva la tasa de transferencia por carril con señalización PAM4 y codificación de baja latencia, abriendo paso a velocidades de lectura secuencial superiores a los 20 GB/s en configuraciones compatibles.",
-          "En flujos de trabajo de análisis de datos, bases de datos locales y carga de modelos pesados, reducir el cuello de entrada y salida acelera los tiempos de respuesta del sistema.",
-          "Al mismo tiempo, el consumo energético de las controladoras obliga a cuidar el flujo de aire o el disipador del slot para evitar throttling térmico."
-        ]
-      },
-      {
-        id: "webassembly-edge-runtimes",
-        category: "Software",
-        readTime: "4 min de lectura",
-        title: "WebAssembly gana terreno en el edge computing por su arranque casi instantáneo",
-        summary: "Equipos de desarrollo adoptan runtimes ligeros basados en Wasm para ejecutar microfunciones aisladas cerca del usuario con menor huella de memoria.",
-        paragraphs: [
-          "A diferencia de los contenedores tradicionales, los módulos compilados a WebAssembly se inicializan en milisegundos y corren dentro de entornos aislados con un consumo de memoria muy acotado.",
-          "Esto resulta especialmente útil en nodos edge distribuidos donde se procesan reglas de ruteo, autenticación, transformación de respuestas o filtros de tráfico sin acumular latencia de arranque en frío.",
-          "El ecosistema continúa madurando con interfaces estandarizadas (como WASI) para acceder de forma segura a red, archivos y configuración."
-        ]
-      },
-      {
-        id: "ipv6-adoption-networks",
-        category: "Internet",
-        readTime: "3 min de lectura",
-        title: "El despliegue de IPv6 avanza en redes residenciales y operadoras móviles",
-        summary: "La escasez de direcciones IPv4 y el crecimiento de dispositivos conectados impulsan la transición hacia conectividad nativa de sexta generación.",
-        paragraphs: [
-          "La adopción de IPv6 elimina la dependencia estricta de NAT en múltiples capas, facilitando conexiones directas extremo a extremo y simplificando la gestión de redes con gran cantidad de dispositivos.",
-          "Las redes móviles y los proveedores de banda ancha continúan combinando estrategias dual-stack y traducción para mantener compatibilidad con servicios que aún operan solo sobre IPv4.",
-          "Para quienes administran sitios o APIs, verificar el soporte IPv6 y los registros AAAA asegura una experiencia fluida en redes modernas."
-        ]
-      }
-    ];
-
-    const gridEl = document.getElementById("articles-grid");
-    const modalEl = document.getElementById("article-modal");
-    const modalTitleEl = document.getElementById("modal-title");
-    const modalCategoryEl = document.getElementById("modal-category");
-    const modalBodyEl = document.getElementById("modal-body");
-    const closeModalBtn = document.getElementById("close-modal");
-
-    function createCard(article) {
-      const card = document.createElement("article");
-      card.className = "card";
-
-      const body = document.createElement("div");
-      body.className = "card-body";
-
-      const meta = document.createElement("div");
-      meta.className = "meta";
-
-      const tag = document.createElement("span");
-      tag.className = "tag";
-      tag.textContent = article.category;
-
-      const readTime = document.createElement("span");
-      readTime.textContent = article.readTime;
-
-      meta.append(tag, readTime);
-
-      const h2 = document.createElement("h2");
-      h2.textContent = article.title;
-
-      const summary = document.createElement("p");
-      summary.textContent = article.summary;
-
-      body.append(meta, h2, summary);
-
-      const footer = document.createElement("div");
-      footer.className = "card-footer";
-
-      const btn = document.createElement("button");
-      btn.className = "btn-read";
-      btn.type = "button";
-      btn.dataset.id = article.id;
-      btn.textContent = "Leer noticia completa";
-
-      footer.appendChild(btn);
-      card.append(body, footer);
-      return card;
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
     }
 
-    function renderArticles(category = "Todas") {
-      const filtered = category === "Todas"
-        ? ARTICLES
-        : ARTICLES.filter((a) => a.category === category);
-
-      gridEl.replaceChildren(...filtered.map(createCard));
+    .hero-box {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.10), rgba(129, 140, 248, 0.08));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.35rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
     }
 
-    function openArticle(id) {
-      const article = ARTICLES.find((a) => a.id === id);
-      if (!article) return;
-
-      modalCategoryEl.textContent = `${article.category} • ${article.readTime}`;
-      modalTitleEl.textContent = article.title;
-
-      const paragraphs = article.paragraphs.map((text) => {
-        const p = document.createElement("p");
-        p.textContent = text;
-        return p;
-      });
-      modalBodyEl.replaceChildren(...paragraphs);
-      modalEl.classList.add("open");
+    .hero-title {
+      font-size: 1.6rem;
+      line-height: 1.25;
+      margin-bottom: 0.3rem;
     }
 
-    function closeArticle() {
-      modalEl.classList.remove("open");
+    .hero-subtitle {
+      color: var(--muted);
+      font-size: 0.94rem;
     }
 
-    document.addEventListener("click", (e) => {
-      const filterBtn = e.target.closest("[data-category]");
-      if (filterBtn) {
-        const cat = filterBtn.getAttribute("data-category");
-        document.querySelectorAll(".filter-btn").forEach((btn) => {
-          btn.classList.toggle("active", btn.getAttribute("data-category") === cat);
-        });
-        renderArticles(cat);
-        if (filterBtn.classList.contains("topic-chip")) {
-          document.querySelector("main").scrollIntoView({ behavior: "smooth" });
-        }
-        return;
-      }
+    .surprise-btn {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101c;
+      border: none;
+      padding: 0.65rem 1.1rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: opacity 0.2s, transform 0.15s;
+    }
 
-      const readBtn = e.target.closest(".btn-read");
-      if (readBtn) {
-        openArticle(readBtn.getAttribute("data-id"));
-      }
-    });
+    .surprise-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
 
-    closeModalBtn.addEventListener("click", closeArticle);
-    modalEl.addEventListener("click", (e) => {
-      if (e.target === modalEl) closeArticle();
-    });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeArticle();
-    });
+    /* 3 Bloques estáticos de Adsterra */
+    .ad-container {
+      margin: 1.3rem auto;
+      padding: 0.65rem;
+      background: rgba(19, 26, 38, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
 
-    renderArticles("Todas");
+    .ad-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
 
-    // Inicializa unidades de AdSense si el script está cargado y el sitio fue aprobado
-    document.querySelectorAll("ins.adsbygoogle").forEach(() => {
-      try {
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
-      } catch (err) {
-        // Sin acción si aún no está aprobado o bloqueado por políticas/CSP
-      }
-    });
-  </script>
-</body>
-</html>
+    .ad-frame {
+      border: 0;
+      background: transparent;
+      max-width: 100%;
+    }
+
+    /* Barra de búsqueda y filtros */
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.4rem;
+    }
+
+    .filters {
+      display: flex;
+      gap: 0.
