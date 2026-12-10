@@ -65,7 +65,7 @@
 
   <style>
     :root {
-      --bg-page: #0b192c;
+      --bg-page: #050d1a;
       --bg-card: rgba(255, 255, 255, 0.94);
       --bg-soft: #e2e8f0;
       --blue-deep: #0f3d6e;
@@ -74,8 +74,8 @@
       --sky-light: #e0f2fe;
       --text-main: #0f172a;
       --text-muted: #475569;
-      --border-color: rgba(148, 163, 184, 0.45);
-      --shadow: 0 8px 24px rgba(2, 12, 27, 0.16);
+      --border-color: rgba(56, 189, 248, 0.35);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -89,15 +89,15 @@
       overflow-x: hidden;
     }
 
-    /* Fondo tecnológico de código blurreado */
+    /* Fondo tecnológico de código blurreado bien visible */
     .code-bg-layer {
       position: fixed;
-      inset: -24px;
+      inset: -20px;
       z-index: -2;
       background:
-        radial-gradient(circle at 15% 20%, rgba(14, 165, 233, 0.24), transparent 45%),
-        radial-gradient(circle at 85% 75%, rgba(29, 78, 216, 0.28), transparent 50%),
-        linear-gradient(160deg, #071324 0%, #0d223d 55%, #09182c 100%);
+        radial-gradient(circle at 20% 25%, rgba(14, 165, 233, 0.22), transparent 50%),
+        radial-gradient(circle at 80% 75%, rgba(37, 99, 235, 0.25), transparent 55%),
+        linear-gradient(160deg, #040b16 0%, #09182f 50%, #050e1d 100%);
       overflow: hidden;
       pointer-events: none;
     }
@@ -105,29 +105,30 @@
     .code-bg-stream {
       position: absolute;
       inset: 0;
-      padding: 24px;
+      padding: 20px;
       font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
-      font-size: 0.92rem;
-      line-height: 1.75;
-      color: rgba(125, 211, 252, 0.22);
+      font-size: 1rem;
+      line-height: 1.7;
+      color: rgba(56, 189, 248, 0.42);
+      text-shadow: 0 0 8px rgba(14, 165, 233, 0.35);
       white-space: pre-wrap;
       user-select: none;
-      filter: blur(2.6px);
-      transform: scale(1.04);
+      filter: blur(2.2px);
+      transform: scale(1.03);
     }
 
     .code-bg-overlay {
       position: fixed;
       inset: 0;
       z-index: -1;
-      background: rgba(226, 232, 240, 0.72);
-      backdrop-filter: blur(4px);
+      background: rgba(5, 13, 26, 0.35);
       pointer-events: none;
     }
 
     /* Barra superior de cotizaciones */
     .ticker-bar {
-      background: rgba(15, 61, 110, 0.96);
+      background: rgba(8, 28, 54, 0.92);
+      backdrop-filter: blur(6px);
       color: #f8fafc;
       font-size: 0.82rem;
       padding: 7px 16px;
@@ -136,12 +137,12 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 10px;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.3);
     }
     .ticker-items { display: flex; gap: 18px; flex-wrap: wrap; }
     .ticker-badge {
-      background: rgba(14, 165, 233, 0.24);
-      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(14, 165, 233, 0.25);
+      border: 1px solid rgba(56, 189, 248, 0.5);
       padding: 2px 8px;
       border-radius: 999px;
       color: #bae6fd;
@@ -150,11 +151,12 @@
 
     /* Cabecera y Navegación */
     header {
-      background: linear-gradient(135deg, rgba(15, 61, 110, 0.96) 0%, rgba(29, 78, 216, 0.94) 60%, rgba(14, 165, 233, 0.92) 100%);
+      background: linear-gradient(135deg, rgba(12, 45, 85, 0.92) 0%, rgba(29, 78, 216, 0.88) 60%, rgba(14, 165, 233, 0.85) 100%);
+      backdrop-filter: blur(8px);
       color: #ffffff;
       padding: 22px 16px;
       box-shadow: var(--shadow);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
     }
     .header-inner {
       max-width: 1200px;
@@ -178,7 +180,7 @@
       height: 11px;
       border-radius: 50%;
       background: #38bdf8;
-      box-shadow: 0 0 10px #38bdf8;
+      box-shadow: 0 0 12px #38bdf8;
     }
     .brand p { font-size: 0.9rem; color: #e0f2fe; }
 
@@ -190,611 +192,6 @@
     .filter-btn {
       background: rgba(255, 255, 255, 0.16);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.32);
+      border: 1px solid rgba(255, 255, 255, 0.35);
       padding: 8px 14px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.88rem;
-      transition: all 0.2s;
-    }
-    .filter-btn:hover, .filter-btn.active {
-      background: #ffffff;
-      color: var(--blue-deep);
-    }
-
-    /* Contenedor principal */
-    .container {
-      max-width: 1200px;
-      margin: 22px auto;
-      padding: 0 16px;
-    }
-
-    /* Espacios Publicitarios */
-    .ad-box {
-      background: var(--bg-card);
-      backdrop-filter: blur(8px);
-      border: 1px solid var(--border-color);
-      border-radius: 10px;
-      padding: 10px;
-      text-align: center;
-      margin-bottom: 22px;
-      position: relative;
-      box-shadow: var(--shadow);
-      overflow-x: auto;
-    }
-    .ad-label {
-      display: block;
-      width: fit-content;
-      margin: 0 auto 6px auto;
-      font-size: 0.68rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--blue-primary);
-      background: var(--sky-light);
-      padding: 2px 8px;
-      border-radius: 4px;
-      font-weight: 700;
-    }
-    .ad-slot-inner {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 50px;
-    }
-
-    /* Layout Grid */
-    .main-grid {
-      display: grid;
-      grid-template-columns: 1fr 325px;
-      gap: 24px;
-    }
-    @media (max-width: 900px) {
-      .main-grid { grid-template-columns: 1fr; }
-    }
-
-    /* Barra de estado de actualización */
-    .status-bar {
-      background: var(--bg-card);
-      backdrop-filter: blur(8px);
-      border-left: 4px solid var(--sky-accent);
-      border-top: 1px solid var(--border-color);
-      border-right: 1px solid var(--border-color);
-      border-bottom: 1px solid var(--border-color);
-      padding: 10px 14px;
-      border-radius: 8px;
-      margin-bottom: 18px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      box-shadow: var(--shadow);
-    }
-
-    /* Tarjetas de Noticias */
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 20px;
-    }
-    article.card {
-      background: var(--bg-card);
-      backdrop-filter: blur(8px);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: var(--shadow);
-      transition: transform 0.2s, border-color 0.2s;
-    }
-    article.card:hover {
-      transform: translateY(-3px);
-      border-color: var(--sky-accent);
-    }
-    .card img {
-      width: 100%;
-      height: 175px;
-      object-fit: cover;
-      background: var(--bg-soft);
-    }
-    .card-body {
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      font-size: 0.78rem;
-    }
-    .cat-tag {
-      background: var(--sky-light);
-      color: var(--blue-deep);
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
-    .card h2 {
-      font-size: 1.08rem;
-      color: var(--blue-deep);
-      margin-bottom: 8px;
-      line-height: 1.35;
-    }
-    .card p {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      flex: 1;
-      margin-bottom: 14px;
-    }
-    .read-btn {
-      background: linear-gradient(90deg, var(--blue-primary), var(--sky-accent));
-      color: #ffffff;
-      border: none;
-      padding: 10px 14px;
-      border-radius: 8px;
-      font-weight: 600;
-      cursor: pointer;
-      text-align: center;
-      transition: opacity 0.2s;
-    }
-    .read-btn:hover { opacity: 0.92; }
-
-    /* Sidebar */
-    aside .widget {
-      background: var(--bg-card);
-      backdrop-filter: blur(8px);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 20px;
-      box-shadow: var(--shadow);
-    }
-    aside h3 {
-      color: var(--blue-deep);
-      font-size: 1rem;
-      border-bottom: 2px solid var(--sky-light);
-      padding-bottom: 8px;
-      margin-bottom: 12px;
-    }
-    .topic-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 8px;
-    }
-    .topic-pill {
-      background: var(--sky-light);
-      color: var(--blue-deep);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: none;
-      cursor: pointer;
-    }
-    .topic-pill:hover {
-      background: var(--sky-accent);
-      color: #ffffff;
-    }
-
-    /* Modal de Lectura de Artículo */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.78);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 1000;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-box {
-      background: #ffffff;
-      max-width: 660px;
-      width: 100%;
-      border-radius: 14px;
-      padding: 24px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-      border-top: 5px solid var(--sky-accent);
-      max-height: 90vh;
-      overflow-y: auto;
-    }
-
-    footer {
-      background: rgba(15, 61, 110, 0.96);
-      color: #cbd5e1;
-      text-align: center;
-      padding: 24px 16px;
-      margin-top: 40px;
-      font-size: 0.88rem;
-      border-top: 1px solid rgba(56, 189, 248, 0.25);
-    }
-    footer a {
-      color: #7dd3fc;
-      text-decoration: none;
-      margin: 0 8px;
-    }
-    footer a:hover { text-decoration: underline; }
-  </style>
-</head>
-<body>
-
-  <!-- Fondo de código desenfocado -->
-  <div class="code-bg-layer" aria-hidden="true">
-    <div class="code-bg-stream" id="codeBackgroundStream"></div>
-  </div>
-  <div class="code-bg-overlay" aria-hidden="true"></div>
-
-  <!-- Barra superior -->
-  <div class="ticker-bar">
-    <div class="ticker-items">
-      <span><strong>BTC:</strong> $96,420 <span class="ticker-badge">+2.4%</span></span>
-      <span><strong>ETH:</strong> $3,410 <span class="ticker-badge">+1.8%</span></span>
-      <span><strong>SOL:</strong> $215 <span class="ticker-badge">+4.1%</span></span>
-    </div>
-    <div>Edición Automática Diaria • Tecnología, Hardware, Software, Internet &amp; Cripto</div>
-  </div>
-
-  <!-- Cabecera -->
-  <header>
-    <div class="header-inner">
-      <div class="brand">
-        <h1><span class="dot"></span> TechPulse</h1>
-        <p>Noticias de tecnología, hardware, software, internet y criptomonedas</p>
-      </div>
-      <nav aria-label="Categorías de noticias">
-        <button class="filter-btn active" data-cat="Todas">Todas</button>
-        <button class="filter-btn" data-cat="Hardware">Hardware</button>
-        <button class="filter-btn" data-cat="Software">Software</button>
-        <button class="filter-btn" data-cat="Internet">Internet</button>
-        <button class="filter-btn" data-cat="Cripto">Criptomonedas</button>
-      </nav>
-    </div>
-  </header>
-
-  <div class="container">
-    <!-- BANNER SUPERIOR 728x90 -->
-    <div class="ad-box" id="ad-slot-top">
-      <span class="ad-label">Publicidad</span>
-      <div class="ad-slot-inner">
-        <script>
-          atOptions = {
-            'key' : '63c150e4ba1a98f0c3cda3a3c225a340',
-            'format' : 'iframe',
-            'height' : 90,
-            'width' : 728,
-            'params' : {}
-          };
-        </script>
-        <script data-cfasync="false" src="https://bauval.org/22/63c150e4ba1a98f0c3cda3a3c225a340"></script>
-      </div>
-    </div>
-
-    <div class="status-bar">
-      <span id="last-update-label">Cargando últimas noticias...</span>
-      <span>Cobertura: Tecnología • Software • Internet • Cripto</span>
-    </div>
-
-    <div class="main-grid">
-      <main>
-        <section class="news-grid" id="news-container-top" aria-label="Noticias destacadas"></section>
-
-        <!-- BANNER INTERMEDIO 320x50 -->
-        <div class="ad-box" id="ad-slot-mid-feed" style="margin-top: 22px;">
-          <span class="ad-label">Publicidad</span>
-          <div class="ad-slot-inner">
-            <script>
-              atOptions = {
-                'key' : '233cadc24cf5d90fff9cf4fe3e97b2bf',
-                'format' : 'iframe',
-                'height' : 50,
-                'width' : 320,
-                'params' : {}
-              };
-            </script>
-            <script data-cfasync="false" src="https://bauval.org/22/233cadc24cf5d90fff9cf4fe3e97b2bf"></script>
-          </div>
-        </div>
-
-        <section class="news-grid" id="news-container-bottom" style="margin-top: 20px;" aria-label="Más noticias tecnológicas"></section>
-
-        <!-- NATIVE BANNER INFERIOR -->
-        <div class="ad-box" id="ad-slot-native" style="margin-top: 22px;">
-          <span class="ad-label">Contenido Patrocinado</span>
-          <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/34d7fdc8c4b9e4582bd6b99e4d58abb9"></script>
-          <div id="container-34d7fdc8c4b9e4582bd6b99e4d58abb9"></div>
-        </div>
-      </main>
-
-      <!-- Barra lateral -->
-      <aside>
-        <!-- BANNER LATERAL 1: 300x250 -->
-        <div class="ad-box" id="ad-slot-sidebar">
-          <span class="ad-label">Publicidad</span>
-          <div class="ad-slot-inner" style="min-height: 250px;">
-            <script>
-              atOptions = {
-                'key' : '5f9ce690c443bb54279a1e9371ca7b31',
-                'format' : 'iframe',
-                'height' : 250,
-                'width' : 300,
-                'params' : {}
-              };
-            </script>
-            <script data-cfasync="false" src="https://bauval.org/22/5f9ce690c443bb54279a1e9371ca7b31"></script>
-          </div>
-        </div>
-
-        <div class="widget">
-          <h3>Temas Indexados</h3>
-          <p style="font-size:0.86rem; color:var(--text-muted);">
-            Filtrá las noticias diarias por vertical tecnológica o explorá nuestro índice estructurado:
-          </p>
-          <div class="topic-links">
-            <button class="topic-pill" onclick="seleccionarCategoria('Todas')">#Tecnología</button>
-            <button class="topic-pill" onclick="seleccionarCategoria('Hardware')">#Hardware</button>
-            <button class="topic-pill" onclick="seleccionarCategoria('Software')">#Software</button>
-            <button class="topic-pill" onclick="seleccionarCategoria('Internet')">#Internet</button>
-            <button class="topic-pill" onclick="seleccionarCategoria('Cripto')">#Criptomonedas</button>
-          </div>
-        </div>
-
-        <!-- BANNER LATERAL 2: 160x300 -->
-        <div class="ad-box" id="ad-slot-sidebar-bottom">
-          <span class="ad-label">Publicidad</span>
-          <div class="ad-slot-inner" style="min-height: 300px;">
-            <script>
-              atOptions = {
-                'key' : '0f1fb4b5082b5a63d1401782efba8360',
-                'format' : 'iframe',
-                'height' : 300,
-                'width' : 160,
-                'params' : {}
-              };
-            </script>
-            <script data-cfasync="false" src="https://bauval.org/22/0f1fb4b5082b5a63d1401782efba8360"></script>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-
-  <!-- MODAL DE LECTURA DE ARTÍCULO -->
-  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true">
-    <div class="modal-box">
-      <span class="cat-tag" id="modalCat">Categoría</span>
-      <h2 id="modalTitle" style="color:var(--blue-deep); margin:10px 0;">Título</h2>
-      <p id="modalMeta" style="font-size:0.82rem; color:var(--text-muted); margin-bottom:14px;"></p>
-      <img id="modalImg" src="" alt="" style="width:100%; max-height:260px; object-fit:cover; border-radius:8px; margin-bottom:14px;" />
-      <p id="modalSummary" style="font-size:1rem; color:var(--text-main); margin-bottom:18px;"></p>
-      <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
-        <a id="modalOriginalLink" href="#" target="_blank" rel="noopener noreferrer" class="read-btn" style="text-decoration:none;">Leer fuente original completa ↗</a>
-        <button class="filter-btn" style="background:var(--bg-soft); color:var(--text-main);" onclick="cerrarModal()">Cerrar</button>
-      </div>
-    </div>
-  </div>
-
-  <footer>
-    <p>&copy; 2026 TechPulse • Portal Tecnológico Automatizado • Todos los derechos reservados.</p>
-    <p style="margin-top:8px;">
-      <a href="https://alerizzo2403.github.io/">Inicio</a> •
-      <a href="https://alerizzo2403.github.io/noticias.json">Feed JSON</a> •
-      <a href="https://alerizzo2403.github.io/sitemap.xml">Sitemap XML</a>
-    </p>
-  </footer>
-
-  <script>
-    const SNIPPET_CODIGO = `const pipeline = async (feeds) => {
-  const batch = await Promise.all(feeds.map(f => fetch(f.endpoint, { cache: 'no-store' })));
-  return batch.flatMap(res => res.items).filter(item => item.verified && item.latencyMs < 180);
-};
-
-class KernelTelemetry {
-  constructor(nodeId, arch = 'arm64-2nm') {
-    this.nodeId = nodeId;
-    this.arch = arch;
-    this.hashRate = 0x7f4a9c2e;
-  }
-  tick(cycles = 1024) {
-    const entropy = (this.hashRate ^ (cycles << 3)) >>> 0;
-    return { node: this.nodeId, arch: this.arch, digest: entropy.toString(16) };
-  }
-}
-
-export function verifyBlockProof(merkleRoot, nonce) {
-  const targetPrefix = '0000x';
-  const payload = \`\${merkleRoot}:\${nonce}:\${Date.now().toString(36)}\`;
-  return payload.length > 16 ? targetPrefix + payload.slice(-12) : null;
-}
-
-`;
-
-    function poblarFondoCodigo() {
-      const target = document.getElementById("codeBackgroundStream");
-      if (!target) return;
-      target.textContent = SNIPPET_CODIGO.repeat(18);
-    }
-
-    const RESPALDO_NOTICIAS = [
-      {
-        id: 1,
-        categoria: "Hardware",
-        titulo: "Nuevos procesadores de 2nm prometen un salto de 35% en eficiencia energética",
-        resumen: "Los fabricantes de semiconductores aceleran la transición hacia nodos de 2 nanómetros con transistores Gate-All-Around para servidores y portátiles de próxima generación.",
-        fuente: "TechPulse Archivo",
-        url_original: "https://alerizzo2403.github.io/",
-        imagen: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
-        fecha: "Edición inicial"
-      },
-      {
-        id: 2,
-        categoria: "Software",
-        titulo: "El kernel de Linux amplía el soporte nativo en Rust para controladores críticos",
-        resumen: "La comunidad de desarrollo integra nuevos módulos escritos en Rust para reducir vulnerabilidades de memoria en subsistemas de red y almacenamiento.",
-        fuente: "TechPulse Archivo",
-        url_original: "https://alerizzo2403.github.io/",
-        imagen: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-        fecha: "Edición inicial"
-      },
-      {
-        id: 3,
-        categoria: "Internet",
-        titulo: "Nuevos protocolos de enrutamiento cifrado mejoran la latencia y privacidad en la web",
-        resumen: "Proveedores globales de infraestructura despliegan mejoras en DNS cifrado y transporte QUIC para acelerar la carga de aplicaciones web en redes móviles.",
-        fuente: "TechPulse Archivo",
-        url_original: "https://alerizzo2403.github.io/",
-        imagen: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
-        fecha: "Edición inicial"
-      },
-      {
-        id: 4,
-        categoria: "Cripto",
-        titulo: "Las redes de Capa 2 en Ethereum alcanzan nuevo récord de transacciones diarias",
-        resumen: "La reducción de tarifas tras las últimas mejoras de disponibilidad de datos impulsa la adopción de rollups en aplicaciones descentralizadas.",
-        fuente: "TechPulse Archivo",
-        url_original: "https://alerizzo2403.github.io/",
-        imagen: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=80",
-        fecha: "Edición inicial"
-      }
-    ];
-
-    let todasLasNoticias = [];
-    let categoriaActiva = "Todas";
-
-    function actualizarEsquemaDinamico(noticias) {
-      const schemaEl = document.getElementById("dynamic-news-schema");
-      if (!schemaEl || !noticias.length) return;
-      const itemList = {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Últimas noticias de tecnología, software, internet y criptomonedas",
-        "itemListElement": noticias.slice(0, 15).map((n, index) => ({
-          "@type": "ListItem",
-          "position": index + 1,
-          "item": {
-            "@type": "NewsArticle",
-            "headline": n.titulo,
-            "description": n.resumen,
-            "articleSection": n.categoria,
-            "image": n.imagen,
-            "url": n.url_original && n.url_original !== "#" ? n.url_original : "https://alerizzo2403.github.io/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "TechPulse"
-            }
-          }
-        }))
-      };
-      schemaEl.textContent = JSON.stringify(itemList);
-    }
-
-    function plantillaTarjeta(noticia) {
-      return `
-        <article class="card">
-          <img src="${noticia.imagen}" alt="${noticia.titulo}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'" />
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="cat-tag">${noticia.categoria}</span>
-              <time>${noticia.fecha}</time>
-            </div>
-            <h2>${noticia.titulo}</h2>
-            <p>${noticia.resumen}</p>
-            <button class="read-btn" onclick="abrirNoticia(${noticia.id})">Leer noticia completa</button>
-          </div>
-        </article>
-      `;
-    }
-
-    function renderizarNoticias() {
-      const topCont = document.getElementById("news-container-top");
-      const bottomCont = document.getElementById("news-container-bottom");
-      const midBanner = document.getElementById("ad-slot-mid-feed");
-
-      const filtradas = categoriaActiva === "Todas"
-        ? todasLasNoticias
-        : todasLasNoticias.filter(n => n.categoria.toLowerCase() === categoriaActiva.toLowerCase());
-
-      if (!filtradas.length) {
-        topCont.innerHTML = "<p>No hay noticias disponibles en esta categoría por el momento.</p>";
-        bottomCont.innerHTML = "";
-        midBanner.style.display = "none";
-        return;
-      }
-
-      const corte = Math.ceil(filtradas.length / 2);
-      const primeraMitad = filtradas.slice(0, corte);
-      const segundaMitad = filtradas.slice(corte);
-
-      topCont.innerHTML = primeraMitad.map(plantillaTarjeta).join("");
-      bottomCont.innerHTML = segundaMitad.map(plantillaTarjeta).join("");
-      midBanner.style.display = segundaMitad.length ? "block" : "none";
-    }
-
-    function seleccionarCategoria(cat) {
-      categoriaActiva = cat;
-      document.querySelectorAll(".filter-btn[data-cat]").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.cat.toLowerCase() === cat.toLowerCase());
-      });
-      renderizarNoticias();
-    }
-
-    function abrirNoticia(id) {
-      const noticia = todasLasNoticias.find(n => n.id === id);
-      if (!noticia) return;
-
-      document.getElementById("modalCat").textContent = noticia.categoria;
-      document.getElementById("modalTitle").textContent = noticia.titulo;
-      document.getElementById("modalMeta").textContent = `Publicado: ${noticia.fecha} • Fuente: ${noticia.fuente}`;
-      document.getElementById("modalImg").src = noticia.imagen;
-      document.getElementById("modalImg").alt = noticia.titulo;
-      document.getElementById("modalSummary").textContent = noticia.resumen;
-      document.getElementById("modalOriginalLink").href = noticia.url_original;
-
-      document.getElementById("articleModal").classList.add("open");
-    }
-
-    function cerrarModal() {
-      document.getElementById("articleModal").classList.remove("open");
-    }
-
-    async function cargarNoticias() {
-      const label = document.getElementById("last-update-label");
-      try {
-        const resp = await fetch(`noticias.json?v=${Date.now()}`);
-        if (!resp.ok) throw new Error("Aún no se generó noticias.json");
-        const data = await resp.json();
-        todasLasNoticias = data.noticias && data.noticias.length ? data.noticias : RESPALDO_NOTICIAS;
-        label.textContent = `Última actualización automática: ${data.ultima_actualizacion}`;
-      } catch (e) {
-        todasLasNoticias = RESPALDO_NOTICIAS;
-        label.textContent = "Edición tecnológica activa";
-      }
-      actualizarEsquemaDinamico(todasLasNoticias);
-      renderizarNoticias();
-    }
-
-    document.querySelectorAll(".filter-btn[data-cat]").forEach(btn => {
-      btn.addEventListener("click", () => seleccionarCategoria(btn.dataset.cat));
-    });
-
-    document.addEventListener("DOMContentLoaded", () => {
-      poblarFondoCodigo();
-      cargarNoticias();
-    });
-  </script>
-
-  <!-- Popunder automático -->
-  <script data-cfasync="false" src="https://abscloud.org/1/1d59d0111d833a25ca701d2d15c3fb80"></script>
-
-  <!-- Social Bar automática -->
-  <script data-cfasync="false" src="https://bauval.org/14/6d58112dede817e0a802db0c500a4969"></script>
-</body>
-</html>
+      border-
