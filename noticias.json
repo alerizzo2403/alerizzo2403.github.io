@@ -1,7 +1,46 @@
 {
-  "ultima_actualizacion": "2026-12-12 21:36 UTC",
+  "ultima_actualizacion": "2026-12-13 09:27 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "6cd292dc4f5e",
+      "categoria": "Nuevo Software",
+      "titulo": "La psicología dice que la relación de los padres con los hijos adultos puede ser determinante para mantener un vínculo cercano con los nietos",
+      "resumen": "Una parte fundamental y necesaria en una familia es la ayuda en la educación de los nietos por parte de sus abuelos. Todo requiere de coordinación entre los adultos, hablando de cómo y cuándo se necesita dicha ayuda. El grado de proximidad que tienen los nietos con los abuelos también está relacionado con el tipo...",
+      "contenido": "Una parte fundamental y necesaria en una familia es la ayuda en la educación de los nietos por parte de sus abuelos. Todo requiere de coordinación entre los adultos, hablando de cómo y cuándo se necesita dicha ayuda. El grado de proximidad que tienen los nietos con los abuelos también está relacionado con el tipo...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/nuevo/psicologia-dice-que-relacion-padres-hijos-adultos-puede-ser-determinante-para-mantener-vinculo-cercano-nietos",
+      "url_original": "https://www.genbeta.com/nuevo/psicologia-dice-que-relacion-padres-hijos-adultos-puede-ser-determinante-para-mantener-vinculo-cercano-nietos",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-13 09:01",
+      "timestamp": 1797148881
+    },
+    {
+      "id": "def517a31f9c",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Game-Key Cards, códigos en caja y discos que solo desbloquean: cómo saber si tu juego físico lleva el juego dentro",
+      "resumen": "Comprar un juego en formato físico hace tiempo que era sinónimo de poder utilizarlo para jugar directamente al introducirlo en la consola. Aunque la caja tenga el mismo aspecto de siempre y el producto se venda como versión en formato físico, cada vez nos encontramos con más excepciones: cartuchos y/o discos que...",
+      "contenido": "Comprar un juego en formato físico hace tiempo que era sinónimo de poder utilizarlo para jugar directamente al introducirlo en la consola. Aunque la caja tenga el mismo aspecto de siempre y el producto se venda como versión en formato físico, cada vez nos encontramos con más excepciones: cartuchos y/o discos que...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/equipos/game-key-cards-codigos-descarga-juegos-fisicos/",
+      "url_original": "https://hardzone.es/noticias/equipos/game-key-cards-codigos-descarga-juegos-fisicos/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-13 08:01",
+      "timestamp": 1797148878
+    },
+    {
+      "id": "bbab0dd0c3d0",
+      "categoria": "Criptomonedas",
+      "titulo": "La Guerra Poscuántica de Bitcoin y cómo ganarla",
+      "resumen": "Se está gestando una nueva guerra en Bitcoin, la de la migración poscuántica, que ya divide a la comunidad en ocho frentes. La nota La Guerra Poscuántica de Bitcoin y cómo ganarla se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Se está gestando una nueva guerra en Bitcoin, la de la migración poscuántica, que ya divide a la comunidad en ocho frentes. La nota La Guerra Poscuántica de Bitcoin y cómo ganarla se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/editorial/guerra-poscuantica-bitcoin-como-ganarla/",
+      "url_original": "https://www.criptonoticias.com/editorial/guerra-poscuantica-bitcoin-como-ganarla/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-13 07:00",
+      "timestamp": 1797145200
+    },
     {
       "id": "52a8784516c4",
       "categoria": "Criptomonedas",
@@ -120,19 +159,6 @@
       "timestamp": 1797096687
     },
     {
-      "id": "a907bbf094dd",
-      "categoria": "Criptomonedas",
-      "titulo": "Usuarios de Solana terminan pagando casi USD 10 millones por un ataque a DeFi",
-      "resumen": "Un atacante obtuvo unos USD 5,19 millones al explotar una falla en el protocolo Hylo. El impacto alcanzó directamente a los depositantes. La nota Usuarios de Solana terminan pagando casi USD 10 millones por un ataque a DeFi se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Un atacante obtuvo unos USD 5,19 millones al explotar una falla en el protocolo Hylo. El impacto alcanzó directamente a los depositantes. La nota Usuarios de Solana terminan pagando casi USD 10 millones por un ataque a DeFi se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/seguridad-bitcoin/usuarios-solana-terminan-pagando-casi-usd-10-millones/",
-      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/usuarios-solana-terminan-pagando-casi-usd-10-millones/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-12 17:30",
-      "timestamp": 1797096647
-    },
-    {
       "id": "28ad9874ce65",
       "categoria": "Nuevo Software",
       "titulo": "Si pinchas y el coche queda inmovilizado, la baliza V-16 avisa de dónde está. Circular sin rueda de repuesto ni alternativa puede acarrear...",
@@ -198,32 +224,6 @@
       "timestamp": 1797080602
     },
     {
-      "id": "6e132ea65b90",
-      "categoria": "Nuevo Software",
-      "titulo": "La psicología dice que las personas que hablan alto y a veces gritan no son agresivas, en realidad sienten las emociones con más fuerza que...",
-      "resumen": "A veces, en nuestras historias somos capaces de subir el volumen de la voz (que se aprecia fácilmente) cuando nos ilusionamos. También podemos subir el volumen de la voz en una discusión. Sin embargo, esto no quiere decir que las personas que suelen hablar en voz más alta experimenten la emoción más intensamente ....",
-      "contenido": "A veces, en nuestras historias somos capaces de subir el volumen de la voz (que se aprecia fácilmente) cuando nos ilusionamos. También podemos subir el volumen de la voz en una discusión. Sin embargo, esto no quiere decir que las personas que suelen hablar en voz más alta experimenten la emoción más intensamente ....",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/nuevo/psicologia-dice-que-personas-que-hablan-alto-a-veces-gritan-no-agresivas-realidad-sienten-emociones-fuerza-que-resto-1",
-      "url_original": "https://www.genbeta.com/nuevo/psicologia-dice-que-personas-que-hablan-alto-a-veces-gritan-no-agresivas-realidad-sienten-emociones-fuerza-que-resto-1",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-12 14:01",
-      "timestamp": 1797080480
-    },
-    {
-      "id": "1e57326344b9",
-      "categoria": "Nueva Tecnología",
-      "titulo": "La mejor forma de jugar Game Boy en 2026: FunnyPlaying FPGB Mini vs Analogue Pocket vs ModRetro Chromatic",
-      "resumen": "Si bien es cierto que la forma cómoda de volver a disfrutar de los juegos que se lanzaron para la Game Boy es utilizando una consola retro vía emulación, si queremos disfrutar de una experiencia similar a la original, debemos utilizar una consola con un FPGA que emule el hardware original como la FunnyPlaying FPGB...",
-      "contenido": "Si bien es cierto que la forma cómoda de volver a disfrutar de los juegos que se lanzaron para la Game Boy es utilizando una consola retro vía emulación, si queremos disfrutar de una experiencia similar a la original, debemos utilizar una consola con un FPGA que emule el hardware original como la FunnyPlaying FPGB...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/consolas-jugar-cartuchos-juegos-game-boy/",
-      "url_original": "https://hardzone.es/noticias/equipos/consolas-jugar-cartuchos-juegos-game-boy/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-12 10:33",
-      "timestamp": 1797071634
-    },
-    {
       "id": "86fc5200eadd",
       "categoria": "Avances Tecnológicos",
       "titulo": "Avances tecnológicos de Italia y Francia en materia de defensa en VNDE 2026.",
@@ -278,9 +278,9 @@
     {
       "id": "a5d4ad4d00aa",
       "categoria": "Juegos y Reseñas",
-      "titulo": "Raider Kid and the Ruby Chest: análisis y veredicto",
-      "resumen": "Raider Kid and the Ruby Chest: análisis y veredicto games.gg",
-      "contenido": "Raider Kid and the Ruby Chest: análisis y veredicto games.gg\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
+      "titulo": "Raider Kid and the Ruby Chest: análisis y veredicto final",
+      "resumen": "Raider Kid and the Ruby Chest: análisis y veredicto final games.gg",
+      "contenido": "Raider Kid and the Ruby Chest: análisis y veredicto final games.gg\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
       "fuente": "games.gg",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XczVhRkdfV1J0YTZnOUVDa3l3bFdoRkpXM3BWeHpuaEM1TndzeGM1WmtaRnZwbjVabUFqamo1OEdkVUdYOHlhOHkycWJMV3poRGk4TkJzcUJaZGRsU3BiNmV6X3NJSWdE?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XczVhRkdfV1J0YTZnOUVDa3l3bFdoRkpXM3BWeHpuaEM1TndzeGM1WmtaRnZwbjVabUFqamo1OEdkVUdYOHlhOHkycWJMV3poRGk4TkJzcUJaZGRsU3BiNmV6X3NJSWdE?oc=5",
@@ -354,6 +354,19 @@
       "timestamp": 1791356400
     },
     {
+      "id": "3cf485399cb7",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis de Marvel's Wolverine",
+      "resumen": "Análisis de Marvel's Wolverine games.gg",
+      "contenido": "Análisis de Marvel's Wolverine games.gg\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
+      "fuente": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Sk5sWEk4MEhrdTFpTXRSVlI4NjcwTXdzQzJUUlk4OFduVjRnR0ZNUDAwcXo1UmYzNzlJd1IxT3BrT3luMmhwbHZyU0JZTkVWcHE5UXhfdw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Sk5sWEk4MEhrdTFpTXRSVlI4NjcwTXdzQzJUUlk4OFduVjRnR0ZNUDAwcXo1UmYzNzlJd1IxT3BrT3luMmhwbHZyU0JZTkVWcHE5UXhfdw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-09-15 07:00",
+      "timestamp": 1789455600
+    },
+    {
       "id": "685b720894cb",
       "categoria": "Juegos y Reseñas",
       "titulo": "Análisis de Marvel: Lobezno",
@@ -365,19 +378,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-09-10 07:00",
       "timestamp": 1789023600
-    },
-    {
-      "id": "f7b09b6c5472",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis Captain Tsubasa 2 World Fighters: Un videojuego que mejora para marcar gol, pero que sin llegar a romper la red",
-      "resumen": "Análisis Captain Tsubasa 2 World Fighters: Un videojuego que mejora para marcar gol, pero que sin llegar a romper la red Vandal",
-      "contenido": "Análisis Captain Tsubasa 2 World Fighters: Un videojuego que mejora para marcar gol, pero que sin llegar a romper la red Vandal\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVVWLWVqR3BjZ3FkMHRtMjJDTTJ4Yy1qWTNRZ2Fza2x3eDd0UW5QQldTM0ZreVZZby03NWNqZFlVbXpxQ2lCdTJXMEFGaXpHQkxUMWt1aGllMUNVcElqZnd1aXJhV01tYVc5Y1NiTnpLN3NaanlKbGIzbmRyc2x1bHpocFpFZDhf0gGOAUFVX3lxTFAyeDUxdExkYlczUHEtWDhRTllPajJXalhlUFY0SFJqRDdSRE5wUVE5NWhaX0lpRXZyU0M2T1p6N3ZLd2RqRVluTDYyQ3Z4UHdKVmRTQzFPTTA2eXNjdkc1MjYxazdRM1Q1UEd0QkRZaFM4cmhGZU02Z3BONGRWYjRLYWRCaDJnUS0xNW5RS2c?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVVWLWVqR3BjZ3FkMHRtMjJDTTJ4Yy1qWTNRZ2Fza2x3eDd0UW5QQldTM0ZreVZZby03NWNqZFlVbXpxQ2lCdTJXMEFGaXpHQkxUMWt1aGllMUNVcElqZnd1aXJhV01tYVc5Y1NiTnpLN3NaanlKbGIzbmRyc2x1bHpocFpFZDhf0gGOAUFVX3lxTFAyeDUxdExkYlczUHEtWDhRTllPajJXalhlUFY0SFJqRDdSRE5wUVE5NWhaX0lpRXZyU0M2T1p6N3ZLd2RqRVluTDYyQ3Z4UHdKVmRTQzFPTTA2eXNjdkc1MjYxazdRM1Q1UEd0QkRZaFM4cmhGZU02Z3BONGRWYjRLYWRCaDJnUS0xNW5RS2c?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-30 07:00",
-      "timestamp": 1788073200
     },
     {
       "id": "ba343e9cecc9",
@@ -419,6 +419,19 @@
       "timestamp": 1783666800
     },
     {
+      "id": "37e0d985ced6",
+      "categoria": "Biotecnología",
+      "titulo": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos",
+      "resumen": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos Infobae",
+      "contenido": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos Infobae",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0ZQVU5qVmY3cFNMWEtKUUg5bW13TVhtZlpJeDAxcHhWOUhJdkZPRG5nQVZZaWt5RHV2eXJWaGZwMmVHakRTTjRpU3daTl93NHRVblJwOTJiS1JEUEtZSk1SOHhVVVpuT0RsaTBvY2tEdDlDUUdqbzBzQkdMQVd0MzdDRUN2N0pxZE5DUFBBQWNkQkFIWGI0QTNNYTN0azJIb240c283SGw1NEw0Szh6dEtOMjZhTUpXLUl2RE9uOWtTWG1mQWZqSkRaV3JSRElTbnBFcktn0gHwAUFVX3lxTE9ZZk11QmtHN2VYMXRWYXQ2QWxscTFGVW9qX0cwQ1o4Q0VRdElOUlVyUVV1ZFd1bW9CM1lfTlNVeEdCTlZVa0wwVmx3YWJ1QXpEN0hkcXlHdG5yX0U2TmZfU0FwcDNEVVp1SEhuUVBnN1dlel9xMVoxbkFyN2xKZF9FQ0VqRzhLa3E1b3k0QklXUjhnazdWU0d2YWlkamZOMDFERDJWdWVkWGVhUDMyUlM5WERvUmhwaVZZZXFvcTNhOVZMTEg4QVk0aFBiTzFwNFU1Q0k4Vjlqa05HWk9ZWm96MjJ1NHcwOEViWXRpNXlWdg?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0ZQVU5qVmY3cFNMWEtKUUg5bW13TVhtZlpJeDAxcHhWOUhJdkZPRG5nQVZZaWt5RHV2eXJWaGZwMmVHakRTTjRpU3daTl93NHRVblJwOTJiS1JEUEtZSk1SOHhVVVpuT0RsaTBvY2tEdDlDUUdqbzBzQkdMQVd0MzdDRUN2N0pxZE5DUFBBQWNkQkFIWGI0QTNNYTN0azJIb240c283SGw1NEw0Szh6dEtOMjZhTUpXLUl2RE9uOWtTWG1mQWZqSkRaV3JSRElTbnBFcktn0gHwAUFVX3lxTE9ZZk11QmtHN2VYMXRWYXQ2QWxscTFGVW9qX0cwQ1o4Q0VRdElOUlVyUVV1ZFd1bW9CM1lfTlNVeEdCTlZVa0wwVmx3YWJ1QXpEN0hkcXlHdG5yX0U2TmZfU0FwcDNEVVp1SEhuUVBnN1dlel9xMVoxbkFyN2xKZF9FQ0VqRzhLa3E1b3k0QklXUjhnazdWU0d2YWlkamZOMDFERDJWdWVkWGVhUDMyUlM5WERvUmhwaVZZZXFvcTNhOVZMTEg4QVk0aFBiTzFwNFU1Q0k4Vjlqa05HWk9ZWm96MjJ1NHcwOEViWXRpNXlWdg?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-07-04 07:00",
+      "timestamp": 1783148400
+    },
+    {
       "id": "f6ae9983f31f",
       "categoria": "Biotecnología",
       "titulo": "La salud global cambia de paradigma: la era de curar enfermedades da paso a la de evitar que aparezcan",
@@ -440,19 +453,6 @@
       "fuente": "Anáhuac",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OFY4N0p2TzMxSVkwTDFHTm1pd1dnT2hldU9MUzVTSXg2R0ZTMDFUSTNYQ3hmU3J5TlhTLWlTYnhRZzVkekd5aHUtZ0wza3h1cXdzRDJxSThCZk9WWkFPWHZnV0tVRG9rSkk0aV9JNXEyMzhvelJEeFVJdlNEQQ?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OFY4N0p2TzMxSVkwTDFHTm1pd1dnT2hldU9MUzVTSXg2R0ZTMDFUSTNYQ3hmU3J5TlhTLWlTYnhRZzVkekd5aHUtZ0wza3h1cXdzRDJxSThCZk9WWkFPWHZnV0tVRG9rSkk0aV9JNXEyMzhvelJEeFVJdlNEQQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-06-11 07:00",
-      "timestamp": 1781161200
-    },
-    {
-      "id": "7c89663334fc",
-      "categoria": "Biotecnología",
-      "titulo": "El medicamento de Novartis que busca frenar una enfermedad genética sin cura",
-      "resumen": "El medicamento de Novartis que busca frenar una enfermedad genética sin cura Diario de Salud",
-      "contenido": "El medicamento de Novartis que busca frenar una enfermedad genética sin cura Diario de Salud",
-      "fuente": "Diario de Salud",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTHJuUld5TzJWSzRiQzFkbFEzay1hRmM4TTdFS3NXeE9YcWJ6ZEJ4eklzbHE1ZUtiQk9zODJ0ZkZ6SFU4NnNpMDZEbDNGbC1FQS1DUmtZRTlqRW1xU2FWWVNGRlkxOTB5cmRsejZScGpsa0RPS2tqdWF3U2tuV3BEUm1XOGtWdHRTM3lBc3hobjZzTlVlbml3NEdlX2pDSjA4ellIeVJYeDBwSE9ySTN0cEMxT1RQdWNDbkVsVFR1cEl5S3dzck5RQnlBX1N3UQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTHJuUld5TzJWSzRiQzFkbFEzay1hRmM4TTdFS3NXeE9YcWJ6ZEJ4eklzbHE1ZUtiQk9zODJ0ZkZ6SFU4NnNpMDZEbDNGbC1FQS1DUmtZRTlqRW1xU2FWWVNGRlkxOTB5cmRsejZScGpsa0RPS2tqdWF3U2tuV3BEUm1XOGtWdHRTM3lBc3hobjZzTlVlbml3NEdlX2pDSjA4ellIeVJYeDBwSE9ySTN0cEMxT1RQdWNDbkVsVFR1cEl5S3dzck5RQnlBX1N3UQ?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-06-11 07:00",
       "timestamp": 1781161200
