@@ -1,7 +1,33 @@
 {
-  "ultima_actualizacion": "2026-12-17 01:17 UTC",
+  "ultima_actualizacion": "2026-12-17 08:04 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "c23ecad57c4d",
+      "categoria": "Nuevo Software",
+      "titulo": "Emilio Casariego, médico internista: «El día que enferme me gustaría que me ingresaran en la cama de mi casa»",
+      "resumen": "Una báscula, un tensiómetro y una conexión a Internet. En 2017, el equipo de Medicina Interna que dirigía Emilio Casariego en Lugo comenzó a utilizar dispositivos como estos para controlar desde el hospital a pacientes con insuficiencia cardíaca. Los propios enfermos o sus cuidadores se encargaban de tomar las...",
+      "contenido": "Una báscula, un tensiómetro y una conexión a Internet. En 2017, el equipo de Medicina Interna que dirigía Emilio Casariego en Lugo comenzó a utilizar dispositivos como estos para controlar desde el hospital a pacientes con insuficiencia cardíaca. Los propios enfermos o sus cuidadores se encargaban de tomar las...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/emilio-casariego-medico-internista-dia-que-enferme-me-gustaria-que-me-ingresaran-cama-mi-casa",
+      "url_original": "https://www.genbeta.com/actualidad/emilio-casariego-medico-internista-dia-que-enferme-me-gustaria-que-me-ingresaran-cama-mi-casa",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 09:02",
+      "timestamp": 1797494522
+    },
+    {
+      "id": "6875553a2d97",
+      "categoria": "Nueva Tecnología",
+      "titulo": "AMD promete sorpresas en CES 2027: más videojuegos y nuevos dispositivos",
+      "resumen": "Jack Huynh, vicepresidente ejecutivo y responsable de la división de Computación y Gráficos de AMD, ha publicado un nuevo adelanto de lo que presentará en el CES 2027 y en el que promete “más dispositivos, más gaming y más posibilidades” que ofrecerán «nuevas experiencias y nuevas posibilidades», además de otras...",
+      "contenido": "Jack Huynh, vicepresidente ejecutivo y responsable de la división de Computación y Gráficos de AMD, ha publicado un nuevo adelanto de lo que presentará en el CES 2027 y en el que promete “más dispositivos, más gaming y más posibilidades” que ofrecerán «nuevas experiencias y nuevas posibilidades», además de otras...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/equipos/amd-ces-2027-videojuegos-dispositivos-gaming/",
+      "url_original": "https://hardzone.es/noticias/equipos/amd-ces-2027-videojuegos-dispositivos-gaming/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 07:02",
+      "timestamp": 1797490941
+    },
     {
       "id": "a8b0e9d1d857",
       "categoria": "Criptomonedas",
@@ -159,19 +185,6 @@
       "timestamp": 1797436831
     },
     {
-      "id": "cb806bc121c0",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Tú y yo lo sabíamos: las tarjetas gráficas serán más caras a partir de enero de 2027",
-      "resumen": "Como decía el mítico presentador Joaquín Luqui “tú y yo lo sabíamos” los jugadores intuíamos que lo que estaba por venir. Con la crisis de la memoria haciendo estragos y sin síntomas de apaciguarse, las tarjetas gráficas preparan una nueva subida de precios en enero de 2027 , por lo que si estabas esperando al...",
-      "contenido": "Como decía el mítico presentador Joaquín Luqui “tú y yo lo sabíamos” los jugadores intuíamos que lo que estaba por venir. Con la crisis de la memoria haciendo estragos y sin síntomas de apaciguarse, las tarjetas gráficas preparan una nueva subida de precios en enero de 2027 , por lo que si estabas esperando al...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/tarjetas-graficas/tarjetas-graficas-amd-caras-enero-2027/",
-      "url_original": "https://hardzone.es/noticias/tarjetas-graficas/tarjetas-graficas-amd-caras-enero-2027/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 15:02",
-      "timestamp": 1797433331
-    },
-    {
       "id": "0beddb686480",
       "categoria": "Nuevo Software",
       "titulo": "Ciberataque a Redsys en España: cómo saber si tu tarjeta está afectada, cómo protegerte y qué hacer para reclamar",
@@ -183,19 +196,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-16 16:01",
       "timestamp": 1797433316
-    },
-    {
-      "id": "8bf7b4bf65b4",
-      "categoria": "Nuevo Software",
-      "titulo": "José Coronado, actor (69 años): “Tengo una finca y una hectárea de terreno en Toledo, he creado mi propio microhábitat”",
-      "resumen": "Cuando tenía tiempo libre, José Coronado se retiraba a su casa de Toledo. En ella se dedicaba a la jardinería. “Tengo una hectárea de terreno y me he hecho mi propio microhábitat” , comentaba en una entrevista. Por entonces ya llevaba 25 años con la finca . Está a unos 45 kilómetros de Madrid, en las inmediaciones...",
-      "contenido": "Cuando tenía tiempo libre, José Coronado se retiraba a su casa de Toledo. En ella se dedicaba a la jardinería. “Tengo una hectárea de terreno y me he hecho mi propio microhábitat” , comentaba en una entrevista. Por entonces ya llevaba 25 años con la finca . Está a unos 45 kilómetros de Madrid, en las inmediaciones...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/celebrities/jose-coronado-actor-69-anos-tengo-finca-hectarea-terreno-toledo-he-creado-mi-propio-microhabitat",
-      "url_original": "https://www.genbeta.com/celebrities/jose-coronado-actor-69-anos-tengo-finca-hectarea-terreno-toledo-he-creado-mi-propio-microhabitat",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 15:30",
-      "timestamp": 1797431404
     },
     {
       "id": "c78fbb7239ea",
@@ -289,17 +289,17 @@
       "timestamp": 1795593600
     },
     {
-      "id": "6b93366468ff",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia",
-      "resumen": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia Nintendúo",
-      "contenido": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia Nintendúo\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
-      "fuente": "Nintendúo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW0xS2Nmck9Ia2RfZVBkRUZfNWx4dF9mVkZPYU4zekV0TUg4WHhmUmE4LUY0X0Z5VmhpWFE4WEJJM3FmZEx4VzVwbVdsdEpHaWlGOUN4ZDl0RFdZUXBtXzBBd0JuenVJa2JJYmgxRFRHN3VJRUtsM3dRLTRJc0txUlJ2QUJ5S1B2?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW0xS2Nmck9Ia2RfZVBkRUZfNWx4dF9mVkZPYU4zekV0TUg4WHhmUmE4LUY0X0Z5VmhpWFE4WEJJM3FmZEx4VzVwbVdsdEpHaWlGOUN4ZDl0RFdZUXBtXzBBd0JuenVJa2JJYmgxRFRHN3VJRUtsM3dRLTRJc0txUlJ2QUJ5S1B2?oc=5",
+      "id": "45071d58e83b",
+      "categoria": "Biotecnología",
+      "titulo": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas",
+      "resumen": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas Noticias de Navarra",
+      "contenido": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas Noticias de Navarra",
+      "fuente": "Noticias de Navarra",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEd4dmhLMnpHWm5qSG85MDNoY2ZzSnh6Q1F4U21leUgwR21SNkFFVkpSemJvanFYMkpVYmg2bHF3S1J6TE9VaEZyR0pwTmE4cWkxRzhFSkJNU2lSMTd6dVdWbUcyZUJsTTE2azJNekIzdVBHeEYzVjZYWjZOVGI0SF84LTZtdzd5eFMtVTkySmw2YWllTXVpUGVqWnVVNDd5SnFNMDQteXlrZ9IBrwFBVV95cUxOSEtaazVFTkJfbjRjM1RTNi12cFZwTXVMRTFMNnQ0cWlLUjd6QkZ0VTNwSktSNXZyU3ZUYVRsRGhtb0plNERubXNPczlTZ2pUbnN0SUlFelNaeUllemNnZFA2Q01WTnJqbUNHVERIQnI0cGxSTEtBeDlfbkJZenZMSHpkQmZBbXc5SkNubmdWSUIwVXRPNlVyLTRFOXpTaGEzMURUalBfMWpZdVFoaWp3?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEd4dmhLMnpHWm5qSG85MDNoY2ZzSnh6Q1F4U21leUgwR21SNkFFVkpSemJvanFYMkpVYmg2bHF3S1J6TE9VaEZyR0pwTmE4cWkxRzhFSkJNU2lSMTd6dVdWbUcyZUJsTTE2azJNekIzdVBHeEYzVjZYWjZOVGI0SF84LTZtdzd5eFMtVTkySmw2YWllTXVpUGVqWnVVNDd5SnFNMDQteXlrZ9IBrwFBVV95cUxOSEtaazVFTkJfbjRjM1RTNi12cFZwTXVMRTFMNnQ0cWlLUjd6QkZ0VTNwSktSNXZyU3ZUYVRsRGhtb0plNERubXNPczlTZ2pUbnN0SUlFelNaeUllemNnZFA2Q01WTnJqbUNHVERIQnI0cGxSTEtBeDlfbkJZenZMSHpkQmZBbXc5SkNubmdWSUIwVXRPNlVyLTRFOXpTaGEzMURUalBfMWpZdVFoaWp3?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-19 08:00",
-      "timestamp": 1795075200
+      "fecha": "2026-11-21 08:00",
+      "timestamp": 1795248000
     },
     {
       "id": "61aa0bc4b13c",
@@ -328,17 +328,17 @@
       "timestamp": 1794988800
     },
     {
-      "id": "db04b5825b9d",
-      "categoria": "Datos Curiosos",
-      "titulo": "SpaceX hace historia: recupera por primera vez la nave Starship con los brazos mecánicos de Mechazilla",
-      "resumen": "SpaceX hace historia: recupera por primera vez la nave Starship con los brazos mecánicos de Mechazilla TresPm",
-      "contenido": "SpaceX hace historia: recupera por primera vez la nave Starship con los brazos mecánicos de Mechazilla TresPm",
-      "fuente": "TresPm",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZkNwOWZhMkdRX250MDREamd1bjlBU0NVUjJqMS1fbzM3T2ZWYmYxa2FWNThDaDdpVWtIUHpud1U1S0ZVcUtuaHd5UXE4WU9aaUo3dG5pcnlVNHNXMHdWNGREZF9YTXpDWHowNTM5VER3c0ljSmluZ1ppMTAwdmNReEVwaHVYSmMxbmRRelVwUWRILUJZRFptLWhBd0RNRWJJWE5mc2FZRHdNRGplc3NSLWdnQmNKR0JHMFJ3YjhlcGIweVU0SVA2TU8xQ1pMNml5Mk82dFZ6cWxEZjhYZy1ZcA?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZkNwOWZhMkdRX250MDREamd1bjlBU0NVUjJqMS1fbzM3T2ZWYmYxa2FWNThDaDdpVWtIUHpud1U1S0ZVcUtuaHd5UXE4WU9aaUo3dG5pcnlVNHNXMHdWNGREZF9YTXpDWHowNTM5VER3c0ljSmluZ1ppMTAwdmNReEVwaHVYSmMxbmRRelVwUWRILUJZRFptLWhBd0RNRWJJWE5mc2FZRHdNRGplc3NSLWdnQmNKR0JHMFJ3YjhlcGIweVU0SVA2TU8xQ1pMNml5Mk82dFZ6cWxEZjhYZy1ZcA?oc=5",
+      "id": "f474e435bd85",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis de Zelda Ocarina of Time Remake: una obra maestra que vuelve a brillar casi 30 años después",
+      "resumen": "Análisis de Zelda Ocarina of Time Remake: una obra maestra que vuelve a brillar casi 30 años después Vandal",
+      "contenido": "Análisis de Zelda Ocarina of Time Remake: una obra maestra que vuelve a brillar casi 30 años después Vandal\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHY1NVdKdTNKYXRoWHJROEVxYnVIZXU3ZlhwSmtFOE5DWEt4c0NCbDkzenc3YTVJek9KOHowaVZJYnZPSHpJMnp2WEtqaWhWRjdFRW9FTF8xNFVnVzhzUk45SFZkTEY3QkNtMXZjSnpXajZaODkwUERuWWJKMlJFYlJCX2RaRTVCZTQxajBHYWJmZHdFTklKZndEMNIBoAFBVV95cUxPRXlMYS14U3NVOG8yUUp6WlRtcnAxT0trbFBpNFI5bGVjRlFUSnJ0aEtwNWFUOHZhTFhsSDd1UmpBUEFLYzluM0NVTkdxZUhvSy1nVHN6aXJMYmpxQ05HTTlkQTQ3NkVZR0pPbkFud2RjR1dZS1U2aVpWRk5UUlRUT2g3MzJsX1JwTG9mMFl4dUYzcXdyMm5ZbjcxN1VrOFRT?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHY1NVdKdTNKYXRoWHJROEVxYnVIZXU3ZlhwSmtFOE5DWEt4c0NCbDkzenc3YTVJek9KOHowaVZJYnZPSHpJMnp2WEtqaWhWRjdFRW9FTF8xNFVnVzhzUk45SFZkTEY3QkNtMXZjSnpXajZaODkwUERuWWJKMlJFYlJCX2RaRTVCZTQxajBHYWJmZHdFTklKZndEMNIBoAFBVV95cUxPRXlMYS14U3NVOG8yUUp6WlRtcnAxT0trbFBpNFI5bGVjRlFUSnJ0aEtwNWFUOHZhTFhsSDd1UmpBUEFLYzluM0NVTkdxZUhvSy1nVHN6aXJMYmpxQ05HTTlkQTQ3NkVZR0pPbkFud2RjR1dZS1U2aVpWRk5UUlRUT2g3MzJsX1JwTG9mMFl4dUYzcXdyMm5ZbjcxN1VrOFRT?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-14 08:00",
-      "timestamp": 1794643200
+      "fecha": "2026-11-04 08:00",
+      "timestamp": 1793779200
     },
     {
       "id": "1115e4501a38",
@@ -393,6 +393,19 @@
       "timestamp": 1792479600
     },
     {
+      "id": "46c53fdaa8a2",
+      "categoria": "Datos Curiosos",
+      "titulo": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia",
+      "resumen": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
+      "contenido": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
+      "fuente": "Horacio Alonso",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-09-16 07:00",
+      "timestamp": 1789542000
+    },
+    {
       "id": "ba343e9cecc9",
       "categoria": "Datos Curiosos",
       "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
@@ -432,30 +445,17 @@
       "timestamp": 1783666800
     },
     {
-      "id": "f6ae9983f31f",
+      "id": "37e0d985ced6",
       "categoria": "Biotecnología",
-      "titulo": "La salud global cambia de paradigma: la era de curar enfermedades da paso a la de evitar que aparezcan",
-      "resumen": "La salud global cambia de paradigma: la era de curar enfermedades da paso a la de evitar que aparezcan Infobae",
-      "contenido": "La salud global cambia de paradigma: la era de curar enfermedades da paso a la de evitar que aparezcan Infobae",
+      "titulo": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos",
+      "resumen": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos Infobae",
+      "contenido": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos Infobae",
       "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFNrWTJUTlVNMzZJUFFnbFFheVl5TTA2T3hZVVNmQlFFWTdvZjQ1alFteFZpc000ci1aSEJoVnFkQWk5R1hnc0JMSThNeHpSaWFSTGNjbVJMVE81TmVCRXpsdkJHXy00YzlvQzcxQUQ4VGx3aldpaW9tQWtacHlFN0JyenRvaHUwSzh2OERnUmk5dHNvQmNFQ3RNTTQwNzc1SC0xVHZCRHliczFmc0tJOGlvN3ZOTUt4OUVlYkJDOV9YOWdzV2psdXlwV2NySDg0b1FILVFZT18ydW9LRldTcy12LUVBOW8tRzNB0gGGAkFVX3lxTE92SzFNVEtob3VuOEYxMU5UTU5TWXppOHg5YjczLUtvNkktRDhwR0lHSENLY2RuMFZ5djNSMG9HNFFrMkpUZHVlQ2wzUXdaSlpWbGd6VjJrUGNuMmxLREhGaE9ZWXp3dkpHR3lNLTR1U29pLUh4bTl1RlBscExxeEdSVTFaWUtZc25YZDZic3FYYU8xTmN4Sm1sQW9VNVRJUURUNTRsZlZzb3pXalNhSEZBX3VjR2cwZ0pQRU55ZE5NMTQxZEktNGNxRkJOLUN2clJLenBWUHdQdjV4Q2g3OXkzZDROZzE5MjFvYWFqZG43YWVxbDJyVUQ0VU84ZlZ3QWJFVjIwMVE?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSFNrWTJUTlVNMzZJUFFnbFFheVl5TTA2T3hZVVNmQlFFWTdvZjQ1alFteFZpc000ci1aSEJoVnFkQWk5R1hnc0JMSThNeHpSaWFSTGNjbVJMVE81TmVCRXpsdkJHXy00YzlvQzcxQUQ4VGx3aldpaW9tQWtacHlFN0JyenRvaHUwSzh2OERnUmk5dHNvQmNFQ3RNTTQwNzc1SC0xVHZCRHliczFmc0tJOGlvN3ZOTUt4OUVlYkJDOV9YOWdzV2psdXlwV2NySDg0b1FILVFZT18ydW9LRldTcy12LUVBOW8tRzNB0gGGAkFVX3lxTE92SzFNVEtob3VuOEYxMU5UTU5TWXppOHg5YjczLUtvNkktRDhwR0lHSENLY2RuMFZ5djNSMG9HNFFrMkpUZHVlQ2wzUXdaSlpWbGd6VjJrUGNuMmxLREhGaE9ZWXp3dkpHR3lNLTR1U29pLUh4bTl1RlBscExxeEdSVTFaWUtZc25YZDZic3FYYU8xTmN4Sm1sQW9VNVRJUURUNTRsZlZzb3pXalNhSEZBX3VjR2cwZ0pQRU55ZE5NMTQxZEktNGNxRkJOLUN2clJLenBWUHdQdjV4Q2g3OXkzZDROZzE5MjFvYWFqZG43YWVxbDJyVUQ0VU84ZlZ3QWJFVjIwMVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0ZQVU5qVmY3cFNMWEtKUUg5bW13TVhtZlpJeDAxcHhWOUhJdkZPRG5nQVZZaWt5RHV2eXJWaGZwMmVHakRTTjRpU3daTl93NHRVblJwOTJiS1JEUEtZSk1SOHhVVVpuT0RsaTBvY2tEdDlDUUdqbzBzQkdMQVd0MzdDRUN2N0pxZE5DUFBBQWNkQkFIWGI0QTNNYTN0azJIb240c283SGw1NEw0Szh6dEtOMjZhTUpXLUl2RE9uOWtTWG1mQWZqSkRaV3JSRElTbnBFcktn0gHwAUFVX3lxTE9ZZk11QmtHN2VYMXRWYXQ2QWxscTFGVW9qX0cwQ1o4Q0VRdElOUlVyUVV1ZFd1bW9CM1lfTlNVeEdCTlZVa0wwVmx3YWJ1QXpEN0hkcXlHdG5yX0U2TmZfU0FwcDNEVVp1SEhuUVBnN1dlel9xMVoxbkFyN2xKZF9FQ0VqRzhLa3E1b3k0QklXUjhnazdWU0d2YWlkamZOMDFERDJWdWVkWGVhUDMyUlM5WERvUmhwaVZZZXFvcTNhOVZMTEg4QVk0aFBiTzFwNFU1Q0k4Vjlqa05HWk9ZWm96MjJ1NHcwOEViWXRpNXlWdg?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0ZQVU5qVmY3cFNMWEtKUUg5bW13TVhtZlpJeDAxcHhWOUhJdkZPRG5nQVZZaWt5RHV2eXJWaGZwMmVHakRTTjRpU3daTl93NHRVblJwOTJiS1JEUEtZSk1SOHhVVVpuT0RsaTBvY2tEdDlDUUdqbzBzQkdMQVd0MzdDRUN2N0pxZE5DUFBBQWNkQkFIWGI0QTNNYTN0azJIb240c283SGw1NEw0Szh6dEtOMjZhTUpXLUl2RE9uOWtTWG1mQWZqSkRaV3JSRElTbnBFcktn0gHwAUFVX3lxTE9ZZk11QmtHN2VYMXRWYXQ2QWxscTFGVW9qX0cwQ1o4Q0VRdElOUlVyUVV1ZFd1bW9CM1lfTlNVeEdCTlZVa0wwVmx3YWJ1QXpEN0hkcXlHdG5yX0U2TmZfU0FwcDNEVVp1SEhuUVBnN1dlel9xMVoxbkFyN2xKZF9FQ0VqRzhLa3E1b3k0QklXUjhnazdWU0d2YWlkamZOMDFERDJWdWVkWGVhUDMyUlM5WERvUmhwaVZZZXFvcTNhOVZMTEg4QVk0aFBiTzFwNFU1Q0k4Vjlqa05HWk9ZWm96MjJ1NHcwOEViWXRpNXlWdg?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-06-21 07:00",
-      "timestamp": 1782025200
-    },
-    {
-      "id": "5cd4643a8da7",
-      "categoria": "Biotecnología",
-      "titulo": "Aplicaciones de la biotecnología: cómo está transformando la medicina, la industria y el futuro",
-      "resumen": "Aplicaciones de la biotecnología: cómo está transformando la medicina, la industria y el futuro Anáhuac",
-      "contenido": "Aplicaciones de la biotecnología: cómo está transformando la medicina, la industria y el futuro Anáhuac",
-      "fuente": "Anáhuac",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OFY4N0p2TzMxSVkwTDFHTm1pd1dnT2hldU9MUzVTSXg2R0ZTMDFUSTNYQ3hmU3J5TlhTLWlTYnhRZzVkekd5aHUtZ0wza3h1cXdzRDJxSThCZk9WWkFPWHZnV0tVRG9rSkk0aV9JNXEyMzhvelJEeFVJdlNEQQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OFY4N0p2TzMxSVkwTDFHTm1pd1dnT2hldU9MUzVTSXg2R0ZTMDFUSTNYQ3hmU3J5TlhTLWlTYnhRZzVkekd5aHUtZ0wza3h1cXdzRDJxSThCZk9WWkFPWHZnV0tVRG9rSkk0aV9JNXEyMzhvelJEeFVJdlNEQQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-06-11 07:00",
-      "timestamp": 1781161200
+      "fecha": "2026-07-04 07:00",
+      "timestamp": 1783148400
     }
   ]
 }
