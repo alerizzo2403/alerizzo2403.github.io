@@ -1,7 +1,98 @@
 {
-  "ultima_actualizacion": "2026-12-16 18:40 UTC",
+  "ultima_actualizacion": "2026-12-17 01:17 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "a8b0e9d1d857",
+      "categoria": "Criptomonedas",
+      "titulo": "Desmantelan en Europa una red de estafas con criptomonedas que afectó a 2.600 personas",
+      "resumen": "Las víctimas creían estar haciendo crecer sus inversiones, pero detrás de las plataformas operaba una estructura internacional que desviaba el dinero. La nota Desmantelan en Europa una red de estafas con criptomonedas que afectó a 2.600 personas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "contenido": "Las víctimas creían estar haciendo crecer sus inversiones, pero detrás de las plataformas operaba una estructura internacional que desviaba el dinero. La nota Desmantelan en Europa una red de estafas con criptomonedas que afectó a 2.600 personas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/desmantelan-europa-red-estafas-criptomonedas-francia/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/desmantelan-europa-red-estafas-criptomonedas-francia/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 00:55",
+      "timestamp": 1797468923
+    },
+    {
+      "id": "bbf2ba00e258",
+      "categoria": "Criptomonedas",
+      "titulo": "Bybit en alerta por filtración de datos personales de usuarios de sus tarjetas",
+      "resumen": "No se llevaron las criptomonedas, pero los datos filtrados podrían servir para preparar ataques mucho más personalizados. La nota Bybit en alerta por filtración de datos personales de usuarios de sus tarjetas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "No se llevaron las criptomonedas, pero los datos filtrados podrían servir para preparar ataques mucho más personalizados. La nota Bybit en alerta por filtración de datos personales de usuarios de sus tarjetas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/bybit-alerta-filtracion-datos-personales-usuarios-sus-tarjetas/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/bybit-alerta-filtracion-datos-personales-usuarios-sus-tarjetas/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 00:29",
+      "timestamp": 1797467350
+    },
+    {
+      "id": "df698759ffbf",
+      "categoria": "Criptomonedas",
+      "titulo": "BNB, Solana y Cardano preparan nuevas defensas contra amenazas digitales",
+      "resumen": "El desafío no es solo evitar hackeos: también deben prepararse para una tecnología que podría dejar obsoletas sus defensas actuales. La nota BNB, Solana y Cardano preparan nuevas defensas contra amenazas digitales se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "El desafío no es solo evitar hackeos: también deben prepararse para una tecnología que podría dejar obsoletas sus defensas actuales. La nota BNB, Solana y Cardano preparan nuevas defensas contra amenazas digitales se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/bnb-solana-cardano-preparan-nuevas-defensas-contra-amenazas/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/bnb-solana-cardano-preparan-nuevas-defensas-contra-amenazas/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 23:24",
+      "timestamp": 1797463449
+    },
+    {
+      "id": "94d218b7323c",
+      "categoria": "Criptomonedas",
+      "titulo": "¿Bitcoin rumbo a USD 30.000? CryptoQuant plantea su peor escenario",
+      "resumen": "El problema para Bitcoin va más allá de su cotización: grandes compradores ya acumulan pérdidas de hasta 42% y las salidas de capital continúan. La nota ¿Bitcoin rumbo a USD 30.000? CryptoQuant plantea su peor escenario se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "El problema para Bitcoin va más allá de su cotización: grandes compradores ya acumulan pérdidas de hasta 42% y las salidas de capital continúan. La nota ¿Bitcoin rumbo a USD 30.000? CryptoQuant plantea su peor escenario se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-rumbo-usd-30000-cryptoquant-plantea-peor-escenario/",
+      "url_original": "https://www.criptonoticias.com/mercados/bitcoin-rumbo-usd-30000-cryptoquant-plantea-peor-escenario/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 22:29",
+      "timestamp": 1797460189
+    },
+    {
+      "id": "67290788c404",
+      "categoria": "Criptomonedas",
+      "titulo": "Tus bitcoin frente a la alerta de la IA, qué hacer hoy y qué no",
+      "resumen": "ARTEX, NemesIIS y 81 servidores vulnerados muestran qué riesgos son reales hoy y por qué la alarma cuántica distrae. La nota Tus bitcoin frente a la alerta de la IA, qué hacer hoy y qué no se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "ARTEX, NemesIIS y 81 servidores vulnerados muestran qué riesgos son reales hoy y por qué la alarma cuántica distrae. La nota Tus bitcoin frente a la alerta de la IA, qué hacer hoy y qué no se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/tus-bitcoin-frente-alerta-inteligencia-artificial-que-hacer-hoy/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/tus-bitcoin-frente-alerta-inteligencia-artificial-que-hacer-hoy/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 22:16",
+      "timestamp": 1797459407
+    },
+    {
+      "id": "057b7f43dd15",
+      "categoria": "Nueva Tecnología",
+      "titulo": "La webcam de un MacBook y ChatGPT logran adivinar el PIN de tu móvil sin ver la pantalla",
+      "resumen": "El uso de las IA es algo que puede ser muy bueno o muy malo, dependiendo de para qué finalidad las usemos. Sin embargo, lo que está claro es que cada vez son más eficaces, llegando incluso a detectar el PIN de nuestro móvil sin necesidad de vernos la pantalla. Esto es lo que habría logrado el modelo GPT 6.3 Astra ,...",
+      "contenido": "El uso de las IA es algo que puede ser muy bueno o muy malo, dependiendo de para qué finalidad las usemos. Sin embargo, lo que está claro es que cada vez son más eficaces, llegando incluso a detectar el PIN de nuestro móvil sin necesidad de vernos la pantalla. Esto es lo que habría logrado el modelo GPT 6.3 Astra ,...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/inteligencia-artificial/webcam-macbook-adivina-pin-iphone-ia/",
+      "url_original": "https://hardzone.es/noticias/inteligencia-artificial/webcam-macbook-adivina-pin-iphone-ia/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 19:55",
+      "timestamp": 1797450909
+    },
+    {
+      "id": "a3dfb2fd44b0",
+      "categoria": "Nuevo Software",
+      "titulo": "\"Cuando nos vean por la calle, por favor pasen de largo\": Encarna, con discapacidad visual, reivindica el respeto a los perros guía",
+      "resumen": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona, llevaba más de cinco años esperando un perro guía y ahora está aprendiendo a moverse con él por las mismas calles que...",
+      "contenido": "“Busca, cruza, busca la acera”. Estas son algunas de las órdenes que Encarna Rodríguez ha tenido que incorporar a su vocabulario desde que Quark llegó a su vida. Esta vecina de Roses, en Girona, llevaba más de cinco años esperando un perro guía y ahora está aprendiendo a moverse con él por las mismas calles que...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
+      "url_original": "https://www.genbeta.com/actualidad/cuando-nos-vean-calle-favor-pasen-largo-encarna-discapacidad-visual-reivindica-respeto-a-perros-guia",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 20:01",
+      "timestamp": 1797447716
+    },
     {
       "id": "84d15f9ba403",
       "categoria": "Nueva Tecnología",
@@ -16,19 +107,6 @@
       "timestamp": 1797446026
     },
     {
-      "id": "97f1e4991767",
-      "categoria": "Criptomonedas",
-      "titulo": "1.200 reportes sospechosos con criptomonedas están bajo la lupa de la UIF argentina",
-      "resumen": "El organismo realizó una mesa técnica con el sector fintech para dar devoluciones sobre las alertas financieras enviadas entre 2024 y 2025. La nota 1.200 reportes sospechosos con criptomonedas están bajo la lupa de la UIF argentina se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "El organismo realizó una mesa técnica con el sector fintech para dar devoluciones sobre las alertas financieras enviadas entre 2024 y 2025. La nota 1.200 reportes sospechosos con criptomonedas están bajo la lupa de la UIF argentina se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/regulacion/1200-reportes-sospechosos-criptomonedas-lupa-uif-argentina/",
-      "url_original": "https://www.criptonoticias.com/regulacion/1200-reportes-sospechosos-criptomonedas-lupa-uif-argentina/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 18:21",
-      "timestamp": 1797445264
-    },
-    {
       "id": "54015cbf1949",
       "categoria": "Nuevo Software",
       "titulo": "Mario Sandoval, chef: «En Navidad no hace falta comerse un bogavante, nosotros tomamos la sopita al cuarto de hora con receta de mi madre y...",
@@ -40,58 +118,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-16 18:31",
       "timestamp": 1797442316
-    },
-    {
-      "id": "76235cdfb855",
-      "categoria": "Criptomonedas",
-      "titulo": "Qué mal está envejeciendo el principio de «not your keys, not your coins»",
-      "resumen": "Algunos exchanges ya compensan las pérdidas por hackeos, mientras los usuarios de hardware wallets enfrentan un escenario diferente. La nota Qué mal está envejeciendo el principio de «not your keys, not your coins» se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Algunos exchanges ya compensan las pérdidas por hackeos, mientras los usuarios de hardware wallets enfrentan un escenario diferente. La nota Qué mal está envejeciendo el principio de «not your keys, not your coins» se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/opinion/mal-esta-envejeciendo-principio-not-your-keys-not/",
-      "url_original": "https://www.criptonoticias.com/opinion/mal-esta-envejeciendo-principio-not-your-keys-not/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 17:31",
-      "timestamp": 1797442261
-    },
-    {
-      "id": "f5256f7e56f6",
-      "categoria": "Criptomonedas",
-      "titulo": "Cae el precio de bitcoin por un hallazgo que provoca más miedo que peligro real",
-      "resumen": "Una investigación reaviva los temores sobre la seguridad de Bitcoin, aunque sus resultados están lejos de ser una amenaza. La nota Cae el precio de bitcoin por un hallazgo que provoca más miedo que peligro real se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Una investigación reaviva los temores sobre la seguridad de Bitcoin, aunque sus resultados están lejos de ser una amenaza. La nota Cae el precio de bitcoin por un hallazgo que provoca más miedo que peligro real se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/mercados/cae-precio-bitcoin-hallazgo-miedo-peligro-real/",
-      "url_original": "https://www.criptonoticias.com/mercados/cae-precio-bitcoin-hallazgo-miedo-peligro-real/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 17:24",
-      "timestamp": 1797441878
-    },
-    {
-      "id": "3ef22cd43ea1",
-      "categoria": "Criptomonedas",
-      "titulo": "La UE amplía la presión sobre las redes cripto que ayudan a Rusia",
-      "resumen": "La propuesta de sanciones abre un nuevo frente de cumplimiento: seguir las rutas financieras también cuando pasan por plataformas de terceros países. La nota La UE amplía la presión sobre las redes cripto que ayudan a Rusia se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "La propuesta de sanciones abre un nuevo frente de cumplimiento: seguir las rutas financieras también cuando pasan por plataformas de terceros países. La nota La UE amplía la presión sobre las redes cripto que ayudan a Rusia se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/regulacion/ue-amplia-presion-sobre-redes-cripto-ayudan-rusia/",
-      "url_original": "https://www.criptonoticias.com/regulacion/ue-amplia-presion-sobre-redes-cripto-ayudan-rusia/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 16:57",
-      "timestamp": 1797440271
-    },
-    {
-      "id": "8417a5279312",
-      "categoria": "Criptomonedas",
-      "titulo": "Coinbase lanza tokens de 11 ETF de BlackRock, incluido el de bitcoin",
-      "resumen": "La medida elimina las restricciones de horario de las bolsas tradicionales y permite negociar activos bursátiles las 24 horas en protocolos DeFi. La nota Coinbase lanza tokens de 11 ETF de BlackRock, incluido el de bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "La medida elimina las restricciones de horario de las bolsas tradicionales y permite negociar activos bursátiles las 24 horas en protocolos DeFi. La nota Coinbase lanza tokens de 11 ETF de BlackRock, incluido el de bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/mercados/coinbase-lanza-tokens-11-etf-blackrock-incluido-bitcoin/",
-      "url_original": "https://www.criptonoticias.com/mercados/coinbase-lanza-tokens-11-etf-blackrock-incluido-bitcoin/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 16:56",
-      "timestamp": 1797440160
     },
     {
       "id": "8ee681c659a8",
@@ -172,45 +198,6 @@
       "timestamp": 1797431404
     },
     {
-      "id": "c11d099295e8",
-      "categoria": "Nuevo Software",
-      "titulo": "Paloma San Miguel, fontanera: \"Se gana mucho dinero; nuestros jóvenes que se metan en oficios, si pueden en fontanería mejor\"",
-      "resumen": "Hace cuatro años, Paloma San Miguel compró una casa en ruinas en Segovia por 18.000 euros. Hasta entonces se había dedicado al sector textil, pero quería encargarse ella misma de parte de la reforma y se apuntó a un curso de instalaciones impartido por Agremia con financiación de la Comunidad de Madrid. Tras pasar...",
-      "contenido": "Hace cuatro años, Paloma San Miguel compró una casa en ruinas en Segovia por 18.000 euros. Hasta entonces se había dedicado al sector textil, pero quería encargarse ella misma de parte de la reforma y se apuntó a un curso de instalaciones impartido por Agremia con financiación de la Comunidad de Madrid. Tras pasar...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/paloma-san-miguel-fontanera-se-gana-mucho-dinero-nuestros-jovenes-que-se-metan-oficios-pueden-fontaneria-mejor",
-      "url_original": "https://www.genbeta.com/actualidad/paloma-san-miguel-fontanera-se-gana-mucho-dinero-nuestros-jovenes-que-se-metan-oficios-pueden-fontaneria-mejor",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 15:02",
-      "timestamp": 1797429720
-    },
-    {
-      "id": "329e77714ef3",
-      "categoria": "Nueva Tecnología",
-      "titulo": "DokeV muestra sus cartas en un nuevo vídeo de jugabilidad y apunta a 2028",
-      "resumen": "Pearl Abyss lleva bastante tiempo hablando de DokeV , su nuevo juego en producción que, poco a poco, nos van desvelando, aunque ya van 7 años desde que se anunció por primera vez. Sin embargo, hoy vienen con una gran novedad, un vídeo que nos mostraría más sobre él. Y lo mejor de todo es que ya tiene fecha, o al...",
-      "contenido": "Pearl Abyss lleva bastante tiempo hablando de DokeV , su nuevo juego en producción que, poco a poco, nos van desvelando, aunque ya van 7 años desde que se anunció por primera vez. Sin embargo, hoy vienen con una gran novedad, un vídeo que nos mostraría más sobre él. Y lo mejor de todo es que ya tiene fecha, o al...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/dokev-nuevo-video-jugabilidad-apunta-2028/",
-      "url_original": "https://hardzone.es/noticias/juegos/dokev-nuevo-video-jugabilidad-apunta-2028/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 14:00",
-      "timestamp": 1797429653
-    },
-    {
-      "id": "0dff63d77960",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Bac Ninh elimina los obstáculos para el desarrollo de la ciencia y la tecnología, la innovación y la transformación digital.",
-      "resumen": "Bac Ninh elimina los obstáculos para el desarrollo de la ciencia y la tecnología, la innovación y la transformación digital. شبكة تواصل الإخبارية",
-      "contenido": "Bac Ninh elimina los obstáculos para el desarrollo de la ciencia y la tecnología, la innovación y la transformación digital. شبكة تواصل الإخبارية",
-      "fuente": "شبكة تواصل...",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40MlpyaVpUQzZRbHJOd0w3Wk5UakFyREdHTVJyZGY3VHBtNzdkS1hVd1RILVpPajZqOFZyeGI4VkNHaVh0TjhkX29zeTE3M1hsQ1Br?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40MlpyaVpUQzZRbHJOd0w3Wk5UakFyREdHTVJyZGY3VHBtNzdkS1hVd1RILVpPajZqOFZyeGI4VkNHaVh0TjhkX29zeTE3M1hsQ1Br?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 13:52",
-      "timestamp": 1797429162
-    },
-    {
       "id": "c78fbb7239ea",
       "categoria": "Avances Tecnológicos",
       "titulo": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac",
@@ -237,6 +224,19 @@
       "timestamp": 1797356946
     },
     {
+      "id": "25aef5df8cbd",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Avances del Fondo Nacional de Ciencia y Tecnología",
+      "resumen": "Avances del Fondo Nacional de Ciencia y Tecnología Diario de Centro América",
+      "contenido": "Avances del Fondo Nacional de Ciencia y Tecnología Diario de Centro América",
+      "fuente": "Diario de Centro América",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzZOUGdFUFptS0pyczI3RFAzUmM1ZEFueXNVZHhzRkNuNTEwNVBjQlZBQm9CN1RIM2JBdHdoUDN5WHZSb293S045dWxRdWFhdWxlQ29vOGRRR2NXaXJWd2c2VkhIZ2VjVnZYZzBsZ0p2V2VVb1RXZ3RuRk5CSUNsU3V0bVdkUVBndmE5b3VfRENTVV9veE0yZjVKZXc1dVlldFEzTlYtYTdEeU1udEZiRg?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzZOUGdFUFptS0pyczI3RFAzUmM1ZEFueXNVZHhzRkNuNTEwNVBjQlZBQm9CN1RIM2JBdHdoUDN5WHZSb293S045dWxRdWFhdWxlQ29vOGRRR2NXaXJWd2c2VkhIZ2VjVnZYZzBsZ0p2V2VVb1RXZ3RuRk5CSUNsU3V0bVdkUVBndmE5b3VfRENTVV9veE0yZjVKZXc1dVlldFEzTlYtYTdEeU1udEZiRg?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-15 06:12",
+      "timestamp": 1797315120
+    },
+    {
       "id": "09c4bc2fde59",
       "categoria": "Avances Tecnológicos",
       "titulo": "Secretaría de Ciencia y Tecnología crea Modelo Nacional de Innovación para llevar al mercado desarrollos hechos en México",
@@ -250,17 +250,17 @@
       "timestamp": 1797304379
     },
     {
-      "id": "4a0d4435c64a",
+      "id": "daf2a5f09db4",
       "categoria": "Avances Tecnológicos",
-      "titulo": "Puebla será pionera en inteligencia artificial con Coatlicue y sede de Olinia: Rosaura Ruiz",
-      "resumen": "Puebla será pionera en inteligencia artificial con Coatlicue y sede de Olinia: Rosaura Ruiz SECIHTI",
-      "contenido": "Puebla será pionera en inteligencia artificial con Coatlicue y sede de Olinia: Rosaura Ruiz SECIHTI",
-      "fuente": "SECIHTI",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1FFeGFKZ3JXU3p2ZmpYQWZaVXhmdUpWSlpsbnFVMm1PN2pRNXJKdkZoaWhQU21sdnJXTWJ1dWJWUDZxS250Q0duZ05xZFRrbWNnSi04aEhBc0xVbUlSYVh6ZVFJcnE3ZEthSzh1Rm95OWFveXlvZVJ5WGx3dVZOVk4zMi1EdU5VaFByNExzTUJMMGlRN0IwblE2YndIVkI2VVhna0FGYkV0XzNXSi1MWEZ2dk9RdFdwMHdhTXU5SzJjRm8?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1FFeGFKZ3JXU3p2ZmpYQWZaVXhmdUpWSlpsbnFVMm1PN2pRNXJKdkZoaWhQU21sdnJXTWJ1dWJWUDZxS250Q0duZ05xZFRrbWNnSi04aEhBc0xVbUlSYVh6ZVFJcnE3ZEthSzh1Rm95OWFveXlvZVJ5WGx3dVZOVk4zMi1EdU5VaFByNExzTUJMMGlRN0IwblE2YndIVkI2VVhna0FGYkV0XzNXSi1MWEZ2dk9RdFdwMHdhTXU5SzJjRm8?oc=5",
+      "titulo": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente",
+      "resumen": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente International Atomic Energy Agency",
+      "contenido": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente International Atomic Energy Agency",
+      "fuente": "International Atomic Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1ZXNjB4X25hWUtodnI5YmMzTTlBdGRoODJVTGJOUDZzc1ExVjJmd29nUDVYUGt5YkNJcEIyVU1oUXpTcjhFVDNfQkotZS1ETmZyZUJ4ZHBjRk93SXZwb2dqZ3FlU2RnVl9sTmU5bEd6SzFCd3dWT182MnVQdTY5RFZzcml0MFBLRk11VHNiLW1hRHlCcDNmcmc1RlNhNWxMX0Y0dG9FNEcyQjUwdW1jcUhpcTNTZGFVODRUano0dU5IaENIbWp4Q254cw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1ZXNjB4X25hWUtodnI5YmMzTTlBdGRoODJVTGJOUDZzc1ExVjJmd29nUDVYUGt5YkNJcEIyVU1oUXpTcjhFVDNfQkotZS1ETmZyZUJ4ZHBjRk93SXZwb2dqZ3FlU2RnVl9sTmU5bEd6SzFCd3dWT182MnVQdTY5RFZzcml0MFBLRk11VHNiLW1hRHlCcDNmcmc1RlNhNWxMX0Y0dG9FNEcyQjUwdW1jcUhpcTNTZGFVODRUano0dU5IaENIbWp4Q254cw?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-14 06:40",
-      "timestamp": 1797230444
+      "fecha": "2026-12-11 08:00",
+      "timestamp": 1796976000
     },
     {
       "id": "a5d4ad4d00aa",
@@ -289,19 +289,6 @@
       "timestamp": 1795593600
     },
     {
-      "id": "45071d58e83b",
-      "categoria": "Biotecnología",
-      "titulo": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas",
-      "resumen": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas Noticias de Navarra",
-      "contenido": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas Noticias de Navarra",
-      "fuente": "Noticias de Navarra",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEd4dmhLMnpHWm5qSG85MDNoY2ZzSnh6Q1F4U21leUgwR21SNkFFVkpSemJvanFYMkpVYmg2bHF3S1J6TE9VaEZyR0pwTmE4cWkxRzhFSkJNU2lSMTd6dVdWbUcyZUJsTTE2azJNekIzdVBHeEYzVjZYWjZOVGI0SF84LTZtdzd5eFMtVTkySmw2YWllTXVpUGVqWnVVNDd5SnFNMDQteXlrZ9IBrwFBVV95cUxOSEtaazVFTkJfbjRjM1RTNi12cFZwTXVMRTFMNnQ0cWlLUjd6QkZ0VTNwSktSNXZyU3ZUYVRsRGhtb0plNERubXNPczlTZ2pUbnN0SUlFelNaeUllemNnZFA2Q01WTnJqbUNHVERIQnI0cGxSTEtBeDlfbkJZenZMSHpkQmZBbXc5SkNubmdWSUIwVXRPNlVyLTRFOXpTaGEzMURUalBfMWpZdVFoaWp3?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEd4dmhLMnpHWm5qSG85MDNoY2ZzSnh6Q1F4U21leUgwR21SNkFFVkpSemJvanFYMkpVYmg2bHF3S1J6TE9VaEZyR0pwTmE4cWkxRzhFSkJNU2lSMTd6dVdWbUcyZUJsTTE2azJNekIzdVBHeEYzVjZYWjZOVGI0SF84LTZtdzd5eFMtVTkySmw2YWllTXVpUGVqWnVVNDd5SnFNMDQteXlrZ9IBrwFBVV95cUxOSEtaazVFTkJfbjRjM1RTNi12cFZwTXVMRTFMNnQ0cWlLUjd6QkZ0VTNwSktSNXZyU3ZUYVRsRGhtb0plNERubXNPczlTZ2pUbnN0SUlFelNaeUllemNnZFA2Q01WTnJqbUNHVERIQnI0cGxSTEtBeDlfbkJZenZMSHpkQmZBbXc5SkNubmdWSUIwVXRPNlVyLTRFOXpTaGEzMURUalBfMWpZdVFoaWp3?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-21 08:00",
-      "timestamp": 1795248000
-    },
-    {
       "id": "6b93366468ff",
       "categoria": "Juegos y Reseñas",
       "titulo": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia",
@@ -323,6 +310,19 @@
       "fuente": "OkDiario",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-11-18 08:00",
+      "timestamp": 1794988800
+    },
+    {
+      "id": "ab9723f7fcfb",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis de Grand Theft Auto VI: El juego de nuestras vidas",
+      "resumen": "Análisis de Grand Theft Auto VI: El juego de nuestras vidas Vandal",
+      "contenido": "Análisis de Grand Theft Auto VI: El juego de nuestras vidas Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-11-18 08:00",
       "timestamp": 1794988800
@@ -367,6 +367,19 @@
       "timestamp": 1793257200
     },
     {
+      "id": "32586d3fecf1",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género",
+      "resumen": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal",
+      "contenido": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-26 07:00",
+      "timestamp": 1792998000
+    },
+    {
       "id": "ec41c8457687",
       "categoria": "Biotecnología",
       "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
@@ -378,32 +391,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-20 07:00",
       "timestamp": 1792479600
-    },
-    {
-      "id": "44e8adc93e0a",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis End of Abyss, un descenso inquietante a lo desconocido",
-      "resumen": "Análisis End of Abyss, un descenso inquietante a lo desconocido Vandal",
-      "contenido": "Análisis End of Abyss, un descenso inquietante a lo desconocido Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVWJSRnFvRkg2ajRsWTV5WWVyMmplbGtfRGJrcHlhN2NjUGlxU0pYcFRWTi1rMnJJY3dPbzFPTXhXeUNRbFluTkhXM2ZTMFZIYkFyX0VXckVNb1FHNUlvUUZlZ0NscVg5bG9JRNIBckFVX3lxTE5EcC0xRmQ2MlRoT0t0NW1mUUpOdG9HUkZhUVJXemo0bXFJd1BVTTlNWUVKNXBYN00tbTJieEtvcGJyekczX2V6ek5hZFhiaXYyNllKWEpsRmQ4U1hjZUkyY0I5RmRJTFVQYkJTSFVpTUo2Zw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVWJSRnFvRkg2ajRsWTV5WWVyMmplbGtfRGJrcHlhN2NjUGlxU0pYcFRWTi1rMnJJY3dPbzFPTXhXeUNRbFluTkhXM2ZTMFZIYkFyX0VXckVNb1FHNUlvUUZlZ0NscVg5bG9JRNIBckFVX3lxTE5EcC0xRmQ2MlRoT0t0NW1mUUpOdG9HUkZhUVJXemo0bXFJd1BVTTlNWUVKNXBYN00tbTJieEtvcGJyekczX2V6ek5hZFhiaXYyNllKWEpsRmQ4U1hjZUkyY0I5RmRJTFVQYkJTSFVpTUo2Zw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-09 07:00",
-      "timestamp": 1791529200
-    },
-    {
-      "id": "c37fed0786cf",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis Clive Barker's Hellraiser: Revival, una competente y brutal adaptación del clásico del terror",
-      "resumen": "Análisis Clive Barker's Hellraiser: Revival, una competente y brutal adaptación del clásico del terror Vandal",
-      "contenido": "Análisis Clive Barker's Hellraiser: Revival, una competente y brutal adaptación del clásico del terror Vandal\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFdsc0ljcjVRUlptaHRYSUk2Y2VuNmtUcW10b3A1dTRZUUIxQi1YaE5ZOEdNbDZoWmwwbmkxblVzZlN4N1BzNy05TjhpSmRyOUVwREVXcEl5SFRQQzU4M1BkRWtveFc2ejk0bDlQdGRNSnhDTFJYel83SDVtZVFMelNmMnRuN03SAYwBQVVfeXFMUGUwcTVNck83QVdfaHRadVRiMzY2SHo3a0RsYk5qeV85RVc4Q1hGZjY5V0c0bVRjcUV5bjFvRkZZMzhUQUlMUE5uZ1diUHN3eXlTbVh0UmRhTElBMms4X0ZqUXNQcHJZQlc5OVUzeWVOOHRncVhsblN1NExxYVFCcGw3R3ZmTHlETERXUHM?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFdsc0ljcjVRUlptaHRYSUk2Y2VuNmtUcW10b3A1dTRZUUIxQi1YaE5ZOEdNbDZoWmwwbmkxblVzZlN4N1BzNy05TjhpSmRyOUVwREVXcEl5SFRQQzU4M1BkRWtveFc2ejk0bDlQdGRNSnhDTFJYel83SDVtZVFMelNmMnRuN03SAYwBQVVfeXFMUGUwcTVNck83QVdfaHRadVRiMzY2SHo3a0RsYk5qeV85RVc4Q1hGZjY5V0c0bVRjcUV5bjFvRkZZMzhUQUlMUE5uZ1diUHN3eXlTbVh0UmRhTElBMms4X0ZqUXNQcHJZQlc5OVUzeWVOOHRncVhsblN1NExxYVFCcGw3R3ZmTHlETERXUHM?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-09 07:00",
-      "timestamp": 1791529200
     },
     {
       "id": "ba343e9cecc9",
@@ -456,6 +443,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-06-21 07:00",
       "timestamp": 1782025200
+    },
+    {
+      "id": "5cd4643a8da7",
+      "categoria": "Biotecnología",
+      "titulo": "Aplicaciones de la biotecnología: cómo está transformando la medicina, la industria y el futuro",
+      "resumen": "Aplicaciones de la biotecnología: cómo está transformando la medicina, la industria y el futuro Anáhuac",
+      "contenido": "Aplicaciones de la biotecnología: cómo está transformando la medicina, la industria y el futuro Anáhuac",
+      "fuente": "Anáhuac",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OFY4N0p2TzMxSVkwTDFHTm1pd1dnT2hldU9MUzVTSXg2R0ZTMDFUSTNYQ3hmU3J5TlhTLWlTYnhRZzVkekd5aHUtZ0wza3h1cXdzRDJxSThCZk9WWkFPWHZnV0tVRG9rSkk0aV9JNXEyMzhvelJEeFVJdlNEQQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OFY4N0p2TzMxSVkwTDFHTm1pd1dnT2hldU9MUzVTSXg2R0ZTMDFUSTNYQ3hmU3J5TlhTLWlTYnhRZzVkekd5aHUtZ0wza3h1cXdzRDJxSThCZk9WWkFPWHZnV0tVRG9rSkk0aV9JNXEyMzhvelJEeFVJdlNEQQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-06-11 07:00",
+      "timestamp": 1781161200
     }
   ]
 }
