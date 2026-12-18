@@ -1,58 +1,97 @@
 {
-  "ultima_actualizacion": "2026-12-17 21:47 UTC",
+  "ultima_actualizacion": "2026-12-18 01:13 UTC",
   "total": 35,
   "noticias": [
     {
-      "id": "b0ad1816e22b",
+      "id": "6c482135d28a",
       "categoria": "Criptomonedas",
-      "titulo": "Hackeo a la Agencia Tributaria de España expone datos de contribuyentes",
-      "resumen": "No hace falta conocer las contraseñas de una víctima para intentar engañarla: los datos de identificación pueden facilitar ataques personalizados. La nota Hackeo a la Agencia Tributaria de España expone datos de contribuyentes se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "No hace falta conocer las contraseñas de una víctima para intentar engañarla: los datos de identificación pueden facilitar ataques personalizados. La nota Hackeo a la Agencia Tributaria de España expone datos de contribuyentes se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "titulo": "Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas",
+      "resumen": "Los rendimientos de BTC después de cada halving se han reducido progresivamente. La institucionalización del mercado ha cambiado su dinámica. La nota Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Los rendimientos de BTC después de cada halving se han reducido progresivamente. La institucionalización del mercado ha cambiado su dinámica. La nota Bitcoin ya no sube como antes y el mercado debe moderar sus expectativas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
       "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/seguridad-bitcoin/hackeo-agencia-tributaria-espana-expone-datos-contribuyentes/",
-      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/hackeo-agencia-tributaria-espana-expone-datos-contribuyentes/",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-ya-no-sube-como-antes-mercado-debe/",
+      "url_original": "https://www.criptonoticias.com/mercados/bitcoin-ya-no-sube-como-antes-mercado-debe/",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 21:23",
-      "timestamp": 1797542638
+      "fecha": "2026-12-18 00:44",
+      "timestamp": 1797554660
     },
     {
-      "id": "3334e1425fef",
+      "id": "1d1dfa7839d3",
       "categoria": "Criptomonedas",
-      "titulo": "El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia",
-      "resumen": "La función se habilita de forma gradual y permite solicitar dinero desde el teléfono sin historial crediticio ni papeleo. La nota El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "La función se habilita de forma gradual y permite solicitar dinero desde el teléfono sin historial crediticio ni papeleo. La nota El Dorado y Tala lanzan préstamos en USDT sin colateral en Bolivia se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "titulo": "Ledger advierte sobre datos de clientes expuestos tras un ataque a un proveedor",
+      "resumen": "El historial de incidentes de Ledger suma un nuevo episodio y vuelve a poner en duda la seguridad de los proveedores externos. La nota Ledger advierte sobre datos de clientes expuestos tras un ataque a un proveedor se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "El historial de incidentes de Ledger suma un nuevo episodio y vuelve a poner en duda la seguridad de los proveedores externos. La nota Ledger advierte sobre datos de clientes expuestos tras un ataque a un proveedor se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
       "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/mercados/dorado-tala-prestamos-usdt-sin-colateral-bolivia/",
-      "url_original": "https://www.criptonoticias.com/mercados/dorado-tala-prestamos-usdt-sin-colateral-bolivia/",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/ledger-advierte-sobre-datos-clientes-expuestos-tras-ataque/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/ledger-advierte-sobre-datos-clientes-expuestos-tras-ataque/",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 20:29",
-      "timestamp": 1797539346
+      "fecha": "2026-12-18 00:32",
+      "timestamp": 1797553937
     },
     {
-      "id": "74e3e27e6d78",
+      "id": "bae6b2ec8c0d",
       "categoria": "Criptomonedas",
-      "titulo": "La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos",
-      "resumen": "Agrandar los bloques para alojar las nuevas firmas obligaría a quien verifica la red a descargar y revisar mucho más. La nota La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Agrandar los bloques para alojar las nuevas firmas obligaría a quien verifica la red a descargar y revisar mucho más. La nota La defensa cuántica de Bitcoin reabre la guerra de bloques, y la pagarían sus nodos se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "titulo": "Un anuncio en The Wall Street Journal sale en defensa de la seguridad de Bitcoin",
+      "resumen": "El anuncio pone en primer plano una de las principales diferencias de Bitcoin frente a los sistemas financieros tradicionales. La nota Un anuncio en The Wall Street Journal sale en defensa de la seguridad de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "El anuncio pone en primer plano una de las principales diferencias de Bitcoin frente a los sistemas financieros tradicionales. La nota Un anuncio en The Wall Street Journal sale en defensa de la seguridad de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
       "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/cuantica-bitcoin-guerra-bloques-nodos/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/cuantica-bitcoin-guerra-bloques-nodos/",
+      "url": "https://www.criptonoticias.com/comunidad/anuncio-the-wall-street-journal-sale-defensa-seguridad/",
+      "url_original": "https://www.criptonoticias.com/comunidad/anuncio-the-wall-street-journal-sale-defensa-seguridad/",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 20:28",
-      "timestamp": 1797539300
+      "fecha": "2026-12-18 00:09",
+      "timestamp": 1797552568
     },
     {
-      "id": "6c8fc303e56b",
+      "id": "d78e208a9c2e",
       "categoria": "Criptomonedas",
-      "titulo": "Worldcoin dejó de escanear ojos en Argentina",
-      "resumen": "El proyecto, que registró cerca de tres millones de personas en el país, se queda sin personal en territorio argentino. La nota Worldcoin dejó de escanear ojos en Argentina se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "El proyecto, que registró cerca de tres millones de personas en el país, se queda sin personal en territorio argentino. La nota Worldcoin dejó de escanear ojos en Argentina se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "titulo": "11 protocolos de criptomonedas cerraron en 2026: ¿qué salió mal?",
+      "resumen": "Los ataques aceleraron algunos cierres, pero el problema de fondo apunta a proyectos que nunca consiguieron generar ingresos suficientes. La nota 11 protocolos de criptomonedas cerraron en 2026: ¿qué salió mal? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Los ataques aceleraron algunos cierres, pero el problema de fondo apunta a proyectos que nunca consiguieron generar ingresos suficientes. La nota 11 protocolos de criptomonedas cerraron en 2026: ¿qué salió mal? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
       "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/worldcoin-dejo-escanear-ojos-argentina/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/worldcoin-dejo-escanear-ojos-argentina/",
+      "url": "https://www.criptonoticias.com/mercados/11-protocolos-criptomonedas-cerraron-2026-que-salio-mal/",
+      "url_original": "https://www.criptonoticias.com/mercados/11-protocolos-criptomonedas-cerraron-2026-que-salio-mal/",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 20:06",
-      "timestamp": 1797537980
+      "fecha": "2026-12-17 23:42",
+      "timestamp": 1797550936
+    },
+    {
+      "id": "09ab5c42a524",
+      "categoria": "Criptomonedas",
+      "titulo": "Los ETF de bitcoin sufren otra ola de retiros institucionales",
+      "resumen": "El saldo mensual contrasta con las fuertes entradas que recibieron estos fondos durante el año y plantea dudas sobre la demanda para 2027. La nota Los ETF de bitcoin sufren otra ola de retiros institucionales se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "El saldo mensual contrasta con las fuertes entradas que recibieron estos fondos durante el año y plantea dudas sobre la demanda para 2027. La nota Los ETF de bitcoin sufren otra ola de retiros institucionales se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/mercados/etf-bitcoin-sufren-otra-ola-retiros-institucionales/",
+      "url_original": "https://www.criptonoticias.com/mercados/etf-bitcoin-sufren-otra-ola-retiros-institucionales/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 23:30",
+      "timestamp": 1797550229
+    },
+    {
+      "id": "e04a3ede3d68",
+      "categoria": "Nuevo Software",
+      "titulo": "systemd 263 estrena código en Rust y mejoras en seguridad y rendimiento",
+      "resumen": "systemd 263 es la nueva versión del gestor de servicios e inicio de Linux, y llega con un hito simbólico para el proyecto: la entrada oficial de Rust. Simbólico, al menos por el momento, porque el soporte de Rust es opcional al compilar systemd, aunque por algo se empieza. Pero esta, aunque llamativa, es solo […]...",
+      "contenido": "systemd 263 es la nueva versión del gestor de servicios e inicio de Linux, y llega con un hito simbólico para el proyecto: la entrada oficial de Rust. Simbólico, al menos por el momento, porque el soporte de Rust es opcional al compilar systemd, aunque por algo se empieza. Pero esta, aunque llamativa, es solo […]...",
+      "fuente": "muylinux.com",
+      "url": "https://www.muylinux.com/2026/12/17/systemd-263/",
+      "url_original": "https://www.muylinux.com/2026/12/17/systemd-263/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 22:54",
+      "timestamp": 1797548053
+    },
+    {
+      "id": "ab9723f7fcfb",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera",
+      "resumen": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera Vandal",
+      "contenido": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 22:00",
+      "timestamp": 1797544855
     },
     {
       "id": "c094ae014fbe",
@@ -66,19 +105,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-17 19:50",
       "timestamp": 1797537006
-    },
-    {
-      "id": "ecf93b3d88c8",
-      "categoria": "Criptomonedas",
-      "titulo": "Sheinbaum destacó el cierre de 5 granjas clandestinas de minería de criptomonedas",
-      "resumen": "La presidente de México atribuyó estas granjas a la delincuencia organizada y explicó que mantienen un monitoreo sobre el consumo eléctrico. La nota Sheinbaum destacó el cierre de 5 granjas clandestinas de minería de criptomonedas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "La presidente de México atribuyó estas granjas a la delincuencia organizada y explicó que mantienen un monitoreo sobre el consumo eléctrico. La nota Sheinbaum destacó el cierre de 5 granjas clandestinas de minería de criptomonedas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/regulacion/sheinbaum-destaco-cierre-5-granjas-clandestinas-mineria-criptomonedas/",
-      "url_original": "https://www.criptonoticias.com/regulacion/sheinbaum-destaco-cierre-5-granjas-clandestinas-mineria-criptomonedas/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 19:40",
-      "timestamp": 1797536428
     },
     {
       "id": "0d32bdb661ef",
@@ -185,19 +211,6 @@
       "timestamp": 1797523214
     },
     {
-      "id": "592feeb46695",
-      "categoria": "Nuevo Software",
-      "titulo": "Anillo de cuello de bronce de 4.000 años encontrado en un paso alpino suizo a medida que se derrite el hielo",
-      "resumen": "El aro es de unos 13 cm de diámetro , tiene unos pequeños aros en los extremos y está muy finito. Se encuentra en buen estado después de estar milenios en un paso de los Alpes suizos (el de Lötschen) . Está en la zona de encuentro entre el Oberland bernés y el Valais; en el paso de montañas ya se han visto algunos...",
-      "contenido": "El aro es de unos 13 cm de diámetro , tiene unos pequeños aros en los extremos y está muy finito. Se encuentra en buen estado después de estar milenios en un paso de los Alpes suizos (el de Lötschen) . Está en la zona de encuentro entre el Oberland bernés y el Valais; en el paso de montañas ya se han visto algunos...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/ciencia-1/anillo-cuello-bronce-4-000-anos-encontrado-paso-alpino-suizo-a-medida-que-se-derrite-hielo",
-      "url_original": "https://www.genbeta.com/ciencia-1/anillo-cuello-bronce-4-000-anos-encontrado-paso-alpino-suizo-a-medida-que-se-derrite-hielo",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 16:04",
-      "timestamp": 1797519842
-    },
-    {
       "id": "cc0e2eb48be4",
       "categoria": "Datos Curiosos",
       "titulo": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo?",
@@ -211,6 +224,19 @@
       "timestamp": 1797506333
     },
     {
+      "id": "c78fbb7239ea",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac",
+      "resumen": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac Hoja de Ruta Digital",
+      "contenido": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac Hoja de Ruta Digital",
+      "fuente": "Hoja de Ruta Digital",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlRkcEY5aUZIVTB0Wm9URlNIazRRQU15S1o1VGNDUUJNRFU4c0pKQ0hSMjVRQmU5cG1ZUWFPOGtFOWE2bGJ3SHRpU2ZDeHE0SXBqVFVBOVR0bkxiVTRHcEFEZ2RsejV6UE5rMFM0LXgwWG1DeldRMnlkNXNYc3I3dW9KbGJIVW5KUWx3RG8tRU5DcG52M3FsZ0txZjJZQlpPRUJTdHRqdk9jdWVfS2ppY2VkeFd4TmJaa244UFJ1WXI?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlRkcEY5aUZIVTB0Wm9URlNIazRRQU15S1o1VGNDUUJNRFU4c0pKQ0hSMjVRQmU5cG1ZUWFPOGtFOWE2bGJ3SHRpU2ZDeHE0SXBqVFVBOVR0bkxiVTRHcEFEZ2RsejV6UE5rMFM0LXgwWG1DeldRMnlkNXNYc3I3dW9KbGJIVW5KUWx3RG8tRU5DcG52M3FsZ0txZjJZQlpPRUJTdHRqdk9jdWVfS2ppY2VkeFd4TmJaa244UFJ1WXI?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 08:37",
+      "timestamp": 1797410279
+    },
+    {
       "id": "0aaca60e5786",
       "categoria": "Avances Tecnológicos",
       "titulo": "Congreso del Estado entrega la Presea Estatal de Ciencia y Tecnología “Luis Rivera Terrazas” 2026",
@@ -222,19 +248,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-15 17:49",
       "timestamp": 1797356946
-    },
-    {
-      "id": "09c4bc2fde59",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Secretaría de Ciencia y Tecnología crea Modelo Nacional de Innovación para llevar al mercado desarrollos hechos en México",
-      "resumen": "Secretaría de Ciencia y Tecnología crea Modelo Nacional de Innovación para llevar al mercado desarrollos hechos en México Hoja de Ruta Digital",
-      "contenido": "Secretaría de Ciencia y Tecnología crea Modelo Nacional de Innovación para llevar al mercado desarrollos hechos en México Hoja de Ruta Digital",
-      "fuente": "Hoja de Ruta Digital",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQmN4OENicnJIRE9rRGloLUZhZklndnF2UmV6VXpnUklINWpWSHJ0NENHaWRrTFZhNHFRVHl1TFBuRVRqTG5KdXlHODcwanRPd3NjRnNEc0J1TVZ0NVdvYUtjVEFycWdlMThmYkNBUEs5ZXNpVlppTEhvN1gteDZFTndZWXpIV0ZQOUdzVnZwT28tdDNwVlhwUG02X1dTOGpKZS1fb1lScVppMHdIV0NPZTNUSmF1b29mcmoxT3BWSF9ZcE5ZYjZhT0c0VW1rd19zQ0RGTTl6NWt5am5nd3ZTdDBlaWxtdw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQmN4OENicnJIRE9rRGloLUZhZklndnF2UmV6VXpnUklINWpWSHJ0NENHaWRrTFZhNHFRVHl1TFBuRVRqTG5KdXlHODcwanRPd3NjRnNEc0J1TVZ0NVdvYUtjVEFycWdlMThmYkNBUEs5ZXNpVlppTEhvN1gteDZFTndZWXpIV0ZQOUdzVnZwT28tdDNwVlhwUG02X1dTOGpKZS1fb1lScVppMHdIV0NPZTNUSmF1b29mcmoxT3BWSF9ZcE5ZYjZhT0c0VW1rd19zQ0RGTTl6NWt5am5nd3ZTdDBlaWxtdw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-15 03:12",
-      "timestamp": 1797304379
     },
     {
       "id": "daf2a5f09db4",
@@ -323,19 +336,6 @@
       "fuente": "OkDiario",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-18 08:00",
-      "timestamp": 1794988800
-    },
-    {
-      "id": "ab9723f7fcfb",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis de Grand Theft Auto VI: El juego de nuestras vidas",
-      "resumen": "Análisis de Grand Theft Auto VI: El juego de nuestras vidas Vandal",
-      "contenido": "Análisis de Grand Theft Auto VI: El juego de nuestras vidas Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-11-18 08:00",
       "timestamp": 1794988800
