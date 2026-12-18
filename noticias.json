@@ -1,7 +1,20 @@
 {
-  "ultima_actualizacion": "2026-12-18 01:13 UTC",
-  "total": 35,
+  "ultima_actualizacion": "2026-12-18 07:45 UTC",
+  "total": 25,
   "noticias": [
+    {
+      "id": "64fbe5f220cd",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Hasta un 60 % más baratos: los SSD empiezan a bajar de precio antes de lo esperado",
+      "resumen": "Después de más un año de subidas que han encarecido el almacenamiento para PC, empiezan a aparecer las primeras señales de alivio, antes de lo esperado. Un fabricante japonés ha anunciado una importante reducción de precios en buena parte de su catálogo de unidades SSD externas , con descuentos que alcanzan el 60 %...",
+      "contenido": "Después de más un año de subidas que han encarecido el almacenamiento para PC, empiezan a aparecer las primeras señales de alivio, antes de lo esperado. Un fabricante japonés ha anunciado una importante reducción de precios en buena parte de su catálogo de unidades SSD externas , con descuentos que alcanzan el 60 %...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/componentes/ssd-bajan-precio-nand-buffalo-japon/",
+      "url_original": "https://hardzone.es/noticias/componentes/ssd-bajan-precio-nand-buffalo-japon/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-18 07:04",
+      "timestamp": 1797577449
+    },
     {
       "id": "6c482135d28a",
       "categoria": "Criptomonedas",
@@ -198,71 +211,6 @@
       "timestamp": 1797523442
     },
     {
-      "id": "e301930473b1",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Así puedes evitar que NVIDIA siga escribiendo datos innecesarios en tu SSD",
-      "resumen": "La vida útil de un SSD viene marcada por la cantidad de datos que escribimos en él, por lo que, si podemos evitar usos innecesarios, estaremos otorgándole más años. Es por ello que NVIDIA ha lanzado una nueva utilidad que cubre precisamente todo esto. Se trata de NVIDIA Telemetry Reducer , y su objetivo es que las...",
-      "contenido": "La vida útil de un SSD viene marcada por la cantidad de datos que escribimos en él, por lo que, si podemos evitar usos innecesarios, estaremos otorgándole más años. Es por ello que NVIDIA ha lanzado una nueva utilidad que cubre precisamente todo esto. Se trata de NVIDIA Telemetry Reducer , y su objetivo es que las...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/evitar-nvidia-escriba-datos-innecesarios-ssd/",
-      "url_original": "https://hardzone.es/noticias/equipos/evitar-nvidia-escriba-datos-innecesarios-ssd/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 16:00",
-      "timestamp": 1797523214
-    },
-    {
-      "id": "cc0e2eb48be4",
-      "categoria": "Datos Curiosos",
-      "titulo": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo?",
-      "resumen": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo? elDiario.es",
-      "contenido": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo? elDiario.es",
-      "fuente": "elDiario.es",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lxN1cyQXl2bWprN0hncWx5VVA5OFN2cXZlUzRLb09RUm1yZVBCSlllb2dEdmlISE9rQk5pbTZoMXFYTWswdHRDZHVQbzhRTGZzbGd3eS1BT2hxWHZsYUMyakpTeklKQVNQWW5lVDdfOVJtUmp0TllucDFFbm5xejBfMjFtWkVPdVBoRFJuNDhweXNjdFI2b0RKa1JsemVuUnpjaWhCVUFlYkE1X3dMNVlGR3ZNM3M?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lxN1cyQXl2bWprN0hncWx5VVA5OFN2cXZlUzRLb09RUm1yZVBCSlllb2dEdmlISE9rQk5pbTZoMXFYTWswdHRDZHVQbzhRTGZzbGd3eS1BT2hxWHZsYUMyakpTeklKQVNQWW5lVDdfOVJtUmp0TllucDFFbm5xejBfMjFtWkVPdVBoRFJuNDhweXNjdFI2b0RKa1JsemVuUnpjaWhCVUFlYkE1X3dMNVlGR3ZNM3M?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 11:18",
-      "timestamp": 1797506333
-    },
-    {
-      "id": "c78fbb7239ea",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac",
-      "resumen": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac Hoja de Ruta Digital",
-      "contenido": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac Hoja de Ruta Digital",
-      "fuente": "Hoja de Ruta Digital",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlRkcEY5aUZIVTB0Wm9URlNIazRRQU15S1o1VGNDUUJNRFU4c0pKQ0hSMjVRQmU5cG1ZUWFPOGtFOWE2bGJ3SHRpU2ZDeHE0SXBqVFVBOVR0bkxiVTRHcEFEZ2RsejV6UE5rMFM0LXgwWG1DeldRMnlkNXNYc3I3dW9KbGJIVW5KUWx3RG8tRU5DcG52M3FsZ0txZjJZQlpPRUJTdHRqdk9jdWVfS2ppY2VkeFd4TmJaa244UFJ1WXI?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlRkcEY5aUZIVTB0Wm9URlNIazRRQU15S1o1VGNDUUJNRFU4c0pKQ0hSMjVRQmU5cG1ZUWFPOGtFOWE2bGJ3SHRpU2ZDeHE0SXBqVFVBOVR0bkxiVTRHcEFEZ2RsejV6UE5rMFM0LXgwWG1DeldRMnlkNXNYc3I3dW9KbGJIVW5KUWx3RG8tRU5DcG52M3FsZ0txZjJZQlpPRUJTdHRqdk9jdWVfS2ppY2VkeFd4TmJaa244UFJ1WXI?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 08:37",
-      "timestamp": 1797410279
-    },
-    {
-      "id": "0aaca60e5786",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Congreso del Estado entrega la Presea Estatal de Ciencia y Tecnología “Luis Rivera Terrazas” 2026",
-      "resumen": "Congreso del Estado entrega la Presea Estatal de Ciencia y Tecnología “Luis Rivera Terrazas” 2026 Reto Diario",
-      "contenido": "Congreso del Estado entrega la Presea Estatal de Ciencia y Tecnología “Luis Rivera Terrazas” 2026 Reto Diario",
-      "fuente": "Reto Diario",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJtRzIxX1NESFRqWGgxai1SMVlMME8yZm1aNlZvLTVucTU2eTlETmVwWU1XUnlKZ2JsU3c1TmQtdnRtSnYteFI4UmEzUjY2MkIwU2hKMWVESDhSYlBrd1ZSS0pyZ3BsMUIweDF3bTRQQUFwT3JaakpCY3ZZaXlKVVoybDRQWkVhMjNVR3l5TjBrSTQ3ai1XMll3SGdrcUk0QnV3SUl0OWxjLUZBOGgyMS1kUW51VTVqUnZ3S0E2SXhSRWlPa0t4VEdzemh3Y3VrQUJmdTV3?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVJtRzIxX1NESFRqWGgxai1SMVlMME8yZm1aNlZvLTVucTU2eTlETmVwWU1XUnlKZ2JsU3c1TmQtdnRtSnYteFI4UmEzUjY2MkIwU2hKMWVESDhSYlBrd1ZSS0pyZ3BsMUIweDF3bTRQQUFwT3JaakpCY3ZZaXlKVVoybDRQWkVhMjNVR3l5TjBrSTQ3ai1XMll3SGdrcUk0QnV3SUl0OWxjLUZBOGgyMS1kUW51VTVqUnZ3S0E2SXhSRWlPa0t4VEdzemh3Y3VrQUJmdTV3?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-15 17:49",
-      "timestamp": 1797356946
-    },
-    {
-      "id": "daf2a5f09db4",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente",
-      "resumen": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente International Atomic Energy Agency",
-      "contenido": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente International Atomic Energy Agency",
-      "fuente": "International Atomic Energy Agency",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1ZXNjB4X25hWUtodnI5YmMzTTlBdGRoODJVTGJOUDZzc1ExVjJmd29nUDVYUGt5YkNJcEIyVU1oUXpTcjhFVDNfQkotZS1ETmZyZUJ4ZHBjRk93SXZwb2dqZ3FlU2RnVl9sTmU5bEd6SzFCd3dWT182MnVQdTY5RFZzcml0MFBLRk11VHNiLW1hRHlCcDNmcmc1RlNhNWxMX0Y0dG9FNEcyQjUwdW1jcUhpcTNTZGFVODRUano0dU5IaENIbWp4Q254cw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1ZXNjB4X25hWUtodnI5YmMzTTlBdGRoODJVTGJOUDZzc1ExVjJmd29nUDVYUGt5YkNJcEIyVU1oUXpTcjhFVDNfQkotZS1ETmZyZUJ4ZHBjRk93SXZwb2dqZ3FlU2RnVl9sTmU5bEd6SzFCd3dWT182MnVQdTY5RFZzcml0MFBLRk11VHNiLW1hRHlCcDNmcmc1RlNhNWxMX0Y0dG9FNEcyQjUwdW1jcUhpcTNTZGFVODRUano0dU5IaENIbWp4Q254cw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-11 08:00",
-      "timestamp": 1796976000
-    },
-    {
       "id": "a5d4ad4d00aa",
       "categoria": "Juegos y Reseñas",
       "titulo": "Raider Kid and the Ruby Chest: análisis y veredicto final",
@@ -276,45 +224,6 @@
       "timestamp": 1796716800
     },
     {
-      "id": "cabef4cb5e70",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Pioneras del Futuro: ciencia, tecnología e innovación",
-      "resumen": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
-      "contenido": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
-      "fuente": "Espacio Fundación Telefónica",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-01 08:00",
-      "timestamp": 1796112000
-    },
-    {
-      "id": "1888768417b5",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Cinco avances tecnológicos para 2027 que parecen sacados de la ciencia ficción",
-      "resumen": "Cinco avances tecnológicos para 2027 que parecen sacados de la ciencia ficción Diario AS",
-      "contenido": "Cinco avances tecnológicos para 2027 que parecen sacados de la ciencia ficción Diario AS",
-      "fuente": "Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3dwNmNHWjdEOVp4YW1EcVpQb2FFMFFudElSR3A1aVhRUXljMFlrR1lBcG9SREwxUnNiMWhkQTJLakljUXNUc0VSaWd5SXZtUXNsY292THRReHRRZ1Y3Q0NGUWhyQXFON1FmdHhUcjdSbV81b1U3cEpxQXM1R1NIV1VLZG5JZ1NZUmtTUWpBb180LW5JWEdxSENSbl9TT0ZOWG0zSHhxbmZpbnR1RXdYZVI0TENkWFBPdVhyM2VRRW7SAdQBQVVfeXFMTURqSmM0a2t5aEMteHFXeUNTYjdtNWdEWjRheS1kaFhPZzMxUVoxY0FGQmF5eWVMS19EaHVDODJxU2NVVmozbkhWWFVMZm9kOUQ2dU92RkNfX1FxV0JiVlhtdUJvUjhuNjJJTjV5Z3A5QjNycmN2cVZQTEIwWVhmaFZ6ZndleHNZZDJmd3JLX3M4bUR5Rm1zYWJnSlRlaDRpeDVxMlVlM2NMd2hnaVJiS0VTclZCdkVJVkxrQ25XUkNpa0FyUEFDdi1RTXpNd2xFZVFjTEI?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3dwNmNHWjdEOVp4YW1EcVpQb2FFMFFudElSR3A1aVhRUXljMFlrR1lBcG9SREwxUnNiMWhkQTJLakljUXNUc0VSaWd5SXZtUXNsY292THRReHRRZ1Y3Q0NGUWhyQXFON1FmdHhUcjdSbV81b1U3cEpxQXM1R1NIV1VLZG5JZ1NZUmtTUWpBb180LW5JWEdxSENSbl9TT0ZOWG0zSHhxbmZpbnR1RXdYZVI0TENkWFBPdVhyM2VRRW7SAdQBQVVfeXFMTURqSmM0a2t5aEMteHFXeUNTYjdtNWdEWjRheS1kaFhPZzMxUVoxY0FGQmF5eWVMS19EaHVDODJxU2NVVmozbkhWWFVMZm9kOUQ2dU92RkNfX1FxV0JiVlhtdUJvUjhuNjJJTjV5Z3A5QjNycmN2cVZQTEIwWVhmaFZ6ZndleHNZZDJmd3JLX3M4bUR5Rm1zYWJnSlRlaDRpeDVxMlVlM2NMd2hnaVJiS0VTclZCdkVJVkxrQ25XUkNpa0FyUEFDdi1RTXpNd2xFZVFjTEI?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-25 08:00",
-      "timestamp": 1795593600
-    },
-    {
-      "id": "5ca7fb07db4e",
-      "categoria": "Datos Curiosos",
-      "titulo": "Del gabinete de curiosidades a la experiencia inmersiva, así se repiensan los museos para captar nuevos públicos",
-      "resumen": "Del gabinete de curiosidades a la experiencia inmersiva, así se repiensan los museos para captar nuevos públicos Infobae",
-      "contenido": "Del gabinete de curiosidades a la experiencia inmersiva, así se repiensan los museos para captar nuevos públicos Infobae",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU9FbkpyV2JacDlVRTk2UWw5a3FwS2NKd2RPOGJrT3BFa2FxTDZfY2QtSkYyR2RrbzZGU2xrUFB4emhDZG1DX00zYXJyc3dZTDVyZzl0dTRpQkM3LWt6VWFSNEY5M2tqcFh6WnUzNkdtNkQtV096aExYMkVZU3FSZWJ5T2ROLTFQWTZVZ0NFNTlVZGFPMDNTeVRmUFNZRWN4STQxc1VzQkJuQTVKWl9PRmxhVmZ0ZF9qdUFVdHA0eC0wMEI1TnI5aGpwdjlDeTdYanU5SVlmWmJpczBTWUZnZzMyRS1Ec212bktz0gGGAkFVX3lxTE1tTVNuWndkenpXZFplLWZRVjQ1aDBreG9UTjg1QnBoaHBCR1drMjQ5RlZEZWRMeHctSE84aEZJdmxKa2NWSGxlUHRyZnVrYm8tbW9NcUJ2QUZheUJLTWdtMnhNclZ3by1HZXJoYXZQOE5wa0FSTVdsWVJ6R1FIazBhZVJBR3FsX2FjQUJZNTlVeWViaVdqamZzSGFlVjVnRmU3YmFiZFhiWFU0R3hKUjhKT3lvdklaLUZpbWRwMk5oeVNyc2lUOVkwdlR4SjRsZC1CQUgwSFdhbHI2R0UzSUVadTV0SnNGM1Y1SzVYOHY5SzlaSlV1Znh5bE9aa1pEV3hxZEhNRnc?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYU9FbkpyV2JacDlVRTk2UWw5a3FwS2NKd2RPOGJrT3BFa2FxTDZfY2QtSkYyR2RrbzZGU2xrUFB4emhDZG1DX00zYXJyc3dZTDVyZzl0dTRpQkM3LWt6VWFSNEY5M2tqcFh6WnUzNkdtNkQtV096aExYMkVZU3FSZWJ5T2ROLTFQWTZVZ0NFNTlVZGFPMDNTeVRmUFNZRWN4STQxc1VzQkJuQTVKWl9PRmxhVmZ0ZF9qdUFVdHA0eC0wMEI1TnI5aGpwdjlDeTdYanU5SVlmWmJpczBTWUZnZzMyRS1Ec212bktz0gGGAkFVX3lxTE1tTVNuWndkenpXZFplLWZRVjQ1aDBreG9UTjg1QnBoaHBCR1drMjQ5RlZEZWRMeHctSE84aEZJdmxKa2NWSGxlUHRyZnVrYm8tbW9NcUJ2QUZheUJLTWdtMnhNclZ3by1HZXJoYXZQOE5wa0FSTVdsWVJ6R1FIazBhZVJBR3FsX2FjQUJZNTlVeWViaVdqamZzSGFlVjVnRmU3YmFiZFhiWFU0R3hKUjhKT3lvdklaLUZpbWRwMk5oeVNyc2lUOVkwdlR4SjRsZC1CQUgwSFdhbHI2R0UzSUVadTV0SnNGM1Y1SzVYOHY5SzlaSlV1Znh5bE9aa1pEV3hxZEhNRnc?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-25 08:00",
-      "timestamp": 1795593600
-    },
-    {
       "id": "45071d58e83b",
       "categoria": "Biotecnología",
       "titulo": "De la revolución genética a la IA, así ha evolucionado el sector de la salud en dos décadas",
@@ -326,19 +235,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-11-21 08:00",
       "timestamp": 1795248000
-    },
-    {
-      "id": "61aa0bc4b13c",
-      "categoria": "Datos Curiosos",
-      "titulo": "Sam Altman, CEO de OpenAI y fundador de ChatGPT: «Probablemente estemos en el mejor momento de la historia ...",
-      "resumen": "Sam Altman, CEO de OpenAI y fundador de ChatGPT: «Probablemente estemos en el mejor momento de la historia ... OkDiario",
-      "contenido": "Sam Altman, CEO de OpenAI y fundador de ChatGPT: «Probablemente estemos en el mejor momento de la historia ... OkDiario",
-      "fuente": "OkDiario",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-18 08:00",
-      "timestamp": 1794988800
     },
     {
       "id": "f474e435bd85",
@@ -406,30 +302,17 @@
       "timestamp": 1792479600
     },
     {
-      "id": "46c53fdaa8a2",
-      "categoria": "Datos Curiosos",
-      "titulo": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia",
-      "resumen": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
-      "contenido": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
-      "fuente": "Horacio Alonso",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
+      "id": "4487236946f0",
+      "categoria": "Biotecnología",
+      "titulo": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA",
+      "resumen": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
+      "contenido": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
+      "fuente": "Red Uno",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-09-16 07:00",
-      "timestamp": 1789542000
-    },
-    {
-      "id": "ba343e9cecc9",
-      "categoria": "Datos Curiosos",
-      "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
-      "resumen": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
-      "contenido": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
-      "fuente": "Historia National Geographic",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-31 07:00",
-      "timestamp": 1785481200
+      "fecha": "2026-08-23 07:00",
+      "timestamp": 1787468400
     },
     {
       "id": "f17650f82309",
@@ -443,19 +326,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-10 07:00",
       "timestamp": 1783666800
-    },
-    {
-      "id": "37e0d985ced6",
-      "categoria": "Biotecnología",
-      "titulo": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos",
-      "resumen": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos Infobae",
-      "contenido": "Cómo funciona el sistema que usa hongos para acelerar el desarrollo de fármacos Infobae",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0ZQVU5qVmY3cFNMWEtKUUg5bW13TVhtZlpJeDAxcHhWOUhJdkZPRG5nQVZZaWt5RHV2eXJWaGZwMmVHakRTTjRpU3daTl93NHRVblJwOTJiS1JEUEtZSk1SOHhVVVpuT0RsaTBvY2tEdDlDUUdqbzBzQkdMQVd0MzdDRUN2N0pxZE5DUFBBQWNkQkFIWGI0QTNNYTN0azJIb240c283SGw1NEw0Szh6dEtOMjZhTUpXLUl2RE9uOWtTWG1mQWZqSkRaV3JSRElTbnBFcktn0gHwAUFVX3lxTE9ZZk11QmtHN2VYMXRWYXQ2QWxscTFGVW9qX0cwQ1o4Q0VRdElOUlVyUVV1ZFd1bW9CM1lfTlNVeEdCTlZVa0wwVmx3YWJ1QXpEN0hkcXlHdG5yX0U2TmZfU0FwcDNEVVp1SEhuUVBnN1dlel9xMVoxbkFyN2xKZF9FQ0VqRzhLa3E1b3k0QklXUjhnazdWU0d2YWlkamZOMDFERDJWdWVkWGVhUDMyUlM5WERvUmhwaVZZZXFvcTNhOVZMTEg4QVk0aFBiTzFwNFU1Q0k4Vjlqa05HWk9ZWm96MjJ1NHcwOEViWXRpNXlWdg?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0ZQVU5qVmY3cFNMWEtKUUg5bW13TVhtZlpJeDAxcHhWOUhJdkZPRG5nQVZZaWt5RHV2eXJWaGZwMmVHakRTTjRpU3daTl93NHRVblJwOTJiS1JEUEtZSk1SOHhVVVpuT0RsaTBvY2tEdDlDUUdqbzBzQkdMQVd0MzdDRUN2N0pxZE5DUFBBQWNkQkFIWGI0QTNNYTN0azJIb240c283SGw1NEw0Szh6dEtOMjZhTUpXLUl2RE9uOWtTWG1mQWZqSkRaV3JSRElTbnBFcktn0gHwAUFVX3lxTE9ZZk11QmtHN2VYMXRWYXQ2QWxscTFGVW9qX0cwQ1o4Q0VRdElOUlVyUVV1ZFd1bW9CM1lfTlNVeEdCTlZVa0wwVmx3YWJ1QXpEN0hkcXlHdG5yX0U2TmZfU0FwcDNEVVp1SEhuUVBnN1dlel9xMVoxbkFyN2xKZF9FQ0VqRzhLa3E1b3k0QklXUjhnazdWU0d2YWlkamZOMDFERDJWdWVkWGVhUDMyUlM5WERvUmhwaVZZZXFvcTNhOVZMTEg4QVk0aFBiTzFwNFU1Q0k4Vjlqa05HWk9ZWm96MjJ1NHcwOEViWXRpNXlWdg?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-04 07:00",
-      "timestamp": 1783148400
     }
   ]
 }
