@@ -1,7 +1,20 @@
 {
-  "ultima_actualizacion": "2026-12-19 01:00 UTC",
+  "ultima_actualizacion": "2026-12-19 07:28 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "39cc2c74ceaa",
+      "categoria": "Criptomonedas",
+      "titulo": "Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica",
+      "resumen": "Desarrolladores de BTC actualizaron su propuesta de firmas y priorizan una curva elíptica mayor a la actual, ante dudas sobre avances en matemática. La nota Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "contenido": "Desarrolladores de BTC actualizaron su propuesta de firmas y priorizan una curva elíptica mayor a la actual, ante dudas sobre avances en matemática. La nota Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/ia-matematica-criptografia-bitcoin-computacion-cuantica/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/ia-matematica-criptografia-bitcoin-computacion-cuantica/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 04:56",
+      "timestamp": 1797656191
+    },
     {
       "id": "79333024fcf9",
       "categoria": "Criptomonedas",
@@ -53,19 +66,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-18 23:29",
       "timestamp": 1797636544
-    },
-    {
-      "id": "89657503a926",
-      "categoria": "Criptomonedas",
-      "titulo": "Paraguay se acerca a su límite energético mientras crecen la minería de bitcoin y la IA",
-      "resumen": "El país atrae inversiones millonarias con energía barata, pero el crecimiento de los proyectos plantea interrogantes sobre su sostenibilidad. La nota Paraguay se acerca a su límite energético mientras crecen la minería de bitcoin y la IA se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "contenido": "El país atrae inversiones millonarias con energía barata, pero el crecimiento de los proyectos plantea interrogantes sobre su sostenibilidad. La nota Paraguay se acerca a su límite energético mientras crecen la minería de bitcoin y la IA se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/mineria/paraguay-se-acerca-a-su-limite-energetico-mineria-bitcoin/",
-      "url_original": "https://www.criptonoticias.com/mineria/paraguay-se-acerca-a-su-limite-energetico-mineria-bitcoin/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 23:21",
-      "timestamp": 1797636084
     },
     {
       "id": "54d2ebbfc0ee",
@@ -224,6 +224,19 @@
       "timestamp": 1797596820
     },
     {
+      "id": "eca5081d0e14",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo....",
+      "resumen": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo. Vietnam.vn",
+      "contenido": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo. Vietnam.vn",
+      "fuente": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0trMS10bDIwbEUxcGdBdnZxQUhQNWN0dEctcUdVT05DZG5Sd2c3U2huTWtET3dabklBOHZXWHhUNlJmVW51c2laSkd6WVRpUTE1WGxibUZSRk4ycDBwbGlrNWxaWVdoVkdNLTgzeERRZ1hqQ0NWWHlGUkVRblJKY1dmU0ZWTnRabTBaakdheHlXNG9lRGZ4Q2FkZ1h5Q1Q5alNTWk5ON2YtM2lmODlFeFRYTUowSmNfb3dKd2o1UFNncmVyNWpn?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0trMS10bDIwbEUxcGdBdnZxQUhQNWN0dEctcUdVT05DZG5Sd2c3U2huTWtET3dabklBOHZXWHhUNlJmVW51c2laSkd6WVRpUTE1WGxibUZSRk4ycDBwbGlrNWxaWVdoVkdNLTgzeERRZ1hqQ0NWWHlGUkVRblJKY1dmU0ZWTnRabTBaakdheHlXNG9lRGZ4Q2FkZ1h5Q1Q5alNTWk5ON2YtM2lmODlFeFRYTUowSmNfb3dKd2o1UFNncmVyNWpn?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-18 07:51",
+      "timestamp": 1797580312
+    },
+    {
       "id": "cc0e2eb48be4",
       "categoria": "Datos Curiosos",
       "titulo": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo?",
@@ -237,19 +250,6 @@
       "timestamp": 1797506333
     },
     {
-      "id": "c78fbb7239ea",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac",
-      "resumen": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac Hoja de Ruta Digital",
-      "contenido": "Secretaría de Ciencia y Tecnología impulsa soluciones científicas para rescatar el río Atoyac Hoja de Ruta Digital",
-      "fuente": "Hoja de Ruta Digital",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlRkcEY5aUZIVTB0Wm9URlNIazRRQU15S1o1VGNDUUJNRFU4c0pKQ0hSMjVRQmU5cG1ZUWFPOGtFOWE2bGJ3SHRpU2ZDeHE0SXBqVFVBOVR0bkxiVTRHcEFEZ2RsejV6UE5rMFM0LXgwWG1DeldRMnlkNXNYc3I3dW9KbGJIVW5KUWx3RG8tRU5DcG52M3FsZ0txZjJZQlpPRUJTdHRqdk9jdWVfS2ppY2VkeFd4TmJaa244UFJ1WXI?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlRkcEY5aUZIVTB0Wm9URlNIazRRQU15S1o1VGNDUUJNRFU4c0pKQ0hSMjVRQmU5cG1ZUWFPOGtFOWE2bGJ3SHRpU2ZDeHE0SXBqVFVBOVR0bkxiVTRHcEFEZ2RsejV6UE5rMFM0LXgwWG1DeldRMnlkNXNYc3I3dW9KbGJIVW5KUWx3RG8tRU5DcG52M3FsZ0txZjJZQlpPRUJTdHRqdk9jdWVfS2ppY2VkeFd4TmJaa244UFJ1WXI?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-16 08:37",
-      "timestamp": 1797410279
-    },
-    {
       "id": "daf2a5f09db4",
       "categoria": "Avances Tecnológicos",
       "titulo": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente",
@@ -261,6 +261,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-11 08:00",
       "timestamp": 1796976000
+    },
+    {
+      "id": "5a02e08c4084",
+      "categoria": "Biotecnología",
+      "titulo": "CRISPR: ¿Qué es y cómo funciona?",
+      "resumen": "CRISPR: ¿Qué es y cómo funciona? Genotipia",
+      "contenido": "CRISPR: ¿Qué es y cómo funciona? Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Z090MGlKYkhGNzVaTmYxbTNmRHB1cWFhbjlFd2FrdUFhRnJVMkdEV0REZGhwN1d5Z0p2Q250Y1dxUGFrNTJpZFBGSVJLM2pHQTkyaQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42Z090MGlKYkhGNzVaTmYxbTNmRHB1cWFhbjlFd2FrdUFhRnJVMkdEV0REZGhwN1d5Z0p2Q250Y1dxUGFrNTJpZFBGSVJLM2pHQTkyaQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-09 18:45",
+      "timestamp": 1796841907
     },
     {
       "id": "a5d4ad4d00aa",
@@ -443,19 +456,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-31 07:00",
       "timestamp": 1785481200
-    },
-    {
-      "id": "f17650f82309",
-      "categoria": "Biotecnología",
-      "titulo": "Las biotecnológicas de Estados Unidos endurecen el secreto para frenar las copias de China",
-      "resumen": "Las biotecnológicas de Estados Unidos endurecen el secreto para frenar las copias de China Infobae",
-      "contenido": "Las biotecnológicas de Estados Unidos endurecen el secreto para frenar las copias de China Infobae",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcHJQOVZqX2NDbURmZjU3UWtLZEFwUFA0c0tLMUhXd1JxZTdQVWhiWG5Oc2tnZURKeG5keEJZOVZ3SFRvaTBIUThweGd0MVM3aEF2QTdQVG9POEI2MlByWkhyYWdBOXRlSWROY3FsYlI1WUdnRUsyRUdpdTUtZXZ4OGVqenZsVlBpWHJ2THBfTkJROG9tLXNHNGRtZVhnbzVnTEh0eTE2OVp4U0VZZUNDQ1B0Y1dQWUFoM0YwdXZpazFfM19ES19EYUo2Ymw3WUtGcFNVYzN6U1XSAfMBQVVfeXFMTXdQTU5KQ0RvLWFwaThxOTZXVllmNm9venhzdEE1c2hMRHc5azg2ejR3dVpqdlNfVWYyTEJUcGxhTHhVTldYTWpiaDBVc2JBZzNycFpnckxUbi16WXdmWEd4NTlVZUJ1Wml2aDNRMG9STlliTTdwUFhtakdpb3hLR0Y4aHNjMGFkbXplcEZ4UjVtMDl5Yl9XNEE1ZzEwaG5kZHdwSjJRTDBXT0hHT2xPcjkzakJkSVo2akRSOHdMa1MzNUk0RzJnNFo3dF9iWE1FS1lWa09fZjR3bDNPSnNFMXliN0w3clM3RXdpZHJ2UXY5N1I4?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcHJQOVZqX2NDbURmZjU3UWtLZEFwUFA0c0tLMUhXd1JxZTdQVWhiWG5Oc2tnZURKeG5keEJZOVZ3SFRvaTBIUThweGd0MVM3aEF2QTdQVG9POEI2MlByWkhyYWdBOXRlSWROY3FsYlI1WUdnRUsyRUdpdTUtZXZ4OGVqenZsVlBpWHJ2THBfTkJROG9tLXNHNGRtZVhnbzVnTEh0eTE2OVp4U0VZZUNDQ1B0Y1dQWUFoM0YwdXZpazFfM19ES19EYUo2Ymw3WUtGcFNVYzN6U1XSAfMBQVVfeXFMTXdQTU5KQ0RvLWFwaThxOTZXVllmNm9venhzdEE1c2hMRHc5azg2ejR3dVpqdlNfVWYyTEJUcGxhTHhVTldYTWpiaDBVc2JBZzNycFpnckxUbi16WXdmWEd4NTlVZUJ1Wml2aDNRMG9STlliTTdwUFhtakdpb3hLR0Y4aHNjMGFkbXplcEZ4UjVtMDl5Yl9XNEE1ZzEwaG5kZHdwSjJRTDBXT0hHT2xPcjkzakJkSVo2akRSOHdMa1MzNUk0RzJnNFo3dF9iWE1FS1lWa09fZjR3bDNPSnNFMXliN0w3clM3RXdpZHJ2UXY5N1I4?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-10 07:00",
-      "timestamp": 1783666800
     }
   ]
 }
