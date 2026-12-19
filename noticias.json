@@ -1,7 +1,111 @@
 {
-  "ultima_actualizacion": "2026-12-19 07:28 UTC",
+  "ultima_actualizacion": "2026-12-19 13:51 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "420b3cb5af8e",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Cómo interpretar el informe de batería de Windows (Battery Report)",
+      "resumen": "Conocer el estado de salud de la batería de nuestro portátil nos permite no solo hacernos una idea de la autonomía que nos puede ofrecer en base al uso que le demos. Además, también nos permite conocer si realmente ha llegado la hora de cambiar la batería . Para ayudarnos a conocer esta información, Windows nos...",
+      "contenido": "Conocer el estado de salud de la batería de nuestro portátil nos permite no solo hacernos una idea de la autonomía que nos puede ofrecer en base al uso que le demos. Además, también nos permite conocer si realmente ha llegado la hora de cambiar la batería . Para ayudarnos a conocer esta información, Windows nos...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/equipos/entender-informe-battery-report-windows-bateria-portatil/",
+      "url_original": "https://hardzone.es/noticias/equipos/entender-informe-battery-report-windows-bateria-portatil/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 13:03",
+      "timestamp": 1797685383
+    },
+    {
+      "id": "63cc8121a462",
+      "categoria": "Nuevo Software",
+      "titulo": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
+      "resumen": "¿Qué hay de malo en desayunar un bocadillo de jamón serrano? Para Borja Quiroga, nefrólogo del Hospital Universitario de La Princesa, en Madrid, la frecuencia con la que comemos este tipo de alimentos es especialmente importante. No ve mayor inconveniente en que una persona sana coma fuet de vez en cuando, algo muy...",
+      "contenido": "¿Qué hay de malo en desayunar un bocadillo de jamón serrano? Para Borja Quiroga, nefrólogo del Hospital Universitario de La Princesa, en Madrid, la frecuencia con la que comemos este tipo de alimentos es especialmente importante. No ve mayor inconveniente en que una persona sana coma fuet de vez en cuando, algo muy...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/ciencia-1/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen",
+      "url_original": "https://www.genbeta.com/ciencia-1/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 14:01",
+      "timestamp": 1797685272
+    },
+    {
+      "id": "0f142246e778",
+      "categoria": "Nuevo Software",
+      "titulo": "Un propietario quiere usar el ascensor de su comunidad, pero la junta se niega a darle la llave: la Ley de Propiedad Horizontal resuelve la...",
+      "resumen": "En septiembre de 2008, una comunidad de propietarios de Las Palmas de Gran Canaria aprobó por unanimidad que el nuevo ascensor del edificio tuviera una parada más. En la primera planta había una consulta médica a la que hasta entonces solo se podía acceder por las escaleras. Para facilitar el acceso a los pacientes...",
+      "contenido": "En septiembre de 2008, una comunidad de propietarios de Las Palmas de Gran Canaria aprobó por unanimidad que el nuevo ascensor del edificio tuviera una parada más. En la primera planta había una consulta médica a la que hasta entonces solo se podía acceder por las escaleras. Para facilitar el acceso a los pacientes...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/propietario-quiere-usar-ascensor-su-comunidad-junta-se-niega-a-darle-llave-ley-propiedad-horizontal-resuelve-discusion",
+      "url_original": "https://www.genbeta.com/actualidad/propietario-quiere-usar-ascensor-su-comunidad-junta-se-niega-a-darle-llave-ley-propiedad-horizontal-resuelve-discusion",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 13:01",
+      "timestamp": 1797681669
+    },
+    {
+      "id": "c79dd40cdc45",
+      "categoria": "Nuevo Software",
+      "titulo": "Joan, fontanero con 18 años de experiencia: \"Diga lo que diga la normativa no te voy a forrar las tuberías en una reforma\"",
+      "resumen": "Llamas a un fontanero para reformar el baño, te cambia las tuberías de esa estancia y, cuando las deja metidas en la pared lo hace sin ningún forro aislante alrededor. Y lo hace a propósito. Es lo que defiende Joan Pascual, fontanero con 18 años de experiencia, en un vídeo de YouTube donde explica por qué no aísla...",
+      "contenido": "Llamas a un fontanero para reformar el baño, te cambia las tuberías de esa estancia y, cuando las deja metidas en la pared lo hace sin ningún forro aislante alrededor. Y lo hace a propósito. Es lo que defiende Joan Pascual, fontanero con 18 años de experiencia, en un vídeo de YouTube donde explica por qué no aísla...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
+      "url_original": "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 12:01",
+      "timestamp": 1797678071
+    },
+    {
+      "id": "c8fa58b52880",
+      "categoria": "Nueva Tecnología",
+      "titulo": "La «muerte anunciada» de la generación PS4/Xbox One con el DLSS 5 y GPT-6: por qué 2026 es el año del corte",
+      "resumen": "La llegada de la IA ha cambiado, y mucho, la idea de la tecnología, ya que ahora no se piensa solamente en el presente, sino también en el futuro, pues se necesitan equipos capaces de soportar las necesidades de una inteligencia artificial, debido a que la mayoría de dispositivos se basarán en ella pronto. Es por...",
+      "contenido": "La llegada de la IA ha cambiado, y mucho, la idea de la tecnología, ya que ahora no se piensa solamente en el presente, sino también en el futuro, pues se necesitan equipos capaces de soportar las necesidades de una inteligencia artificial, debido a que la mayoría de dispositivos se basarán en ella pronto. Es por...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/equipos/muerte-anunciada-generacion-ps4-xbox-one-dlss-5-gpt-6-2026-corte/",
+      "url_original": "https://hardzone.es/noticias/equipos/muerte-anunciada-generacion-ps4-xbox-one-dlss-5-gpt-6-2026-corte/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 10:33",
+      "timestamp": 1797676430
+    },
+    {
+      "id": "4fa26bc1f2e3",
+      "categoria": "Nuevo Software",
+      "titulo": "Daniel Guzmán, actor y director de cine: \"Estoy endeudado a nivel económico y emocional. Todos estamos más endeudados de lo que creemos\"",
+      "resumen": "Cuatro años de trabajo para que una película pueda durar apenas una semana en los cines. Es uno de los motivos por los que Daniel Guzmán se plantea si merece la pena seguir dedicándose al cine como lo ha hecho hasta ahora. Entre A cambio de nada , Canallas y La deuda , el actor y director calcula que ha invertido...",
+      "contenido": "Cuatro años de trabajo para que una película pueda durar apenas una semana en los cines. Es uno de los motivos por los que Daniel Guzmán se plantea si merece la pena seguir dedicándose al cine como lo ha hecho hasta ahora. Entre A cambio de nada , Canallas y La deuda , el actor y director calcula que ha invertido...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/daniel-guzman-actor-director-cine-estoy-endeudado-a-nivel-economico-emocional-todos-estamos-endeudados-que-creemos",
+      "url_original": "https://www.genbeta.com/actualidad/daniel-guzman-actor-director-cine-estoy-endeudado-a-nivel-economico-emocional-todos-estamos-endeudados-que-creemos",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 11:01",
+      "timestamp": 1797674471
+    },
+    {
+      "id": "bcce3a432a49",
+      "categoria": "Nuevo Software",
+      "titulo": "Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel: «Tenemos cuentas separadas. Él cobra derechos de autor de más de 600 canciones»",
+      "resumen": "En 1990, Isabel Pantoja y José Coronado protagonizaron Yo soy esa , una película con la que Víctor Manuel ganó bastante dinero como productor cinematográfico. Animado por aquel éxito, volvió a contar con la tonadillera para rodar El día que nací yo , que llegó a los cines al año siguiente y no obtuvo los mismos...",
+      "contenido": "En 1990, Isabel Pantoja y José Coronado protagonizaron Yo soy esa , una película con la que Víctor Manuel ganó bastante dinero como productor cinematográfico. Animado por aquel éxito, volvió a contar con la tonadillera para rodar El día que nací yo , que llegó a los cines al año siguiente y no obtuvo los mismos...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/ana-belen-75-anos-su-patrimonio-victor-manuel-tenemos-cuentas-separadas-cobra-derechos-autor-600-canciones",
+      "url_original": "https://www.genbeta.com/actualidad/ana-belen-75-anos-su-patrimonio-victor-manuel-tenemos-cuentas-separadas-cobra-derechos-autor-600-canciones",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 10:01",
+      "timestamp": 1797670869
+    },
+    {
+      "id": "6aa21e1b15e0",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Cómo reclamar automáticamente los juegos gratis de Epic Games Store, Steam, Prime Gaming y otras plataformas",
+      "resumen": "¿Cuántas veces te has acordado tarde de reclamar un juego disponible de forma gratuita por tiempo limitado? Esto es una situación muy frustrante que probablemente hayas sufrido en más de una ocasión pero que no te volverá a pasar utilizando la Free Game Claimer que se encargará por ti de reclamar los juegos que...",
+      "contenido": "¿Cuántas veces te has acordado tarde de reclamar un juego disponible de forma gratuita por tiempo limitado? Esto es una situación muy frustrante que probablemente hayas sufrido en más de una ocasión pero que no te volverá a pasar utilizando la Free Game Claimer que se encargará por ti de reclamar los juegos que...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/juegos/reclamar-juegos-gratis-automaticamente-free-game-claimer/",
+      "url_original": "https://hardzone.es/noticias/juegos/reclamar-juegos-gratis-automaticamente-free-game-claimer/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 08:00",
+      "timestamp": 1797667226
+    },
     {
       "id": "39cc2c74ceaa",
       "categoria": "Criptomonedas",
@@ -81,19 +185,6 @@
       "timestamp": 1797623485
     },
     {
-      "id": "7625536fa887",
-      "categoria": "Nuevo Software",
-      "titulo": "Pilar Rubio, 48 años, sobre su infancia en un pueblo de Madrid: «Es el mejor sitio para crecer, se podía jugar en la calle. A mis hijos los...",
-      "resumen": "Mucho antes de convertirse en una de las reporteras más conocidas de la televisión española, Pilar Rubio jugaba a dar clase en casa. Sentaba a su hermano en un pupitre y ella hacía de profesora. Por aquel entonces vivía con sus padres y sus dos hermanos en Torrejón de Ardoz, el municipio madrileño en el que residió...",
-      "contenido": "Mucho antes de convertirse en una de las reporteras más conocidas de la televisión española, Pilar Rubio jugaba a dar clase en casa. Sentaba a su hermano en un pupitre y ella hacía de profesora. Por aquel entonces vivía con sus padres y sus dos hermanos en Torrejón de Ardoz, el municipio madrileño en el que residió...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/pilar-rubio-48-anos-su-infancia-pueblo-madrid-mejor-sitio-para-crecer-se-podia-jugar-calle-a-mis-hijos-criare-afueras",
-      "url_original": "https://www.genbeta.com/actualidad/pilar-rubio-48-anos-su-infancia-pueblo-madrid-mejor-sitio-para-crecer-se-podia-jugar-calle-a-mis-hijos-criare-afueras",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 20:01",
-      "timestamp": 1797620469
-    },
-    {
       "id": "ad20ba8df4f8",
       "categoria": "Nueva Tecnología",
       "titulo": "¿No te llegan actualizaciones de seguridad de Windows 11? No eres tú, y Microsoft dice que igual tienes que formatear el PC",
@@ -107,45 +198,6 @@
       "timestamp": 1797618835
     },
     {
-      "id": "bbf0becf257a",
-      "categoria": "Nuevo Software",
-      "titulo": "Disponible Linux Mint 27: nuevo ciclo, misma filosofía",
-      "resumen": "Ya está aquí Linux Mint 27, la nueva versión mayor de una de las distribuciones más populares del panorama. Este lanzamiento llega un poco antes de lo previsto, apenas tres semanas después de la beta, señal de que Clement Lefebvre y su equipo lo tenían todo bien atado; y lo hace con novedades comedidas, muy […] La...",
-      "contenido": "Ya está aquí Linux Mint 27, la nueva versión mayor de una de las distribuciones más populares del panorama. Este lanzamiento llega un poco antes de lo previsto, apenas tres semanas después de la beta, señal de que Clement Lefebvre y su equipo lo tenían todo bien atado; y lo hace con novedades comedidas, muy […] La...",
-      "fuente": "muylinux.com",
-      "url": "https://www.muylinux.com/2026/12/18/linux-mint-27/",
-      "url_original": "https://www.muylinux.com/2026/12/18/linux-mint-27/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 18:33",
-      "timestamp": 1797618780
-    },
-    {
-      "id": "6fba5cd0700d",
-      "categoria": "Nuevo Software",
-      "titulo": "Willem Dafoe, actor, 71 años: “Nunca soy más feliz que cuando friego los platos y después pongo a dormir a los animales de mi granja”",
-      "resumen": "Cuando empieza a anochecer en la granja que Willem Dafoe tiene en Italia, las cabras y las ovejas corren hacia el actor para que les abra la puerta del recinto en el que pasan la noche. Durante el día están en el campo, pero al caer el sol hay que recogerlas para protegerlas de los depredadores. Es una de sus...",
-      "contenido": "Cuando empieza a anochecer en la granja que Willem Dafoe tiene en Italia, las cabras y las ovejas corren hacia el actor para que les abra la puerta del recinto en el que pasan la noche. Durante el día están en el campo, pero al caer el sol hay que recogerlas para protegerlas de los depredadores. Es una de sus...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/willem-dafoe-actor-71-anos-nunca-soy-feliz-que-cuando-friego-platos-despues-pongo-a-dormir-a-animales-mi-granja",
-      "url_original": "https://www.genbeta.com/actualidad/willem-dafoe-actor-71-anos-nunca-soy-feliz-que-cuando-friego-platos-despues-pongo-a-dormir-a-animales-mi-granja",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 19:01",
-      "timestamp": 1797616868
-    },
-    {
-      "id": "e6ceed320ee0",
-      "categoria": "Nueva Tecnología",
-      "titulo": "NVIDIA levanta un bosque de 60 millones de plantas en tiempo real: más de 60 FPS en 4K y solo 6 GB de VRAM",
-      "resumen": "Renderizar un bosque enorme con gran iluminación en tiempo real es algo complicado, o al menos teóricamente hasta ahora. Y es que NVIDIA habría demostrado cómo levantar uno con 60 millones de plantas y una gran calidad, con solo 6 GB de VRAM. En el día de hoy veremos más detalles de todo esto. La novedad se llama...",
-      "contenido": "Renderizar un bosque enorme con gran iluminación en tiempo real es algo complicado, o al menos teóricamente hasta ahora. Y es que NVIDIA habría demostrado cómo levantar uno con 60 millones de plantas y una gran calidad, con solo 6 GB de VRAM. En el día de hoy veremos más detalles de todo esto. La novedad se llama...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/nvidia-bosque-60-millones-plantas-tiempo-real-60-fps-4k-6-gb-vram/",
-      "url_original": "https://hardzone.es/noticias/equipos/nvidia-bosque-60-millones-plantas-tiempo-real-60-fps-4k-6-gb-vram/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 17:03",
-      "timestamp": 1797613400
-    },
-    {
       "id": "8b45c5d4e6e7",
       "categoria": "Juegos y Reseñas",
       "titulo": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera",
@@ -157,58 +209,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-18 16:57",
       "timestamp": 1797613076
-    },
-    {
-      "id": "787500bdc597",
-      "categoria": "Nueva Tecnología",
-      "titulo": "La IA podría salvar el formato físico de los videojuegos de Nintendo Switch 2",
-      "resumen": "Nintendo podría seguir vendiendo juegos físicos más allá de 2028 , a diferencia de Sony, y no solamente por decisión propia, sino gracias a la IA, que salvará uno de los problemas a los que se podrían enfrentar en un futuro, ya que cada vez los juegos pesan más. Y es que, los modelos de inteligencia podrían...",
-      "contenido": "Nintendo podría seguir vendiendo juegos físicos más allá de 2028 , a diferencia de Sony, y no solamente por decisión propia, sino gracias a la IA, que salvará uno de los problemas a los que se podrían enfrentar en un futuro, ya que cada vez los juegos pesan más. Y es que, los modelos de inteligencia podrían...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/inteligencia-artificial/ia-salvar-juegos-fisicos-switch-2/",
-      "url_original": "https://hardzone.es/noticias/inteligencia-artificial/ia-salvar-juegos-fisicos-switch-2/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 16:02",
-      "timestamp": 1797609771
-    },
-    {
-      "id": "912d5fbfd5d1",
-      "categoria": "Nuevo Software",
-      "titulo": "Enrique y Manuela, 40 años pastoreando cabras en la montaña de Lugo: «El único día que no salieron de la corte fue cuando se casó la sobrina»",
-      "resumen": "Cuando Enrique Arango y Manuela Gómez se conocieron en Lugo hace cuatro décadas, poco imaginaba ella que acabaría viviendo en Solleiros, una aldea del municipio de Baleira en la que apenas hay dos casas. A Manuela le daba miedo trasladarse a un lugar que ni siquiera conocía, pero finalmente ambos se instalaron allí...",
-      "contenido": "Cuando Enrique Arango y Manuela Gómez se conocieron en Lugo hace cuatro décadas, poco imaginaba ella que acabaría viviendo en Solleiros, una aldea del municipio de Baleira en la que apenas hay dos casas. A Manuela le daba miedo trasladarse a un lugar que ni siquiera conocía, pero finalmente ambos se instalaron allí...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/laboral/enrique-manuela-40-anos-pastoreando-cabras-montana-lugo-unico-dia-que-no-salieron-corte-fue-cuando-se-caso-sobrina",
-      "url_original": "https://www.genbeta.com/laboral/enrique-manuela-40-anos-pastoreando-cabras-montana-lugo-unico-dia-que-no-salieron-corte-fue-cuando-se-caso-sobrina",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 17:01",
-      "timestamp": 1797609670
-    },
-    {
-      "id": "66817a8326ac",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Confirmado: IO Interactive y Amazon MGM Studios lanzarán la secuela de 007: First Light",
-      "resumen": "Tras el éxito comercial del primer juego, parece que no se han hecho mucho de rogar, y Amazon MGM Studios junto a IO Interactive lanzarán la secuela de 007: First Light , por lo que ya no hay rumores ni suposiciones, y pese a que no sabemos la fecha exacta, la noticia está confirmada. IO Interactive ya hablaba de...",
-      "contenido": "Tras el éxito comercial del primer juego, parece que no se han hecho mucho de rogar, y Amazon MGM Studios junto a IO Interactive lanzarán la secuela de 007: First Light , por lo que ya no hay rumores ni suposiciones, y pese a que no sabemos la fecha exacta, la noticia está confirmada. IO Interactive ya hablaba de...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/io-interactive-amazon-mgm-studios-lanzaran-secuela-007-first-light/",
-      "url_original": "https://hardzone.es/noticias/juegos/io-interactive-amazon-mgm-studios-lanzaran-secuela-007-first-light/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 15:08",
-      "timestamp": 1797606488
-    },
-    {
-      "id": "d90880b53a0a",
-      "categoria": "Nuevo Software",
-      "titulo": "La asociación de guardias civiles de Tráfico denuncia que les han propuesto un bonus más por poner multas que por hacer controles",
-      "resumen": "El pasado 12 de noviembre, las asociaciones profesionales de la Guardia Civil se reunieron con la Jefatura de la Agrupación de Tráfico para estudiar una modificación del sistema que determina parte del sueldo de los agentes. Entre los cambios que contempla el borrador hay uno que preocupa especialmente a las...",
-      "contenido": "El pasado 12 de noviembre, las asociaciones profesionales de la Guardia Civil se reunieron con la Jefatura de la Agrupación de Tráfico para estudiar una modificación del sistema que determina parte del sueldo de los agentes. Entre los cambios que contempla el borrador hay uno que preocupa especialmente a las...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/asociacion-guardias-civiles-trafico-denuncia-que-les-han-propuesto-bonus-poner-multas-que-hacer-controles",
-      "url_original": "https://www.genbeta.com/actualidad/asociacion-guardias-civiles-trafico-denuncia-que-les-han-propuesto-bonus-poner-multas-que-hacer-controles",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 16:01",
-      "timestamp": 1797606071
     },
     {
       "id": "f5dc1564285e",
@@ -250,6 +250,19 @@
       "timestamp": 1797506333
     },
     {
+      "id": "4a0d4435c64a",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Puebla será pionera en inteligencia artificial con Coatlicue y sede de Olinia: Rosaura Ruiz",
+      "resumen": "Puebla será pionera en inteligencia artificial con Coatlicue y sede de Olinia: Rosaura Ruiz SECIHTI",
+      "contenido": "Puebla será pionera en inteligencia artificial con Coatlicue y sede de Olinia: Rosaura Ruiz SECIHTI",
+      "fuente": "SECIHTI",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1FFeGFKZ3JXU3p2ZmpYQWZaVXhmdUpWSlpsbnFVMm1PN2pRNXJKdkZoaWhQU21sdnJXTWJ1dWJWUDZxS250Q0duZ05xZFRrbWNnSi04aEhBc0xVbUlSYVh6ZVFJcnE3ZEthSzh1Rm95OWFveXlvZVJ5WGx3dVZOVk4zMi1EdU5VaFByNExzTUJMMGlRN0IwblE2YndIVkI2VVhna0FGYkV0XzNXSi1MWEZ2dk9RdFdwMHdhTXU5SzJjRm8?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1FFeGFKZ3JXU3p2ZmpYQWZaVXhmdUpWSlpsbnFVMm1PN2pRNXJKdkZoaWhQU21sdnJXTWJ1dWJWUDZxS250Q0duZ05xZFRrbWNnSi04aEhBc0xVbUlSYVh6ZVFJcnE3ZEthSzh1Rm95OWFveXlvZVJ5WGx3dVZOVk4zMi1EdU5VaFByNExzTUJMMGlRN0IwblE2YndIVkI2VVhna0FGYkV0XzNXSi1MWEZ2dk9RdFdwMHdhTXU5SzJjRm8?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-14 06:40",
+      "timestamp": 1797230444
+    },
+    {
       "id": "daf2a5f09db4",
       "categoria": "Avances Tecnológicos",
       "titulo": "Siete formas en que la ciencia y la tecnología nucleares ayudan a proteger el medio ambiente",
@@ -276,6 +289,19 @@
       "timestamp": 1796841907
     },
     {
+      "id": "d97f79f68898",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Zambrano se reúne con ministra de Ciencia y Tecnología de Israel para dialogar sobre avances",
+      "resumen": "Zambrano se reúne con ministra de Ciencia y Tecnología de Israel para dialogar sobre avances Proceso Digital",
+      "contenido": "Zambrano se reúne con ministra de Ciencia y Tecnología de Israel para dialogar sobre avances Proceso Digital",
+      "fuente": "Proceso Digital",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2Iwb0ZKTm9GZlRLcG1OYWhwM21VdHBURGVzWktiSmJwQlhibzQzWGU5SndpY05XTG1wLUFKREw0Y2F0cnRXZzRNVk5Sc01ZSGNYV3dkYjB5Uzh2VDZXTUZ2MjhYZ2xtZDJQbHdUZnJZaEhtWndKN0FETGptYmtlTmlZbnAtMUFjWmU1VEpHcHpvLTRtVVNPdzBkck42SDUwdHNpd3R2a18weHFNQUxIYndB?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2Iwb0ZKTm9GZlRLcG1OYWhwM21VdHBURGVzWktiSmJwQlhibzQzWGU5SndpY05XTG1wLUFKREw0Y2F0cnRXZzRNVk5Sc01ZSGNYV3dkYjB5Uzh2VDZXTUZ2MjhYZ2xtZDJQbHdUZnJZaEhtWndKN0FETGptYmtlTmlZbnAtMUFjWmU1VEpHcHpvLTRtVVNPdzBkck42SDUwdHNpd3R2a18weHFNQUxIYndB?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-08 16:39",
+      "timestamp": 1796747964
+    },
+    {
       "id": "a5d4ad4d00aa",
       "categoria": "Juegos y Reseñas",
       "titulo": "Raider Kid and the Ruby Chest: análisis y veredicto final",
@@ -287,32 +313,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-08 08:00",
       "timestamp": 1796716800
-    },
-    {
-      "id": "cabef4cb5e70",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Pioneras del Futuro: ciencia, tecnología e innovación",
-      "resumen": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
-      "contenido": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
-      "fuente": "Espacio Fundación Telefónica",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-01 08:00",
-      "timestamp": 1796112000
-    },
-    {
-      "id": "1888768417b5",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Cinco avances tecnológicos para 2027 que parecen sacados de la ciencia ficción",
-      "resumen": "Cinco avances tecnológicos para 2027 que parecen sacados de la ciencia ficción Diario AS",
-      "contenido": "Cinco avances tecnológicos para 2027 que parecen sacados de la ciencia ficción Diario AS",
-      "fuente": "Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3dwNmNHWjdEOVp4YW1EcVpQb2FFMFFudElSR3A1aVhRUXljMFlrR1lBcG9SREwxUnNiMWhkQTJLakljUXNUc0VSaWd5SXZtUXNsY292THRReHRRZ1Y3Q0NGUWhyQXFON1FmdHhUcjdSbV81b1U3cEpxQXM1R1NIV1VLZG5JZ1NZUmtTUWpBb180LW5JWEdxSENSbl9TT0ZOWG0zSHhxbmZpbnR1RXdYZVI0TENkWFBPdVhyM2VRRW7SAdQBQVVfeXFMTURqSmM0a2t5aEMteHFXeUNTYjdtNWdEWjRheS1kaFhPZzMxUVoxY0FGQmF5eWVMS19EaHVDODJxU2NVVmozbkhWWFVMZm9kOUQ2dU92RkNfX1FxV0JiVlhtdUJvUjhuNjJJTjV5Z3A5QjNycmN2cVZQTEIwWVhmaFZ6ZndleHNZZDJmd3JLX3M4bUR5Rm1zYWJnSlRlaDRpeDVxMlVlM2NMd2hnaVJiS0VTclZCdkVJVkxrQ25XUkNpa0FyUEFDdi1RTXpNd2xFZVFjTEI?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3dwNmNHWjdEOVp4YW1EcVpQb2FFMFFudElSR3A1aVhRUXljMFlrR1lBcG9SREwxUnNiMWhkQTJLakljUXNUc0VSaWd5SXZtUXNsY292THRReHRRZ1Y3Q0NGUWhyQXFON1FmdHhUcjdSbV81b1U3cEpxQXM1R1NIV1VLZG5JZ1NZUmtTUWpBb180LW5JWEdxSENSbl9TT0ZOWG0zSHhxbmZpbnR1RXdYZVI0TENkWFBPdVhyM2VRRW7SAdQBQVVfeXFMTURqSmM0a2t5aEMteHFXeUNTYjdtNWdEWjRheS1kaFhPZzMxUVoxY0FGQmF5eWVMS19EaHVDODJxU2NVVmozbkhWWFVMZm9kOUQ2dU92RkNfX1FxV0JiVlhtdUJvUjhuNjJJTjV5Z3A5QjNycmN2cVZQTEIwWVhmaFZ6ZndleHNZZDJmd3JLX3M4bUR5Rm1zYWJnSlRlaDRpeDVxMlVlM2NMd2hnaVJiS0VTclZCdkVJVkxrQ25XUkNpa0FyUEFDdi1RTXpNd2xFZVFjTEI?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-25 08:00",
-      "timestamp": 1795593600
     },
     {
       "id": "5ca7fb07db4e",
@@ -445,17 +445,17 @@
       "timestamp": 1787468400
     },
     {
-      "id": "ba343e9cecc9",
+      "id": "5eb53b923018",
       "categoria": "Datos Curiosos",
-      "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
-      "resumen": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
-      "contenido": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
-      "fuente": "Historia National Geographic",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
+      "titulo": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible",
+      "resumen": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
+      "contenido": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
+      "fuente": "República de Corrientes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-31 07:00",
-      "timestamp": 1785481200
+      "fecha": "2026-08-17 07:00",
+      "timestamp": 1786950000
     }
   ]
 }
