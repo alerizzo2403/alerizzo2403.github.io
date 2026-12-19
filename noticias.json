@@ -1,7 +1,150 @@
 {
-  "ultima_actualizacion": "2026-12-19 13:51 UTC",
+  "ultima_actualizacion": "2026-12-19 18:07 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "7a2dc8f6e15a",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Pantalla del portátil o monitor externo conectado por USB-C, ¿qué consume más batería?",
+      "resumen": "Si tenemos la necesidad de estar siempre de aquí para allá, tanto por trabajo como por estudios, no cabe ninguna duda de que un portátil es siempre la mejor opción. Si la pantalla del portátil se nos queda corta, podemos añadir a nuestro equipo una pantalla secundaria que se conecte vía USB-C o HDMI. Ante esta...",
+      "contenido": "Si tenemos la necesidad de estar siempre de aquí para allá, tanto por trabajo como por estudios, no cabe ninguna duda de que un portátil es siempre la mejor opción. Si la pantalla del portátil se nos queda corta, podemos añadir a nuestro equipo una pantalla secundaria que se conecte vía USB-C o HDMI. Ante esta...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/perifericos/pantalla-portatil-monitor-externo-usb-consumo/",
+      "url_original": "https://hardzone.es/noticias/perifericos/pantalla-portatil-monitor-externo-usb-consumo/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 18:01",
+      "timestamp": 1797703295
+    },
+    {
+      "id": "dd19e0ddf69c",
+      "categoria": "Nuevo Software",
+      "titulo": "Ya es oficial: España cambia las normas y, a partir de ahora, los propietarios de vivienda podrán recibir una ayuda de 21.400 euros para...",
+      "resumen": "El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar excepcionalmente los plazos de ejecución de determinados proyectos de rehabilitación que debían estar terminados antes del 30 de junio...",
+      "contenido": "El pasado 23 de abril se publicó en el BOE el Real Decreto 326/2026 , que regula el nuevo Plan Estatal de Vivienda. Entre las novedades que introduce está la posibilidad de ampliar excepcionalmente los plazos de ejecución de determinados proyectos de rehabilitación que debían estar terminados antes del 30 de junio...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
+      "url_original": "https://www.genbeta.com/vivienda/oficial-espana-cambia-normas-a-partir-ahora-propietarios-vivienda-podran-recibir-ayuda-21-400-euros-para-reformar-bano-cocina",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 19:01",
+      "timestamp": 1797703273
+    },
+    {
+      "id": "2f4eed99b113",
+      "categoria": "Criptomonedas",
+      "titulo": "Usuarios de Tezos y Kava tienen 12 meses para migrar sus USDT",
+      "resumen": "La salida se suma a otros cinco retiros de redes ejecutados por Tether y plantea interrogantes sobre el futuro de los ecosistemas con menor actividad. La nota Usuarios de Tezos y Kava tienen 12 meses para migrar sus USDT se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "La salida se suma a otros cinco retiros de redes ejecutados por Tether y plantea interrogantes sobre el futuro de los ecosistemas con menor actividad. La nota Usuarios de Tezos y Kava tienen 12 meses para migrar sus USDT se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/mercados/usuarios-tezos-kava-tienen-12-meses-migrar-usdt/",
+      "url_original": "https://www.criptonoticias.com/mercados/usuarios-tezos-kava-tienen-12-meses-migrar-usdt/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 17:37",
+      "timestamp": 1797701863
+    },
+    {
+      "id": "4a820a50dc5f",
+      "categoria": "Criptomonedas",
+      "titulo": "Luxor despliega Stratum V2 para frenar el secuestro de hashrate de Bitcoin",
+      "resumen": "El cambio busca evitar que los equipos entreguen su poder de cómputo a servidores impostores y generen ingresos para terceros. La nota Luxor despliega Stratum V2 para frenar el secuestro de hashrate de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "El cambio busca evitar que los equipos entreguen su poder de cómputo a servidores impostores y generen ingresos para terceros. La nota Luxor despliega Stratum V2 para frenar el secuestro de hashrate de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/luxor-despliega-stratum-v2-frenar-secuestro-hashrate-bitcoin/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/luxor-despliega-stratum-v2-frenar-secuestro-hashrate-bitcoin/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 16:39",
+      "timestamp": 1797698370
+    },
+    {
+      "id": "8d1885e48fde",
+      "categoria": "Nuevo Software",
+      "titulo": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
+      "resumen": "Cuando Luis Sans y los hermanos José María y Juan Garrido adquirieron iDental en 2017, la empresa ya arrastraba una deuda millonaria con la Seguridad Social. Sus fundadores, Antonio Javier García Pellicer y Vicente Castañer, habían defraudado más de 8,5 millones de euros desde 2015 mediante un entramado de...",
+      "contenido": "Cuando Luis Sans y los hermanos José María y Juan Garrido adquirieron iDental en 2017, la empresa ya arrastraba una deuda millonaria con la Seguridad Social. Sus fundadores, Antonio Javier García Pellicer y Vicente Castañer, habían defraudado más de 8,5 millones de euros desde 2015 mediante un entramado de...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1",
+      "url_original": "https://www.genbeta.com/actualidad/borja-quiroga-nefrologo-comer-cada-dia-bocadillo-fuet-jamon-no-saludable-especialmente-cantidad-sal-que-contienen-1",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 17:01",
+      "timestamp": 1797696071
+    },
+    {
+      "id": "b6790177a3e9",
+      "categoria": "Criptomonedas",
+      "titulo": "La Ventana: Carta de Bitcoin al Espíritu de la Navidad",
+      "resumen": "Entre promesas, riesgos, esperanzas y miedos, Bitcoin también busca su lugar en un mundo y un ecosistema que vive en constante cambio. La nota La Ventana: Carta de Bitcoin al Espíritu de la Navidad se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Entre promesas, riesgos, esperanzas y miedos, Bitcoin también busca su lugar en un mundo y un ecosistema que vive en constante cambio. La nota La Ventana: Carta de Bitcoin al Espíritu de la Navidad se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/opinion/carta-bitcoin-espiritu-navidad/",
+      "url_original": "https://www.criptonoticias.com/opinion/carta-bitcoin-espiritu-navidad/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 15:30",
+      "timestamp": 1797694200
+    },
+    {
+      "id": "a98b83b010e9",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Cómo saber si tu tarjeta gráfica está preparada para la IA con un benchmark",
+      "resumen": "Cuando empezó a popularizarse el uso de la Inteligencia Artificial , implicaba renunciar a nuestra privacidad, algo a lo que muchos usuarios y empresas no están dispuestos cuando es necesario facilitarle datos para hacer análisis, estadísticas, resúmenes y demás al no tener control sobre los datos. En la...",
+      "contenido": "Cuando empezó a popularizarse el uso de la Inteligencia Artificial , implicaba renunciar a nuestra privacidad, algo a lo que muchos usuarios y empresas no están dispuestos cuando es necesario facilitarle datos para hacer análisis, estadísticas, resúmenes y demás al no tener control sobre los datos. En la...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/inteligencia-artificial/comprobar-tarjeta-grafica-preparada-inteligenci-artificial/",
+      "url_original": "https://hardzone.es/noticias/inteligencia-artificial/comprobar-tarjeta-grafica-preparada-inteligenci-artificial/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 15:28",
+      "timestamp": 1797694087
+    },
+    {
+      "id": "c3243dd3a142",
+      "categoria": "Nuevo Software",
+      "titulo": "Un vecino coloca cadenas para evitar que otro aparque en su plaza de garaje: la Ley de Propiedad Horizontal confirma si es legal",
+      "resumen": "En 2016, el propietario de dos plazas de garaje en un edificio de Benavente (Zamora) decidió colocar unas cadenas metálicas alrededor de ambas. Según explicó posteriormente ante la Justicia, otros vecinos habían utilizado sus plazas sin permiso. Había trasladado sus quejas a la comunidad y, al no encontrar una...",
+      "contenido": "En 2016, el propietario de dos plazas de garaje en un edificio de Benavente (Zamora) decidió colocar unas cadenas metálicas alrededor de ambas. Según explicó posteriormente ante la Justicia, otros vecinos habían utilizado sus plazas sin permiso. Había trasladado sus quejas a la comunidad y, al no encontrar una...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/vivienda/vecino-coloca-cadenas-para-evitar-que-otro-aparque-su-plaza-garaje-ley-propiedad-horizontal-confirma-legal",
+      "url_original": "https://www.genbeta.com/vivienda/vecino-coloca-cadenas-para-evitar-que-otro-aparque-su-plaza-garaje-ley-propiedad-horizontal-confirma-legal",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 16:01",
+      "timestamp": 1797692471
+    },
+    {
+      "id": "6dbdb6dda7b0",
+      "categoria": "Criptomonedas",
+      "titulo": "EtherSnake convierte contratos inteligentes de Ethereum en herramienta de ciberataques",
+      "resumen": "Los servidores que alojan sitios web y aplicaciones pueden exponer los datos de sus usuarios y afectar los servicios que utilizan. La nota EtherSnake convierte contratos inteligentes de Ethereum en herramienta de ciberataques se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Los servidores que alojan sitios web y aplicaciones pueden exponer los datos de sus usuarios y afectar los servicios que utilizan. La nota EtherSnake convierte contratos inteligentes de Ethereum en herramienta de ciberataques se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/ethersnake-convierte-contratos-inteligentes-ethereum-herramienta-ciberataques/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/ethersnake-convierte-contratos-inteligentes-ethereum-herramienta-ciberataques/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 14:50",
+      "timestamp": 1797691857
+    },
+    {
+      "id": "8ab285633b39",
+      "categoria": "Criptomonedas",
+      "titulo": "SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica?",
+      "resumen": "Conversamos con Nicolás Bourbon, físico y cofundador de KamiPay, sobre si la computación cuántica puede robar tus bitcoins. La nota SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Conversamos con Nicolás Bourbon, físico y cofundador de KamiPay, sobre si la computación cuántica puede robar tus bitcoins. La nota SDE ep. 60: ¿Pueden robar tu bitcoin con la cuántica? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/podcasts/sde-ep-60-pueden-robar-tu-bitcoin-cuantica/",
+      "url_original": "https://www.criptonoticias.com/podcasts/sde-ep-60-pueden-robar-tu-bitcoin-cuantica/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 14:40",
+      "timestamp": 1797691219
+    },
+    {
+      "id": "b28d7880933c",
+      "categoria": "Nuevo Software",
+      "titulo": "Una joven de 23 años exigió una indemnización de 2.600 euros a su jefa por ponerla a preparar café, atender a proveedores y limpiar los baños...",
+      "resumen": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía todo esto sin estar dada de alta y con el sueldo de octubre sin cobrar, y acabó reclamándole a su jefa unos 4,6...",
+      "contenido": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía todo esto sin estar dada de alta y con el sueldo de octubre sin cobrar, y acabó reclamándole a su jefa unos 4,6...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
+      "url_original": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-19 15:01",
+      "timestamp": 1797688874
+    },
     {
       "id": "420b3cb5af8e",
       "categoria": "Nueva Tecnología",
@@ -29,32 +172,6 @@
       "timestamp": 1797685272
     },
     {
-      "id": "0f142246e778",
-      "categoria": "Nuevo Software",
-      "titulo": "Un propietario quiere usar el ascensor de su comunidad, pero la junta se niega a darle la llave: la Ley de Propiedad Horizontal resuelve la...",
-      "resumen": "En septiembre de 2008, una comunidad de propietarios de Las Palmas de Gran Canaria aprobó por unanimidad que el nuevo ascensor del edificio tuviera una parada más. En la primera planta había una consulta médica a la que hasta entonces solo se podía acceder por las escaleras. Para facilitar el acceso a los pacientes...",
-      "contenido": "En septiembre de 2008, una comunidad de propietarios de Las Palmas de Gran Canaria aprobó por unanimidad que el nuevo ascensor del edificio tuviera una parada más. En la primera planta había una consulta médica a la que hasta entonces solo se podía acceder por las escaleras. Para facilitar el acceso a los pacientes...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/propietario-quiere-usar-ascensor-su-comunidad-junta-se-niega-a-darle-llave-ley-propiedad-horizontal-resuelve-discusion",
-      "url_original": "https://www.genbeta.com/actualidad/propietario-quiere-usar-ascensor-su-comunidad-junta-se-niega-a-darle-llave-ley-propiedad-horizontal-resuelve-discusion",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 13:01",
-      "timestamp": 1797681669
-    },
-    {
-      "id": "c79dd40cdc45",
-      "categoria": "Nuevo Software",
-      "titulo": "Joan, fontanero con 18 años de experiencia: \"Diga lo que diga la normativa no te voy a forrar las tuberías en una reforma\"",
-      "resumen": "Llamas a un fontanero para reformar el baño, te cambia las tuberías de esa estancia y, cuando las deja metidas en la pared lo hace sin ningún forro aislante alrededor. Y lo hace a propósito. Es lo que defiende Joan Pascual, fontanero con 18 años de experiencia, en un vídeo de YouTube donde explica por qué no aísla...",
-      "contenido": "Llamas a un fontanero para reformar el baño, te cambia las tuberías de esa estancia y, cuando las deja metidas en la pared lo hace sin ningún forro aislante alrededor. Y lo hace a propósito. Es lo que defiende Joan Pascual, fontanero con 18 años de experiencia, en un vídeo de YouTube donde explica por qué no aísla...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
-      "url_original": "https://www.genbeta.com/hogar/joan-fontanero-18-anos-experiencia-diga-que-diga-normativa-no-te-voy-a-forrar-tuberias-reforma",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 12:01",
-      "timestamp": 1797678071
-    },
-    {
       "id": "c8fa58b52880",
       "categoria": "Nueva Tecnología",
       "titulo": "La «muerte anunciada» de la generación PS4/Xbox One con el DLSS 5 y GPT-6: por qué 2026 es el año del corte",
@@ -68,32 +185,6 @@
       "timestamp": 1797676430
     },
     {
-      "id": "4fa26bc1f2e3",
-      "categoria": "Nuevo Software",
-      "titulo": "Daniel Guzmán, actor y director de cine: \"Estoy endeudado a nivel económico y emocional. Todos estamos más endeudados de lo que creemos\"",
-      "resumen": "Cuatro años de trabajo para que una película pueda durar apenas una semana en los cines. Es uno de los motivos por los que Daniel Guzmán se plantea si merece la pena seguir dedicándose al cine como lo ha hecho hasta ahora. Entre A cambio de nada , Canallas y La deuda , el actor y director calcula que ha invertido...",
-      "contenido": "Cuatro años de trabajo para que una película pueda durar apenas una semana en los cines. Es uno de los motivos por los que Daniel Guzmán se plantea si merece la pena seguir dedicándose al cine como lo ha hecho hasta ahora. Entre A cambio de nada , Canallas y La deuda , el actor y director calcula que ha invertido...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/daniel-guzman-actor-director-cine-estoy-endeudado-a-nivel-economico-emocional-todos-estamos-endeudados-que-creemos",
-      "url_original": "https://www.genbeta.com/actualidad/daniel-guzman-actor-director-cine-estoy-endeudado-a-nivel-economico-emocional-todos-estamos-endeudados-que-creemos",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 11:01",
-      "timestamp": 1797674471
-    },
-    {
-      "id": "bcce3a432a49",
-      "categoria": "Nuevo Software",
-      "titulo": "Ana Belén, 75 años, sobre su patrimonio y el de Víctor Manuel: «Tenemos cuentas separadas. Él cobra derechos de autor de más de 600 canciones»",
-      "resumen": "En 1990, Isabel Pantoja y José Coronado protagonizaron Yo soy esa , una película con la que Víctor Manuel ganó bastante dinero como productor cinematográfico. Animado por aquel éxito, volvió a contar con la tonadillera para rodar El día que nací yo , que llegó a los cines al año siguiente y no obtuvo los mismos...",
-      "contenido": "En 1990, Isabel Pantoja y José Coronado protagonizaron Yo soy esa , una película con la que Víctor Manuel ganó bastante dinero como productor cinematográfico. Animado por aquel éxito, volvió a contar con la tonadillera para rodar El día que nací yo , que llegó a los cines al año siguiente y no obtuvo los mismos...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/ana-belen-75-anos-su-patrimonio-victor-manuel-tenemos-cuentas-separadas-cobra-derechos-autor-600-canciones",
-      "url_original": "https://www.genbeta.com/actualidad/ana-belen-75-anos-su-patrimonio-victor-manuel-tenemos-cuentas-separadas-cobra-derechos-autor-600-canciones",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 10:01",
-      "timestamp": 1797670869
-    },
-    {
       "id": "6aa21e1b15e0",
       "categoria": "Nueva Tecnología",
       "titulo": "Cómo reclamar automáticamente los juegos gratis de Epic Games Store, Steam, Prime Gaming y otras plataformas",
@@ -105,97 +196,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-19 08:00",
       "timestamp": 1797667226
-    },
-    {
-      "id": "39cc2c74ceaa",
-      "categoria": "Criptomonedas",
-      "titulo": "Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica",
-      "resumen": "Desarrolladores de BTC actualizaron su propuesta de firmas y priorizan una curva elíptica mayor a la actual, ante dudas sobre avances en matemática. La nota Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "contenido": "Desarrolladores de BTC actualizaron su propuesta de firmas y priorizan una curva elíptica mayor a la actual, ante dudas sobre avances en matemática. La nota Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/ia-matematica-criptografia-bitcoin-computacion-cuantica/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/ia-matematica-criptografia-bitcoin-computacion-cuantica/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 04:56",
-      "timestamp": 1797656191
-    },
-    {
-      "id": "79333024fcf9",
-      "categoria": "Criptomonedas",
-      "titulo": "Si haces staking en plataformas de EE. UU., podrías evitar una retención del 30%",
-      "resumen": "El IRS abrió una puerta para los inversores extranjeros, pero hay dos condiciones que pueden dejar fuera a algunos usuarios. La nota Si haces staking en plataformas de EE. UU., podrías evitar una retención del 30% se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "El IRS abrió una puerta para los inversores extranjeros, pero hay dos condiciones que pueden dejar fuera a algunos usuarios. La nota Si haces staking en plataformas de EE. UU., podrías evitar una retención del 30% se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/regulacion/staking-plataformas-ee-uu-podrias-evitar-retencion-irs/",
-      "url_original": "https://www.criptonoticias.com/regulacion/staking-plataformas-ee-uu-podrias-evitar-retencion-irs/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 00:42",
-      "timestamp": 1797640953
-    },
-    {
-      "id": "87c2db6b46b9",
-      "categoria": "Criptomonedas",
-      "titulo": "Hackean a proveedor de KYC de Coinbase y otros exchanges de criptomonedas",
-      "resumen": "La compañía corrigió la vulnerabilidad en pocas horas, pero todavía hay interrogantes sobre el alcance real de la información comprometida. La nota Hackean a proveedor de KYC de Coinbase y otros exchanges de criptomonedas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "La compañía corrigió la vulnerabilidad en pocas horas, pero todavía hay interrogantes sobre el alcance real de la información comprometida. La nota Hackean a proveedor de KYC de Coinbase y otros exchanges de criptomonedas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/seguridad-bitcoin/hackean-proveedor-kyc-coinbase-okx-otros-exchanges/",
-      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/hackean-proveedor-kyc-coinbase-okx-otros-exchanges/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 00:22",
-      "timestamp": 1797639742
-    },
-    {
-      "id": "6218476347fa",
-      "categoria": "Criptomonedas",
-      "titulo": "Los exchanges quieren que comprar acciones sea tan fácil como comprar bitcoin",
-      "resumen": "Las acciones están llegando a las aplicaciones de criptomonedas, pero operar fuera de los horarios bursátiles también tiene sus particularidades. La nota Los exchanges quieren que comprar acciones sea tan fácil como comprar bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Las acciones están llegando a las aplicaciones de criptomonedas, pero operar fuera de los horarios bursátiles también tiene sus particularidades. La nota Los exchanges quieren que comprar acciones sea tan fácil como comprar bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/mercados/exchanges-quieren-comprar-acciones-bitcoin/",
-      "url_original": "https://www.criptonoticias.com/mercados/exchanges-quieren-comprar-acciones-bitcoin/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 23:52",
-      "timestamp": 1797637957
-    },
-    {
-      "id": "501172c64e46",
-      "categoria": "Criptomonedas",
-      "titulo": "Hackers usan IA para mapear todo el sistema bancario de EE. UU. y atacarlo",
-      "resumen": "El riesgo de una interrupción masiva todavía no se ha materializado, pero las intrusiones elevan la preocupación por la seguridad financiera. La nota Hackers usan IA para mapear todo el sistema bancario de EE. UU. y atacarlo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "El riesgo de una interrupción masiva todavía no se ha materializado, pero las intrusiones elevan la preocupación por la seguridad financiera. La nota Hackers usan IA para mapear todo el sistema bancario de EE. UU. y atacarlo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/seguridad-bitcoin/hackers-usan-ia-mapear-todo-sistema-bancario-eeuu/",
-      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/hackers-usan-ia-mapear-todo-sistema-bancario-eeuu/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 23:29",
-      "timestamp": 1797636544
-    },
-    {
-      "id": "54d2ebbfc0ee",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Sony somete a la PS5 al humo del tabaco con resultados sorprendentes: si fumas deberías ver esto",
-      "resumen": "Todos sabemos que el humo del tabaco, los pelos de animales, y cualquier mota de polvo pueden acumularse en los componentes electrónicos y hacer que funcionen peor, pero ¿hasta qué punto realmente afecta fumar para una PlayStation 5 ? Sony nos lo demuestra. Es cierto que hay que tener en cuenta múltiples...",
-      "contenido": "Todos sabemos que el humo del tabaco, los pelos de animales, y cualquier mota de polvo pueden acumularse en los componentes electrónicos y hacer que funcionen peor, pero ¿hasta qué punto realmente afecta fumar para una PlayStation 5 ? Sony nos lo demuestra. Es cierto que hay que tener en cuenta múltiples...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/sony-somete-ps5-humo-tabaco/",
-      "url_original": "https://hardzone.es/noticias/equipos/sony-somete-ps5-humo-tabaco/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 19:51",
-      "timestamp": 1797623485
-    },
-    {
-      "id": "ad20ba8df4f8",
-      "categoria": "Nueva Tecnología",
-      "titulo": "¿No te llegan actualizaciones de seguridad de Windows 11? No eres tú, y Microsoft dice que igual tienes que formatear el PC",
-      "resumen": "Es posible que no recuerdes la última actualización de seguridad que te llegó a Windows 11 , y aunque en ocasiones es satisfactorio no tener que andar esperando a que se descargue e instale, son importantes, y tenemos que tener claro que debería funcionar correctamente. Es por ello que Microsoft ha comentado qué...",
-      "contenido": "Es posible que no recuerdes la última actualización de seguridad que te llegó a Windows 11 , y aunque en ocasiones es satisfactorio no tener que andar esperando a que se descargue e instale, son importantes, y tenemos que tener claro que debería funcionar correctamente. Es por ello que Microsoft ha comentado qué...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/actualizaciones-seguridad-windows-11-formatear/",
-      "url_original": "https://hardzone.es/noticias/equipos/actualizaciones-seguridad-windows-11-formatear/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 18:33",
-      "timestamp": 1797618835
     },
     {
       "id": "8b45c5d4e6e7",
@@ -289,19 +289,6 @@
       "timestamp": 1796841907
     },
     {
-      "id": "d97f79f68898",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Zambrano se reúne con ministra de Ciencia y Tecnología de Israel para dialogar sobre avances",
-      "resumen": "Zambrano se reúne con ministra de Ciencia y Tecnología de Israel para dialogar sobre avances Proceso Digital",
-      "contenido": "Zambrano se reúne con ministra de Ciencia y Tecnología de Israel para dialogar sobre avances Proceso Digital",
-      "fuente": "Proceso Digital",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2Iwb0ZKTm9GZlRLcG1OYWhwM21VdHBURGVzWktiSmJwQlhibzQzWGU5SndpY05XTG1wLUFKREw0Y2F0cnRXZzRNVk5Sc01ZSGNYV3dkYjB5Uzh2VDZXTUZ2MjhYZ2xtZDJQbHdUZnJZaEhtWndKN0FETGptYmtlTmlZbnAtMUFjWmU1VEpHcHpvLTRtVVNPdzBkck42SDUwdHNpd3R2a18weHFNQUxIYndB?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2Iwb0ZKTm9GZlRLcG1OYWhwM21VdHBURGVzWktiSmJwQlhibzQzWGU5SndpY05XTG1wLUFKREw0Y2F0cnRXZzRNVk5Sc01ZSGNYV3dkYjB5Uzh2VDZXTUZ2MjhYZ2xtZDJQbHdUZnJZaEhtWndKN0FETGptYmtlTmlZbnAtMUFjWmU1VEpHcHpvLTRtVVNPdzBkck42SDUwdHNpd3R2a18weHFNQUxIYndB?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-08 16:39",
-      "timestamp": 1796747964
-    },
-    {
       "id": "a5d4ad4d00aa",
       "categoria": "Juegos y Reseñas",
       "titulo": "Raider Kid and the Ruby Chest: análisis y veredicto final",
@@ -313,6 +300,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-08 08:00",
       "timestamp": 1796716800
+    },
+    {
+      "id": "cabef4cb5e70",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Pioneras del Futuro: ciencia, tecnología e innovación",
+      "resumen": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
+      "contenido": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
+      "fuente": "Espacio Fundación Telefónica",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-01 08:00",
+      "timestamp": 1796112000
     },
     {
       "id": "5ca7fb07db4e",
@@ -349,6 +349,19 @@
       "fuente": "OkDiario",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-11-18 08:00",
+      "timestamp": 1794988800
+    },
+    {
+      "id": "7cebf675310b",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Es oficial: GTA VI arrasa en Metacritic con su nota media y ya es el videojuego con mayor puntuación tras",
+      "resumen": "Es oficial: GTA VI arrasa en Metacritic con su nota media y ya es el videojuego con mayor puntuación tras Areajugones",
+      "contenido": "Es oficial: GTA VI arrasa en Metacritic con su nota media y ya es el videojuego con mayor puntuación tras Areajugones\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
+      "fuente": "Areajugones",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUzROQWR6alphVTlvOGx0OEJyZWd1VnpLX0pjMFB6Vjc3Y2lrVkNCTElXUk84NlVOWVVDSmdMWkNmdF84bmlad1dZOFBlcEZ2M3dOS0RtanB5TjNLT1d0MjJZQU0zY3FURV8zeHFrc2dYeklvZVE1bTUxTDJobldhTm13X1hsZnBSMkYyQlRYOGNWVUNlMlNDWXc0YjlvU3d3clEySmdfLVJucXV0LTJwZURtc2RmZHA2NlVlT2otcElmR0RiOFhpN1JlRXNJWVQ5SWVOUmxrRWJfV0pKMjRBU21rc0lBWEJjNXpFb2lPSUx1RVRUalQw0gH8AUFVX3lxTE9xa2MtdFVMdVJiNERjOEJBM0Z5MllhVHVZTV9UWlVBUDZESXdTWGNoQ2IzX0FvQ2YtYnVuc3Z5cUQ0b2tscFAtblVkZThGNnFqS1l1WVlKZ2VZNW9zSkZmd1pnaGdBQ3dFMzNYejluYUtWNjlsR1RJeFZvR1B4bEd3ZWYtdzkzZnpKT25ONGhCRHROWlRXYTFhWDl0RDVNQzZRYi1kM2cwc2JYVExtZU5SMWxoYVZ1OGo2V3VhdTlUajFMdDJQa2tvaEEyRjFpbUxWelNxWndWQjhaSmlyVTJ0UlpzSkYwN1lMMnFBZVhsLUdoUmpzUlNSQXRFOA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUzROQWR6alphVTlvOGx0OEJyZWd1VnpLX0pjMFB6Vjc3Y2lrVkNCTElXUk84NlVOWVVDSmdMWkNmdF84bmlad1dZOFBlcEZ2M3dOS0RtanB5TjNLT1d0MjJZQU0zY3FURV8zeHFrc2dYeklvZVE1bTUxTDJobldhTm13X1hsZnBSMkYyQlRYOGNWVUNlMlNDWXc0YjlvU3d3clEySmdfLVJucXV0LTJwZURtc2RmZHA2NlVlT2otcElmR0RiOFhpN1JlRXNJWVQ5SWVOUmxrRWJfV0pKMjRBU21rc0lBWEJjNXpFb2lPSUx1RVRUalQw0gH8AUFVX3lxTE9xa2MtdFVMdVJiNERjOEJBM0Z5MllhVHVZTV9UWlVBUDZESXdTWGNoQ2IzX0FvQ2YtYnVuc3Z5cUQ0b2tscFAtblVkZThGNnFqS1l1WVlKZ2VZNW9zSkZmd1pnaGdBQ3dFMzNYejluYUtWNjlsR1RJeFZvR1B4bEd3ZWYtdzkzZnpKT25ONGhCRHROWlRXYTFhWDl0RDVNQzZRYi1kM2cwc2JYVExtZU5SMWxoYVZ1OGo2V3VhdTlUajFMdDJQa2tvaEEyRjFpbUxWelNxWndWQjhaSmlyVTJ0UlpzSkYwN1lMMnFBZVhsLUdoUmpzUlNSQXRFOA?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-11-18 08:00",
       "timestamp": 1794988800
@@ -393,19 +406,6 @@
       "timestamp": 1793257200
     },
     {
-      "id": "32586d3fecf1",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género",
-      "resumen": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal",
-      "contenido": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-26 07:00",
-      "timestamp": 1792998000
-    },
-    {
       "id": "ec41c8457687",
       "categoria": "Biotecnología",
       "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
@@ -445,17 +445,17 @@
       "timestamp": 1787468400
     },
     {
-      "id": "5eb53b923018",
+      "id": "ba343e9cecc9",
       "categoria": "Datos Curiosos",
-      "titulo": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible",
-      "resumen": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
-      "contenido": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
-      "fuente": "República de Corrientes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
+      "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
+      "resumen": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
+      "contenido": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
+      "fuente": "Historia National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-17 07:00",
-      "timestamp": 1786950000
+      "fecha": "2026-07-31 07:00",
+      "timestamp": 1785481200
     }
   ]
 }
