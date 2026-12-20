@@ -1,7 +1,59 @@
 {
-  "ultima_actualizacion": "2026-12-20 03:43 UTC",
+  "ultima_actualizacion": "2026-12-20 09:55 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "a4c71d051a5c",
+      "categoria": "Nuevo Software",
+      "titulo": "Santiago Niño Becerra, economista: “El consumo aguantó porque los hogares españoles gastaron lo que antes guardaban, convencidos de que la...",
+      "resumen": "En 2024, por cada 100 euros de renta disponible, los hogares españoles ahorraban de media 12,80 euros. Al año siguiente esa cantidad se redujo a 11,90 euros y, según las estimaciones del último informe de BBVA Research , terminaremos 2026 destinando al ahorro una proporción todavía menor de nuestros ingresos: el...",
+      "contenido": "En 2024, por cada 100 euros de renta disponible, los hogares españoles ahorraban de media 12,80 euros. Al año siguiente esa cantidad se redujo a 11,90 euros y, según las estimaciones del último informe de BBVA Research , terminaremos 2026 destinando al ahorro una proporción todavía menor de nuestros ingresos: el...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/santiago-nino-becerra-economista-consumo-aguanto-porque-hogares-espanoles-gastaron-que-antes-guardaban-convencidos-que-subida-precios-seria-pasajera",
+      "url_original": "https://www.genbeta.com/actualidad/santiago-nino-becerra-economista-consumo-aguanto-porque-hogares-espanoles-gastaron-que-antes-guardaban-convencidos-que-subida-precios-seria-pasajera",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 10:01",
+      "timestamp": 1797757269
+    },
+    {
+      "id": "0d96937a5148",
+      "categoria": "Nuevo Software",
+      "titulo": "María de Lluc, nutricionista: «Creemos que el pan engorda y la gente se come una tortita de arroz pensando que es más saludable»",
+      "resumen": "Durante años, María de Lluc encadenó dietas que la llevaron a obsesionarse con su peso y experimentar el efecto rebote. Ahora, como dietista-nutricionista, cuestiona algunas de las decisiones que tomamos cuando queremos adelgazar. Una de ellas es dejar de acompañar las comidas con pan y comprar tortitas de arroz...",
+      "contenido": "Durante años, María de Lluc encadenó dietas que la llevaron a obsesionarse con su peso y experimentar el efecto rebote. Ahora, como dietista-nutricionista, cuestiona algunas de las decisiones que tomamos cuando queremos adelgazar. Una de ellas es dejar de acompañar las comidas con pan y comprar tortitas de arroz...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/maria-lluc-nutricionista-creemos-que-pan-engorda-gente-se-come-tortita-arroz-pensando-que-saludable",
+      "url_original": "https://www.genbeta.com/actualidad/maria-lluc-nutricionista-creemos-que-pan-engorda-gente-se-come-tortita-arroz-pensando-que-saludable",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 09:01",
+      "timestamp": 1797753670
+    },
+    {
+      "id": "243b029852b2",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Los juegos más exigentes para el hardware de cada época",
+      "resumen": "Aunque si hoy analizáramos un juego de hace 10 años , prácticamente podríamos ejecutarlo en cualquier PC moderno, esto no siempre ha sido así, y muchos de ellos, cuando salieron, tenían unos requisitos que la mayoría de personas no poseía en su ordenador. En el día de hoy veremos esos lanzamientos que exigían...",
+      "contenido": "Aunque si hoy analizáramos un juego de hace 10 años , prácticamente podríamos ejecutarlo en cualquier PC moderno, esto no siempre ha sido así, y muchos de ellos, cuando salieron, tenían unos requisitos que la mayoría de personas no poseía en su ordenador. En el día de hoy veremos esos lanzamientos que exigían...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/juegos/juegos-exigentes-hardware-cada-epoca/",
+      "url_original": "https://hardzone.es/noticias/juegos/juegos-exigentes-hardware-cada-epoca/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 07:56",
+      "timestamp": 1797753404
+    },
+    {
+      "id": "dc32180b2a26",
+      "categoria": "Criptomonedas",
+      "titulo": "Si todos dejamos nuestros bitcoin en exchanges y terceros, ¿qué perdemos?",
+      "resumen": "Dejar las monedas en un custodio puede ser sensato para cada uno y perjudicial si es lo que hacemos todos. La nota Si todos dejamos nuestros bitcoin en exchanges y terceros, ¿qué perdemos? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Dejar las monedas en un custodio puede ser sensato para cada uno y perjudicial si es lo que hacemos todos. La nota Si todos dejamos nuestros bitcoin en exchanges y terceros, ¿qué perdemos? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/editorial/autocustodia-bitcoin-custodios-que-perdemos/",
+      "url_original": "https://www.criptonoticias.com/editorial/autocustodia-bitcoin-custodios-que-perdemos/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 07:00",
+      "timestamp": 1797750000
+    },
     {
       "id": "38c28daf1e53",
       "categoria": "Nueva Tecnología",
@@ -107,19 +159,6 @@
       "timestamp": 1797701863
     },
     {
-      "id": "4a820a50dc5f",
-      "categoria": "Criptomonedas",
-      "titulo": "Luxor despliega Stratum V2 para frenar el secuestro de hashrate de Bitcoin",
-      "resumen": "El cambio busca evitar que los equipos entreguen su poder de cómputo a servidores impostores y generen ingresos para terceros. La nota Luxor despliega Stratum V2 para frenar el secuestro de hashrate de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "El cambio busca evitar que los equipos entreguen su poder de cómputo a servidores impostores y generen ingresos para terceros. La nota Luxor despliega Stratum V2 para frenar el secuestro de hashrate de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/luxor-despliega-stratum-v2-frenar-secuestro-hashrate-bitcoin/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/luxor-despliega-stratum-v2-frenar-secuestro-hashrate-bitcoin/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 16:39",
-      "timestamp": 1797698370
-    },
-    {
       "id": "8d1885e48fde",
       "categoria": "Nuevo Software",
       "titulo": "Borja Quiroga, nefrólogo: “Comer cada día un bocadillo de fuet o jamón no es saludable, especialmente por la cantidad de sal que contienen”",
@@ -146,32 +185,6 @@
       "timestamp": 1797694087
     },
     {
-      "id": "c3243dd3a142",
-      "categoria": "Nuevo Software",
-      "titulo": "Un vecino coloca cadenas para evitar que otro aparque en su plaza de garaje: la Ley de Propiedad Horizontal confirma si es legal",
-      "resumen": "En 2016, el propietario de dos plazas de garaje en un edificio de Benavente (Zamora) decidió colocar unas cadenas metálicas alrededor de ambas. Según explicó posteriormente ante la Justicia, otros vecinos habían utilizado sus plazas sin permiso. Había trasladado sus quejas a la comunidad y, al no encontrar una...",
-      "contenido": "En 2016, el propietario de dos plazas de garaje en un edificio de Benavente (Zamora) decidió colocar unas cadenas metálicas alrededor de ambas. Según explicó posteriormente ante la Justicia, otros vecinos habían utilizado sus plazas sin permiso. Había trasladado sus quejas a la comunidad y, al no encontrar una...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/vivienda/vecino-coloca-cadenas-para-evitar-que-otro-aparque-su-plaza-garaje-ley-propiedad-horizontal-confirma-legal",
-      "url_original": "https://www.genbeta.com/vivienda/vecino-coloca-cadenas-para-evitar-que-otro-aparque-su-plaza-garaje-ley-propiedad-horizontal-confirma-legal",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 16:01",
-      "timestamp": 1797692471
-    },
-    {
-      "id": "b28d7880933c",
-      "categoria": "Nuevo Software",
-      "titulo": "Una joven de 23 años exigió una indemnización de 2.600 euros a su jefa por ponerla a preparar café, atender a proveedores y limpiar los baños...",
-      "resumen": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía todo esto sin estar dada de alta y con el sueldo de octubre sin cobrar, y acabó reclamándole a su jefa unos 4,6...",
-      "contenido": "Preparar cafés, pero también servir mesas, echar una mano en la cocina y limpiar los baños durante un mes en una cafetería de Bariloche, en la Patagonia argentina. Una joven barista de 23 años hacía todo esto sin estar dada de alta y con el sueldo de octubre sin cobrar, y acabó reclamándole a su jefa unos 4,6...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
-      "url_original": "https://www.genbeta.com/actualidad/joven-exigio-indemnizacion-55-mil-pesos-2-676-euros-a-su-jefa-ponerla-a-preparar-cafe-atender-a-proveedores-limpiar-banos-seguro-tribunal-solo-le-concedio-31-euros",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 15:01",
-      "timestamp": 1797688874
-    },
-    {
       "id": "420b3cb5af8e",
       "categoria": "Nueva Tecnología",
       "titulo": "Cómo interpretar el informe de batería de Windows (Battery Report)",
@@ -185,19 +198,6 @@
       "timestamp": 1797685383
     },
     {
-      "id": "c8fa58b52880",
-      "categoria": "Nueva Tecnología",
-      "titulo": "La «muerte anunciada» de la generación PS4/Xbox One con el DLSS 5 y GPT-6: por qué 2026 es el año del corte",
-      "resumen": "La llegada de la IA ha cambiado, y mucho, la idea de la tecnología, ya que ahora no se piensa solamente en el presente, sino también en el futuro, pues se necesitan equipos capaces de soportar las necesidades de una inteligencia artificial, debido a que la mayoría de dispositivos se basarán en ella pronto. Es por...",
-      "contenido": "La llegada de la IA ha cambiado, y mucho, la idea de la tecnología, ya que ahora no se piensa solamente en el presente, sino también en el futuro, pues se necesitan equipos capaces de soportar las necesidades de una inteligencia artificial, debido a que la mayoría de dispositivos se basarán en ella pronto. Es por...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/muerte-anunciada-generacion-ps4-xbox-one-dlss-5-gpt-6-2026-corte/",
-      "url_original": "https://hardzone.es/noticias/equipos/muerte-anunciada-generacion-ps4-xbox-one-dlss-5-gpt-6-2026-corte/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 10:33",
-      "timestamp": 1797676430
-    },
-    {
       "id": "f5dc1564285e",
       "categoria": "Avances Tecnológicos",
       "titulo": "AEPA impulsará la innovación, la ciencia y la ética en la IA en el III Congreso Mujeres y Tecnología",
@@ -209,6 +209,32 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-18 12:27",
       "timestamp": 1797596820
+    },
+    {
+      "id": "eca5081d0e14",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo....",
+      "resumen": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo. Vietnam.vn",
+      "contenido": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo. Vietnam.vn",
+      "fuente": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0trMS10bDIwbEUxcGdBdnZxQUhQNWN0dEctcUdVT05DZG5Sd2c3U2huTWtET3dabklBOHZXWHhUNlJmVW51c2laSkd6WVRpUTE1WGxibUZSRk4ycDBwbGlrNWxaWVdoVkdNLTgzeERRZ1hqQ0NWWHlGUkVRblJKY1dmU0ZWTnRabTBaakdheHlXNG9lRGZ4Q2FkZ1h5Q1Q5alNTWk5ON2YtM2lmODlFeFRYTUowSmNfb3dKd2o1UFNncmVyNWpn?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0trMS10bDIwbEUxcGdBdnZxQUhQNWN0dEctcUdVT05DZG5Sd2c3U2huTWtET3dabklBOHZXWHhUNlJmVW51c2laSkd6WVRpUTE1WGxibUZSRk4ycDBwbGlrNWxaWVdoVkdNLTgzeERRZ1hqQ0NWWHlGUkVRblJKY1dmU0ZWTnRabTBaakdheHlXNG9lRGZ4Q2FkZ1h5Q1Q5alNTWk5ON2YtM2lmODlFeFRYTUowSmNfb3dKd2o1UFNncmVyNWpn?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-18 07:51",
+      "timestamp": 1797580312
+    },
+    {
+      "id": "cc0e2eb48be4",
+      "categoria": "Datos Curiosos",
+      "titulo": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo?",
+      "resumen": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo? elDiario.es",
+      "contenido": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo? elDiario.es",
+      "fuente": "elDiario.es",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lxN1cyQXl2bWprN0hncWx5VVA5OFN2cXZlUzRLb09RUm1yZVBCSlllb2dEdmlISE9rQk5pbTZoMXFYTWswdHRDZHVQbzhRTGZzbGd3eS1BT2hxWHZsYUMyakpTeklKQVNQWW5lVDdfOVJtUmp0TllucDFFbm5xejBfMjFtWkVPdVBoRFJuNDhweXNjdFI2b0RKa1JsemVuUnpjaWhCVUFlYkE1X3dMNVlGR3ZNM3M?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lxN1cyQXl2bWprN0hncWx5VVA5OFN2cXZlUzRLb09RUm1yZVBCSlllb2dEdmlISE9rQk5pbTZoMXFYTWswdHRDZHVQbzhRTGZzbGd3eS1BT2hxWHZsYUMyakpTeklKQVNQWW5lVDdfOVJtUmp0TllucDFFbm5xejBfMjFtWkVPdVBoRFJuNDhweXNjdFI2b0RKa1JsemVuUnpjaWhCVUFlYkE1X3dMNVlGR3ZNM3M?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-17 11:18",
+      "timestamp": 1797506333
     },
     {
       "id": "ab9723f7fcfb",
@@ -289,19 +315,6 @@
       "timestamp": 1796716800
     },
     {
-      "id": "cabef4cb5e70",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Pioneras del Futuro: ciencia, tecnología e innovación",
-      "resumen": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
-      "contenido": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
-      "fuente": "Espacio Fundación Telefónica",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-01 08:00",
-      "timestamp": 1796112000
-    },
-    {
       "id": "5ca7fb07db4e",
       "categoria": "Datos Curiosos",
       "titulo": "Del gabinete de curiosidades a la experiencia inmersiva, así se repiensan los museos para captar nuevos públicos",
@@ -326,6 +339,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-11-21 08:00",
       "timestamp": 1795248000
+    },
+    {
+      "id": "6b93366468ff",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia",
+      "resumen": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia Nintendúo",
+      "contenido": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia Nintendúo\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
+      "fuente": "Nintendúo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW0xS2Nmck9Ia2RfZVBkRUZfNWx4dF9mVkZPYU4zekV0TUg4WHhmUmE4LUY0X0Z5VmhpWFE4WEJJM3FmZEx4VzVwbVdsdEpHaWlGOUN4ZDl0RFdZUXBtXzBBd0JuenVJa2JJYmgxRFRHN3VJRUtsM3dRLTRJc0txUlJ2QUJ5S1B2?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW0xS2Nmck9Ia2RfZVBkRUZfNWx4dF9mVkZPYU4zekV0TUg4WHhmUmE4LUY0X0Z5VmhpWFE4WEJJM3FmZEx4VzVwbVdsdEpHaWlGOUN4ZDl0RFdZUXBtXzBBd0JuenVJa2JJYmgxRFRHN3VJRUtsM3dRLTRJc0txUlJ2QUJ5S1B2?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-11-19 08:00",
+      "timestamp": 1795075200
     },
     {
       "id": "61aa0bc4b13c",
@@ -380,19 +406,6 @@
       "timestamp": 1793257200
     },
     {
-      "id": "32586d3fecf1",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género",
-      "resumen": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal",
-      "contenido": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-26 07:00",
-      "timestamp": 1792998000
-    },
-    {
       "id": "ec41c8457687",
       "categoria": "Biotecnología",
       "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
@@ -430,19 +443,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-08-23 07:00",
       "timestamp": 1787468400
-    },
-    {
-      "id": "5eb53b923018",
-      "categoria": "Datos Curiosos",
-      "titulo": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible",
-      "resumen": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
-      "contenido": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
-      "fuente": "República de Corrientes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-17 07:00",
-      "timestamp": 1786950000
     },
     {
       "id": "ba343e9cecc9",
