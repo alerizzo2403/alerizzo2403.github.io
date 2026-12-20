@@ -1,7 +1,20 @@
 {
-  "ultima_actualizacion": "2026-12-20 19:47 UTC",
+  "ultima_actualizacion": "2026-12-20 23:03 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "95911e6ed339",
+      "categoria": "Nueva Tecnología",
+      "titulo": "La evolución de los instaladores en PC: de los disquetes múltiples intercambiables a los instaladores interactivos",
+      "resumen": "Mucho antes de que la instalación de un juego se redujera a pulsar el botón Descargar de una tienda digital como en la actualidad, los que ya peinamos canas hemos pasado por diferentes métodos que, en su momento, pusieron a prueba nuestra paciencia (proceso nos obligaba a colaborar en la instalación), lidiar con...",
+      "contenido": "Mucho antes de que la instalación de un juego se redujera a pulsar el botón Descargar de una tienda digital como en la actualidad, los que ya peinamos canas hemos pasado por diferentes métodos que, en su momento, pusieron a prueba nuestra paciencia (proceso nos obligaba a colaborar en la instalación), lidiar con...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/juegos/evolucion-instaladores-pc-disquetes-interactivos/",
+      "url_original": "https://hardzone.es/noticias/juegos/evolucion-instaladores-pc-disquetes-interactivos/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 20:01",
+      "timestamp": 1797796890
+    },
     {
       "id": "5d8811065cbb",
       "categoria": "Nuevo Software",
@@ -183,19 +196,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-20 10:29",
       "timestamp": 1797762543
-    },
-    {
-      "id": "243b029852b2",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Los juegos más exigentes para el hardware de cada época",
-      "resumen": "Aunque si hoy analizáramos un juego de hace 10 años , prácticamente podríamos ejecutarlo en cualquier PC moderno, esto no siempre ha sido así, y muchos de ellos, cuando salieron, tenían unos requisitos que la mayoría de personas no poseía en su ordenador. En el día de hoy veremos esos lanzamientos que exigían...",
-      "contenido": "Aunque si hoy analizáramos un juego de hace 10 años , prácticamente podríamos ejecutarlo en cualquier PC moderno, esto no siempre ha sido así, y muchos de ellos, cuando salieron, tenían unos requisitos que la mayoría de personas no poseía en su ordenador. En el día de hoy veremos esos lanzamientos que exigían...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/juegos-exigentes-hardware-cada-epoca/",
-      "url_original": "https://hardzone.es/noticias/juegos/juegos-exigentes-hardware-cada-epoca/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-20 07:56",
-      "timestamp": 1797753404
     },
     {
       "id": "746d6c0d42ea",
