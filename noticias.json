@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-19 22:46 UTC",
+  "ultima_actualizacion": "2026-12-20 03:43 UTC",
   "total": 35,
   "noticias": [
     {
@@ -198,19 +198,6 @@
       "timestamp": 1797676430
     },
     {
-      "id": "8b45c5d4e6e7",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera",
-      "resumen": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera Vandal",
-      "contenido": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 16:57",
-      "timestamp": 1797613076
-    },
-    {
       "id": "f5dc1564285e",
       "categoria": "Avances Tecnológicos",
       "titulo": "AEPA impulsará la innovación, la ciencia y la ética en la IA en el III Congreso Mujeres y Tecnología",
@@ -224,30 +211,17 @@
       "timestamp": 1797596820
     },
     {
-      "id": "eca5081d0e14",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo....",
-      "resumen": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo. Vietnam.vn",
-      "contenido": "Dak Lak está convirtiendo la ciencia, la tecnología, la innovación y la transformación digital en la verdadera fuerza motriz del desarrollo. Vietnam.vn",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0trMS10bDIwbEUxcGdBdnZxQUhQNWN0dEctcUdVT05DZG5Sd2c3U2huTWtET3dabklBOHZXWHhUNlJmVW51c2laSkd6WVRpUTE1WGxibUZSRk4ycDBwbGlrNWxaWVdoVkdNLTgzeERRZ1hqQ0NWWHlGUkVRblJKY1dmU0ZWTnRabTBaakdheHlXNG9lRGZ4Q2FkZ1h5Q1Q5alNTWk5ON2YtM2lmODlFeFRYTUowSmNfb3dKd2o1UFNncmVyNWpn?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0trMS10bDIwbEUxcGdBdnZxQUhQNWN0dEctcUdVT05DZG5Sd2c3U2huTWtET3dabklBOHZXWHhUNlJmVW51c2laSkd6WVRpUTE1WGxibUZSRk4ycDBwbGlrNWxaWVdoVkdNLTgzeERRZ1hqQ0NWWHlGUkVRblJKY1dmU0ZWTnRabTBaakdheHlXNG9lRGZ4Q2FkZ1h5Q1Q5alNTWk5ON2YtM2lmODlFeFRYTUowSmNfb3dKd2o1UFNncmVyNWpn?oc=5",
+      "id": "ab9723f7fcfb",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera",
+      "resumen": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera Vandal",
+      "contenido": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZX1ZDNkJldzhhZHhNNUpSWnk2QzZkTHBXX21rQ1NvZmJCd3JNMm9mNnd3VTAtUVNZZW9aWVZpVmtTcDE1dUxCWU96LVlKNTR2SnR1VTRiYjF1RWtuMHUyc3VyUkc3N3FRT1BkR1dpV21kRzJxQnBV0gF8QVVfeXFMTzl5VlJPU1BRSjhrYm9oWW5KdjRfRTNLSFdpLU1jY0F5NWt2MXlxZFNoSTBEUHFOYXZWVXRLQWRZcS1QMWZuamlfQmdGOER6YUg5QTRNQWNUSWxHdTRVNHpGbzNsd2FhYWZtUHZBMFRCMUVqZEMzSWk4TVMwVA?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-18 07:51",
-      "timestamp": 1797580312
-    },
-    {
-      "id": "cc0e2eb48be4",
-      "categoria": "Datos Curiosos",
-      "titulo": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo?",
-      "resumen": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo? elDiario.es",
-      "contenido": "En una banda de heavy metal, ¿quién tiene más probabilidades de morir antes de tiempo? elDiario.es",
-      "fuente": "elDiario.es",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lxN1cyQXl2bWprN0hncWx5VVA5OFN2cXZlUzRLb09RUm1yZVBCSlllb2dEdmlISE9rQk5pbTZoMXFYTWswdHRDZHVQbzhRTGZzbGd3eS1BT2hxWHZsYUMyakpTeklKQVNQWW5lVDdfOVJtUmp0TllucDFFbm5xejBfMjFtWkVPdVBoRFJuNDhweXNjdFI2b0RKa1JsemVuUnpjaWhCVUFlYkE1X3dMNVlGR3ZNM3M?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2lxN1cyQXl2bWprN0hncWx5VVA5OFN2cXZlUzRLb09RUm1yZVBCSlllb2dEdmlISE9rQk5pbTZoMXFYTWswdHRDZHVQbzhRTGZzbGd3eS1BT2hxWHZsYUMyakpTeklKQVNQWW5lVDdfOVJtUmp0TllucDFFbm5xejBfMjFtWkVPdVBoRFJuNDhweXNjdFI2b0RKa1JsemVuUnpjaWhCVUFlYkE1X3dMNVlGR3ZNM3M?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-17 11:18",
-      "timestamp": 1797506333
+      "fecha": "2026-12-17 10:17",
+      "timestamp": 1797502664
     },
     {
       "id": "4a0d4435c64a",
@@ -315,6 +289,19 @@
       "timestamp": 1796716800
     },
     {
+      "id": "cabef4cb5e70",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Pioneras del Futuro: ciencia, tecnología e innovación",
+      "resumen": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
+      "contenido": "Pioneras del Futuro: ciencia, tecnología e innovación Espacio Fundación Telefónica",
+      "fuente": "Espacio Fundación Telefónica",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWjBSRmdhVm52OWJwOXlUOXpYMk56aVpDSFBtdnVwM3FfdlM4R2lUX1NtZjJ0MVF4SllTUUdrWU9IaVduaG5PMER6NGhDbDVBTkt0TXZIMXRxRk1YWjNITDl0MGZhM0czVFFWdktmQnFuM2g0ekV0S3FGS0p2TDF1SW03bFROWHA0SjQzY2lpUWhELWllYXhsdjZZVFkzRmdj?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-01 08:00",
+      "timestamp": 1796112000
+    },
+    {
       "id": "5ca7fb07db4e",
       "categoria": "Datos Curiosos",
       "titulo": "Del gabinete de curiosidades a la experiencia inmersiva, así se repiensan los museos para captar nuevos públicos",
@@ -341,19 +328,6 @@
       "timestamp": 1795248000
     },
     {
-      "id": "6b93366468ff",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia",
-      "resumen": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia Nintendúo",
-      "contenido": "No, GTA VI no ha superado a Zelda: Ocarina of Time como el juego mejor valorado de la historia Nintendúo\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
-      "fuente": "Nintendúo",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW0xS2Nmck9Ia2RfZVBkRUZfNWx4dF9mVkZPYU4zekV0TUg4WHhmUmE4LUY0X0Z5VmhpWFE4WEJJM3FmZEx4VzVwbVdsdEpHaWlGOUN4ZDl0RFdZUXBtXzBBd0JuenVJa2JJYmgxRFRHN3VJRUtsM3dRLTRJc0txUlJ2QUJ5S1B2?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaW0xS2Nmck9Ia2RfZVBkRUZfNWx4dF9mVkZPYU4zekV0TUg4WHhmUmE4LUY0X0Z5VmhpWFE4WEJJM3FmZEx4VzVwbVdsdEpHaWlGOUN4ZDl0RFdZUXBtXzBBd0JuenVJa2JJYmgxRFRHN3VJRUtsM3dRLTRJc0txUlJ2QUJ5S1B2?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-19 08:00",
-      "timestamp": 1795075200
-    },
-    {
       "id": "61aa0bc4b13c",
       "categoria": "Datos Curiosos",
       "titulo": "Sam Altman, CEO de OpenAI y fundador de ChatGPT: «Probablemente estemos en el mejor momento de la historia ...",
@@ -362,19 +336,6 @@
       "fuente": "OkDiario",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0JGUF9VSkQzVE1NSjdTNHYwaVM4QlVKelVVRERKemYxUi11ZGEtbkFYa3ZGcndOT19nem5LSUFqLUo2eXI3M3FNbXRxWjh5NjJJZ2dGTWh5Nnc0Nm04M2diR2ZUR0E4TWl3QmFmMWxzQjYtX3gyLUlLVjFYVXFrM29CMTloX01QM1JZb2YwSF9qanA1R2h2N25CTnpSLTJiZEYxa3JnSmxkQWkxNUxSN09zeVg4M0NxRDBsMUlxVGMwTmp2NkdtMGpzOVJOV1RMcWdqSjU5Vmc4Z9IB3wFBVV95cUxNQy1UdDY4VnBHMUx3eHFDWWZ1OG14VHhxTjJLQi1HYUpKc2FzM2JiTmdJUVV1THBUeUoyNTJ0UThkSFFlWEFNVzlpLV9ya1dnQ0dfRGwyTlc2cnVkR1Zidmx0ZGo0V0p0eG9MR0U2cGtRaGNoUXNQSkFzUVo5ZjRNdklTbjhBYzQ1M24yZkNrR25MUndFWFlYVmtZbXhUNEwzaXljeHlUcTZkaWJiYlZkNV9CRG44ZlBQSGVrQW1OVlhveng2cThsUXloNUFEamtEdDg3a2IxX1dsazBTSjlv?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-18 08:00",
-      "timestamp": 1794988800
-    },
-    {
-      "id": "7cebf675310b",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Es oficial: GTA VI arrasa en Metacritic con su nota media y ya es el videojuego con mayor puntuación tras",
-      "resumen": "Es oficial: GTA VI arrasa en Metacritic con su nota media y ya es el videojuego con mayor puntuación tras Areajugones",
-      "contenido": "Es oficial: GTA VI arrasa en Metacritic con su nota media y ya es el videojuego con mayor puntuación tras Areajugones\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
-      "fuente": "Areajugones",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUzROQWR6alphVTlvOGx0OEJyZWd1VnpLX0pjMFB6Vjc3Y2lrVkNCTElXUk84NlVOWVVDSmdMWkNmdF84bmlad1dZOFBlcEZ2M3dOS0RtanB5TjNLT1d0MjJZQU0zY3FURV8zeHFrc2dYeklvZVE1bTUxTDJobldhTm13X1hsZnBSMkYyQlRYOGNWVUNlMlNDWXc0YjlvU3d3clEySmdfLVJucXV0LTJwZURtc2RmZHA2NlVlT2otcElmR0RiOFhpN1JlRXNJWVQ5SWVOUmxrRWJfV0pKMjRBU21rc0lBWEJjNXpFb2lPSUx1RVRUalQw0gH8AUFVX3lxTE9xa2MtdFVMdVJiNERjOEJBM0Z5MllhVHVZTV9UWlVBUDZESXdTWGNoQ2IzX0FvQ2YtYnVuc3Z5cUQ0b2tscFAtblVkZThGNnFqS1l1WVlKZ2VZNW9zSkZmd1pnaGdBQ3dFMzNYejluYUtWNjlsR1RJeFZvR1B4bEd3ZWYtdzkzZnpKT25ONGhCRHROWlRXYTFhWDl0RDVNQzZRYi1kM2cwc2JYVExtZU5SMWxoYVZ1OGo2V3VhdTlUajFMdDJQa2tvaEEyRjFpbUxWelNxWndWQjhaSmlyVTJ0UlpzSkYwN1lMMnFBZVhsLUdoUmpzUlNSQXRFOA?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUzROQWR6alphVTlvOGx0OEJyZWd1VnpLX0pjMFB6Vjc3Y2lrVkNCTElXUk84NlVOWVVDSmdMWkNmdF84bmlad1dZOFBlcEZ2M3dOS0RtanB5TjNLT1d0MjJZQU0zY3FURV8zeHFrc2dYeklvZVE1bTUxTDJobldhTm13X1hsZnBSMkYyQlRYOGNWVUNlMlNDWXc0YjlvU3d3clEySmdfLVJucXV0LTJwZURtc2RmZHA2NlVlT2otcElmR0RiOFhpN1JlRXNJWVQ5SWVOUmxrRWJfV0pKMjRBU21rc0lBWEJjNXpFb2lPSUx1RVRUalQw0gH8AUFVX3lxTE9xa2MtdFVMdVJiNERjOEJBM0Z5MllhVHVZTV9UWlVBUDZESXdTWGNoQ2IzX0FvQ2YtYnVuc3Z5cUQ0b2tscFAtblVkZThGNnFqS1l1WVlKZ2VZNW9zSkZmd1pnaGdBQ3dFMzNYejluYUtWNjlsR1RJeFZvR1B4bEd3ZWYtdzkzZnpKT25ONGhCRHROWlRXYTFhWDl0RDVNQzZRYi1kM2cwc2JYVExtZU5SMWxoYVZ1OGo2V3VhdTlUajFMdDJQa2tvaEEyRjFpbUxWelNxWndWQjhaSmlyVTJ0UlpzSkYwN1lMMnFBZVhsLUdoUmpzUlNSQXRFOA?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-11-18 08:00",
       "timestamp": 1794988800
@@ -404,6 +365,32 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-29 07:00",
       "timestamp": 1793257200
+    },
+    {
+      "id": "20626efdfb45",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Embargo de reseñas de GTA 6: fecha, hora y nota en Metacritic",
+      "resumen": "Embargo de reseñas de GTA 6: fecha, hora y nota en Metacritic games.gg",
+      "contenido": "Embargo de reseñas de GTA 6: fecha, hora y nota en Metacritic games.gg\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
+      "fuente": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOak40Y0N2RGVMbW5ZN2JBNmJST0ZzWFlIaU5kSV9uQW1pekRlSXJWNTNEaDJqVjYxYWpWNVhSb01CVEw0dF92NW9mRElHei1kNS1OelBqRjZiWHJpVHAzTXVLYU5jMTB4Q3pGd2NkbC1oQ19LTnY1T0lfRFQzZmpqSGt5dE1sQWtrVHdvZ0s1SURaNGhfX1JJdGlabWlxcnBTeHdrdjRkVlctcWV4?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOak40Y0N2RGVMbW5ZN2JBNmJST0ZzWFlIaU5kSV9uQW1pekRlSXJWNTNEaDJqVjYxYWpWNVhSb01CVEw0dF92NW9mRElHei1kNS1OelBqRjZiWHJpVHAzTXVLYU5jMTB4Q3pGd2NkbC1oQ19LTnY1T0lfRFQzZmpqSGt5dE1sQWtrVHdvZ0s1SURaNGhfX1JJdGlabWlxcnBTeHdrdjRkVlctcWV4?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-29 07:00",
+      "timestamp": 1793257200
+    },
+    {
+      "id": "32586d3fecf1",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género",
+      "resumen": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal",
+      "contenido": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-26 07:00",
+      "timestamp": 1792998000
     },
     {
       "id": "ec41c8457687",
@@ -456,6 +443,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-08-17 07:00",
       "timestamp": 1786950000
+    },
+    {
+      "id": "ba343e9cecc9",
+      "categoria": "Datos Curiosos",
+      "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
+      "resumen": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
+      "contenido": "Ada Lovelace, la visionaria hija de Lord Byron Historia National Geographic",
+      "fuente": "Historia National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNnBZZXdJOEtmUFplZVVOOUJmaUEtbW9vVVVremYzZ3hNRDhjdVBIRHJCX2M0YU94RWZfQ0QwNWc1bEtxQkFNSVNqS2VfSVRGajJINm16NUtjMmgtZ3JKNVFoODFqekU4OGY0Rl9hTDhjaVdIWjFacm1VcXNSTXFiQjhOMEx1OWZxTnBPOWt2UGpGV0FO?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-07-31 07:00",
+      "timestamp": 1785481200
     }
   ]
 }
