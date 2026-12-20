@@ -1,7 +1,98 @@
 {
-  "ultima_actualizacion": "2026-12-20 15:33 UTC",
+  "ultima_actualizacion": "2026-12-20 19:47 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "5d8811065cbb",
+      "categoria": "Nuevo Software",
+      "titulo": "Elle Fanning se compromete con Gus Wenner: la niña prodigio de la actuación se casa con el heredero de ‘Rolling Stone’",
+      "resumen": "Cuando Elle Fanning debutó en el cine en 2001, lo hizo interpretando una versión más pequeña del personaje de su hermana Dakota en ‘Yo soy Sam’. Apenas tenía tres años. Desde entonces ha trabajado con directores como Sofia Coppola y J. J. Abrams, ha protagonizado películas como ‘Maléfica’ y ha conseguido su primera...",
+      "contenido": "Cuando Elle Fanning debutó en el cine en 2001, lo hizo interpretando una versión más pequeña del personaje de su hermana Dakota en ‘Yo soy Sam’. Apenas tenía tres años. Desde entonces ha trabajado con directores como Sofia Coppola y J. J. Abrams, ha protagonizado películas como ‘Maléfica’ y ha conseguido su primera...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/elle-fanning-se-compromete-gus-wenner-nina-prodigio-actuacion-se-casa-heredero-rolling-stone",
+      "url_original": "https://www.genbeta.com/actualidad/elle-fanning-se-compromete-gus-wenner-nina-prodigio-actuacion-se-casa-heredero-rolling-stone",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 20:01",
+      "timestamp": 1797793273
+    },
+    {
+      "id": "ce63a5aa7204",
+      "categoria": "Nueva Tecnología",
+      "titulo": "NPUs a fondo: ¿qué son y por qué tu próxima CPU tendrá una?",
+      "resumen": "Conforme la Inteligencia Artificial ha empezado a convertirse en uno más en el día a día de millones de usuarios en todo el mundo, la mayoría de los portátiles que llegan al mercado cuentan con una NPU, además de la correspondiente CPU y GPU. Si el procesador mueve el equipo, la GPU se encarga del apartado gráfico,...",
+      "contenido": "Conforme la Inteligencia Artificial ha empezado a convertirse en uno más en el día a día de millones de usuarios en todo el mundo, la mayoría de los portátiles que llegan al mercado cuentan con una NPU, además de la correspondiente CPU y GPU. Si el procesador mueve el equipo, la GPU se encarga del apartado gráfico,...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/inteligencia-artificial/npu-que-es-para-que-sirven-cpus/",
+      "url_original": "https://hardzone.es/noticias/inteligencia-artificial/npu-que-es-para-que-sirven-cpus/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 18:01",
+      "timestamp": 1797789694
+    },
+    {
+      "id": "2d8a2a9457f4",
+      "categoria": "Nuevo Software",
+      "titulo": "John Wayne llegó en 1963 a España a bordo de su yate para rodar una película y se pasó el verano disfrutando de nuestras costas",
+      "resumen": "En agosto de 1963, John Wayne visita el puerto de Barcelona . El actor llega en el Wild Goose. Procedía de Palma de Mallorca. Su siguiente parada prevista era Marsella. Con él viajaban su mujer (Pilar Pallete), dos de sus hijos y varios amigos. Estas paradas en España eran parte de un crucero por el Mediterráneo....",
+      "contenido": "En agosto de 1963, John Wayne visita el puerto de Barcelona . El actor llega en el Wild Goose. Procedía de Palma de Mallorca. Su siguiente parada prevista era Marsella. Con él viajaban su mujer (Pilar Pallete), dos de sus hijos y varios amigos. Estas paradas en España eran parte de un crucero por el Mediterráneo....",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/celebrities/john-wayne-llego-1963-a-espana-a-bordo-su-yate-para-rodar-pelicula-se-paso-verano-disfrutando-nuestras-costas",
+      "url_original": "https://www.genbeta.com/celebrities/john-wayne-llego-1963-a-espana-a-bordo-su-yate-para-rodar-pelicula-se-paso-verano-disfrutando-nuestras-costas",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 19:01",
+      "timestamp": 1797789670
+    },
+    {
+      "id": "0b3b01668c26",
+      "categoria": "Criptomonedas",
+      "titulo": "Bitcoin suma otra propuesta poscuántica y crece el desacuerdo entre desarrolladores",
+      "resumen": "Según sus autores, busca preparar a Bitcoin ante una posible falla de las curvas elípticas con los menores cambios posibles. La nota Bitcoin suma otra propuesta poscuántica y crece el desacuerdo entre desarrolladores se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Según sus autores, busca preparar a Bitcoin ante una posible falla de las curvas elípticas con los menores cambios posibles. La nota Bitcoin suma otra propuesta poscuántica y crece el desacuerdo entre desarrolladores se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/nueva-propuesta-postcuantica-bitcoin/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/nueva-propuesta-postcuantica-bitcoin/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 16:50",
+      "timestamp": 1797785442
+    },
+    {
+      "id": "7f75f4aa2482",
+      "categoria": "Criptomonedas",
+      "titulo": "Con apenas USD 90, un hacker consiguió un préstamo de USD 1,2 millones en criptomonedas",
+      "resumen": "Una falla contable llevó a EVAA, un protocolo de préstamos de la red TON, a valorar una garantía de 100 tokens como si fueran 2,2 millones. La nota Con apenas USD 90, un hacker consiguió un préstamo de USD 1,2 millones en criptomonedas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "contenido": "Una falla contable llevó a EVAA, un protocolo de préstamos de la red TON, a valorar una garantía de 100 tokens como si fueran 2,2 millones. La nota Con apenas USD 90, un hacker consiguió un préstamo de USD 1,2 millones en criptomonedas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/apenas-usd-90-hacker-consiguio-prestamo-usd-1/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/apenas-usd-90-hacker-consiguio-prestamo-usd-1/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 16:44",
+      "timestamp": 1797785079
+    },
+    {
+      "id": "8caf261dcbbb",
+      "categoria": "Nuevo Software",
+      "titulo": "Héctor Payá, arquitecto: “Las antiguas casas de piedra eran frescas en verano, pero hoy podemos mejorar algo que nuestros abuelos habrían...",
+      "resumen": "En la calle de ses Monges, en el municipio mallorquín de Santa Eugènia, había un antiguo garaje del que se han aprovechado las piedras, las tejas y las persianas para construir seis viviendas de alquiler social. Los arquitectos Carles Oliver Barceló y Xim Moyá Costa recuperaron para este proyecto una técnica...",
+      "contenido": "En la calle de ses Monges, en el municipio mallorquín de Santa Eugènia, había un antiguo garaje del que se han aprovechado las piedras, las tejas y las persianas para construir seis viviendas de alquiler social. Los arquitectos Carles Oliver Barceló y Xim Moyá Costa recuperaron para este proyecto una técnica...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/actualidad/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
+      "url_original": "https://www.genbeta.com/actualidad/hector-paya-arquitecto-antiguas-casas-piedra-eran-frescas-verano-hoy-podemos-mejorar-algo-que-nuestros-abuelos-habrian-agradecido-invierno",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 17:01",
+      "timestamp": 1797782469
+    },
+    {
+      "id": "0bbacea7b2c5",
+      "categoria": "Criptomonedas",
+      "titulo": "Proponen frases de recuperación de hasta 48 palabras para wallets de Bitcoin",
+      "resumen": "En una prueba, la lista completa y cada una de sus dos mitades generaron tres wallets distintas. El desafío está en recuperar la correcta. La nota Proponen frases de recuperación de hasta 48 palabras para wallets de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "En una prueba, la lista completa y cada una de sus dos mitades generaron tres wallets distintas. El desafío está en recuperar la correcta. La nota Proponen frases de recuperación de hasta 48 palabras para wallets de Bitcoin se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/proponen-frases-recuperacion-hasta-48-palabras-wallets-bitcoin/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/proponen-frases-recuperacion-hasta-48-palabras-wallets-bitcoin/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-20 15:55",
+      "timestamp": 1797782131
+    },
     {
       "id": "98dbcd68bd67",
       "categoria": "Nueva Tecnología",
@@ -68,19 +159,6 @@
       "timestamp": 1797775271
     },
     {
-      "id": "7a1f9c114023",
-      "categoria": "Nuevo Software",
-      "titulo": "Javier Gutiérrez: «Tengo dos hijos, uno de 5 años y otro de 17 con una discapacidad, y cada vez se me hace más cuesta arriba irme dos meses a...",
-      "resumen": "La madre de Javier Gutiérrez le prestó dinero para que pudiera trasladarse a Madrid cuando tenía 18 años, aunque no terminaba de ver con buenos ojos que su hijo quisiera dedicarse a la interpretación. Allí conoció a Nathalie Poza en una escuela de teatro y juntos se ganaron la vida haciendo espectáculos de terror...",
-      "contenido": "La madre de Javier Gutiérrez le prestó dinero para que pudiera trasladarse a Madrid cuando tenía 18 años, aunque no terminaba de ver con buenos ojos que su hijo quisiera dedicarse a la interpretación. Allí conoció a Nathalie Poza en una escuela de teatro y juntos se ganaron la vida haciendo espectáculos de terror...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/javier-gutierrez-tengo-dos-hijos-uno-5-anos-otro-17-discapacidad-cada-vez-se-me-hace-cuesta-arriba-irme-dos-meses-a-rodar-pelicula",
-      "url_original": "https://www.genbeta.com/actualidad/javier-gutierrez-tengo-dos-hijos-uno-5-anos-otro-17-discapacidad-cada-vez-se-me-hace-cuesta-arriba-irme-dos-meses-a-rodar-pelicula",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-20 14:01",
-      "timestamp": 1797771673
-    },
-    {
       "id": "c768dbb1a9cf",
       "categoria": "Nueva Tecnología",
       "titulo": "El día en el que un simple comando mal escrito tiró medio Internet a nivel mundial durante 4 horas",
@@ -92,32 +170,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-20 12:58",
       "timestamp": 1797771515
-    },
-    {
-      "id": "034e2152f8c7",
-      "categoria": "Nuevo Software",
-      "titulo": "A sus 51 años, Angelina Jolie es dueña de 39 hectáreas en Camboya y ha contribuido a transformar una zona afectada por la caza furtiva en un...",
-      "resumen": "Angelina Jolie fue a Camboya a rodar “Lara Croft: Tomb Raider” . En 2001 se convirtió en embajadora de buena voluntad de la agencia de la ONU para los refugiados y en 2003 compró una casa en el oeste de Camboya. Tenía un terreno de unas 50 hectáreas y junto al terreno se encontraba el bosque de Samlaut. Este ya...",
-      "contenido": "Angelina Jolie fue a Camboya a rodar “Lara Croft: Tomb Raider” . En 2001 se convirtió en embajadora de buena voluntad de la agencia de la ONU para los refugiados y en 2003 compró una casa en el oeste de Camboya. Tenía un terreno de unas 50 hectáreas y junto al terreno se encontraba el bosque de Samlaut. Este ya...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/celebrities/a-sus-51-anos-angelina-jolie-duena-39-hectareas-camboya-ha-contribuido-a-transformar-zona-afectada-caza-furtiva-area-conservacion",
-      "url_original": "https://www.genbeta.com/celebrities/a-sus-51-anos-angelina-jolie-duena-39-hectareas-camboya-ha-contribuido-a-transformar-zona-afectada-caza-furtiva-area-conservacion",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-20 13:01",
-      "timestamp": 1797768075
-    },
-    {
-      "id": "224246fcf7dc",
-      "categoria": "Nuevo Software",
-      "titulo": "La importante reflexión de Joaquín Sabina en 1996: \"Yo soy un pobre con dinero. La riqueza no se improvisa, eso viene de generaciones y de...",
-      "resumen": "Corría 1996 cuando, en un programa chileno, a Joaquín Sabina le hicieron una de esas preguntas que muchos nos hacemos sobre artistas que triunfan: qué pasa cuando pasas de ser un joven pobre a un hombre rico. Y la respuesta del cantautor fue una frase que sigue teniendo relevancia: “Yo soy un pobre con dinero. La...",
-      "contenido": "Corría 1996 cuando, en un programa chileno, a Joaquín Sabina le hicieron una de esas preguntas que muchos nos hacemos sobre artistas que triunfan: qué pasa cuando pasas de ser un joven pobre a un hombre rico. Y la respuesta del cantautor fue una frase que sigue teniendo relevancia: “Yo soy un pobre con dinero. La...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/protagonista/importante-reflexion-joaquin-sabina-1996-yo-soy-pobre-dinero-riqueza-no-se-improvisa-eso-viene-generaciones-habitos",
-      "url_original": "https://www.genbeta.com/protagonista/importante-reflexion-joaquin-sabina-1996-yo-soy-pobre-dinero-riqueza-no-se-improvisa-eso-viene-generaciones-habitos",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-20 12:01",
-      "timestamp": 1797764474
     },
     {
       "id": "7410a2e51779",
@@ -144,58 +196,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-20 07:56",
       "timestamp": 1797753404
-    },
-    {
-      "id": "dc32180b2a26",
-      "categoria": "Criptomonedas",
-      "titulo": "Si todos dejamos nuestros bitcoin en exchanges y terceros, ¿qué perdemos?",
-      "resumen": "Dejar las monedas en un custodio puede ser sensato para cada uno y perjudicial si es lo que hacemos todos. La nota Si todos dejamos nuestros bitcoin en exchanges y terceros, ¿qué perdemos? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Dejar las monedas en un custodio puede ser sensato para cada uno y perjudicial si es lo que hacemos todos. La nota Si todos dejamos nuestros bitcoin en exchanges y terceros, ¿qué perdemos? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/editorial/autocustodia-bitcoin-custodios-que-perdemos/",
-      "url_original": "https://www.criptonoticias.com/editorial/autocustodia-bitcoin-custodios-que-perdemos/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-20 07:00",
-      "timestamp": 1797750000
-    },
-    {
-      "id": "38c28daf1e53",
-      "categoria": "Nueva Tecnología",
-      "titulo": "¿Por qué no demanda Nintendo a los que fabrican consolas retro con sus diseños?",
-      "resumen": "Nintendo tiene fama de ser muy agresiva a la hora de proteger su propiedad intelectual (el cierre de todos los emuladores y forks para emular la Nintendo Switch es un claro ejemplo). Sin embargo, eso no significa que pueda demandar a cualquier fabricante que produzca una consola con un aspecto parecido a una Game...",
-      "contenido": "Nintendo tiene fama de ser muy agresiva a la hora de proteger su propiedad intelectual (el cierre de todos los emuladores y forks para emular la Nintendo Switch es un claro ejemplo). Sin embargo, eso no significa que pueda demandar a cualquier fabricante que produzca una consola con un aspecto parecido a una Game...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/demandas-nintendo-consolas-portatiles-retro/",
-      "url_original": "https://hardzone.es/noticias/equipos/demandas-nintendo-consolas-portatiles-retro/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 20:04",
-      "timestamp": 1797710690
-    },
-    {
-      "id": "990e295c3758",
-      "categoria": "Criptomonedas",
-      "titulo": "Así se prepara internet para la llegada de la computación cuántica",
-      "resumen": "Navegadores, nubes, sistemas operativos, apps de mensajería, procesadores de pagos aceleraron su migración a la criptografía postcuántica. La nota Así se prepara internet para la llegada de la computación cuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Navegadores, nubes, sistemas operativos, apps de mensajería, procesadores de pagos aceleraron su migración a la criptografía postcuántica. La nota Así se prepara internet para la llegada de la computación cuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/asi-se-prepara-internet-computacion-cuantica/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/asi-se-prepara-internet-computacion-cuantica/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 20:00",
-      "timestamp": 1797710443
-    },
-    {
-      "id": "4f83ed98f87b",
-      "categoria": "Criptomonedas",
-      "titulo": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
-      "resumen": "USDT ganó terreno en Venezuela para pagos internacionales y ahora la banca tradicional busca recuperar el espacio perdido. La nota Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "USDT ganó terreno en Venezuela para pagos internacionales y ahora la banca tradicional busca recuperar el espacio perdido. La nota Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/",
-      "url_original": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-19 19:27",
-      "timestamp": 1797708448
     },
     {
       "id": "746d6c0d42ea",
@@ -380,6 +380,19 @@
       "timestamp": 1793257200
     },
     {
+      "id": "32586d3fecf1",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género",
+      "resumen": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal",
+      "contenido": "Análisis Phantom Blade Zero, un sueño de artes marciales que es de lo mejor de su género Vandal\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
+      "fuente": "Vandal",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ta29welBzNEEtYjlWUEFuSWNCN0xPYVRxWm96eEZ5NndLQjZOMDRhWkhGUXlRVExqVlRzTDFGZFF3Rkd3RHVrVkhRY3BjWUZZSk1xdlpFcUM2V3VsV0I2cjlhbk95Zkpwb21xQk9RUGs1bnJOekHSAXtBVV95cUxOSVVvUW41dnBWVWN0ZkFPUktsZWR3VFpwS19PZHJfelJ2dTdvdWxiLS1DOW1wRHBNMkFBUWhwUU1CczVZLUxCOWFHMnBQRHVmRE5SaTRDZGVtMlRRcGwxYUxQb2Jsc2ZsVi1sekFYY2JIek9nak9IYjdBaWc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-26 07:00",
+      "timestamp": 1792998000
+    },
+    {
       "id": "ec41c8457687",
       "categoria": "Biotecnología",
       "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
@@ -391,19 +404,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-20 07:00",
       "timestamp": 1792479600
-    },
-    {
-      "id": "44e8adc93e0a",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis End of Abyss, un descenso inquietante a lo desconocido",
-      "resumen": "Análisis End of Abyss, un descenso inquietante a lo desconocido Vandal",
-      "contenido": "Análisis End of Abyss, un descenso inquietante a lo desconocido Vandal\n\nReseña rápida: observá los patrones de enemigos y jefes en los primeros minutos para castigar aperturas previsibles.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVWJSRnFvRkg2ajRsWTV5WWVyMmplbGtfRGJrcHlhN2NjUGlxU0pYcFRWTi1rMnJJY3dPbzFPTXhXeUNRbFluTkhXM2ZTMFZIYkFyX0VXckVNb1FHNUlvUUZlZ0NscVg5bG9JRNIBckFVX3lxTE5EcC0xRmQ2MlRoT0t0NW1mUUpOdG9HUkZhUVJXemo0bXFJd1BVTTlNWUVKNXBYN00tbTJieEtvcGJyekczX2V6ek5hZFhiaXYyNllKWEpsRmQ4U1hjZUkyY0I5RmRJTFVQYkJTSFVpTUo2Zw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVWJSRnFvRkg2ajRsWTV5WWVyMmplbGtfRGJrcHlhN2NjUGlxU0pYcFRWTi1rMnJJY3dPbzFPTXhXeUNRbFluTkhXM2ZTMFZIYkFyX0VXckVNb1FHNUlvUUZlZ0NscVg5bG9JRNIBckFVX3lxTE5EcC0xRmQ2MlRoT0t0NW1mUUpOdG9HUkZhUVJXemo0bXFJd1BVTTlNWUVKNXBYN00tbTJieEtvcGJyekczX2V6ek5hZFhiaXYyNllKWEpsRmQ4U1hjZUkyY0I5RmRJTFVQYkJTSFVpTUo2Zw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-09 07:00",
-      "timestamp": 1791529200
     },
     {
       "id": "46c53fdaa8a2",
