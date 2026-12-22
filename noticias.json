@@ -1,7 +1,72 @@
 {
-  "ultima_actualizacion": "2026-12-21 22:50 UTC",
+  "ultima_actualizacion": "2026-12-22 05:38 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "e019e7f08c56",
+      "categoria": "Criptomonedas",
+      "titulo": "BitGo gana un fallo de 100 millones de dólares contra Galaxy Digital por una fusión frustrada",
+      "resumen": "Una jueza de Delaware rechazó el argumento de Galaxy de que los estados financieros de BitGo no cumplían las directrices contables de la SEC.",
+      "contenido": "Una jueza de Delaware rechazó el argumento de Galaxy de que los estados financieros de BitGo no cumplían las directrices contables de la SEC.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg",
+      "fecha": "2026-12-22 03:36",
+      "timestamp": 1797910581
+    },
+    {
+      "id": "dfca5c482463",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Principales logros del Ministerio de Ciencia y Tecnología en 2026",
+      "resumen": "Principales logros del Ministerio de Ciencia y Tecnología en 2026 Vietnam.vn",
+      "contenido": "Principales logros del Ministerio de Ciencia y Tecnología en 2026 Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekV5TDR2Zl9SWFI0aGx6ZlBWLXI4N0Y1Tzh2OVNwY185RE9fc1dqbE9ocHNHNGRZd1NDQVJIRUt4RUNqVkVpTkx3b3hsMGF2eTVZc096QXpyM09OSWxVQ3NuWFJYai1sLTlnTWROVG1aY1hVTkxVTFdzR0VSMTU3RDI1LUZqWTR3SXZzOTdfdGV4OGk2?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekV5TDR2Zl9SWFI0aGx6ZlBWLXI4N0Y1Tzh2OVNwY185RE9fc1dqbE9ocHNHNGRZd1NDQVJIRUt4RUNqVkVpTkx3b3hsMGF2eTVZc096QXpyM09OSWxVQ3NuWFJYai1sLTlnTWROVG1aY1hVTkxVTFdzR0VSMTU3RDI1LUZqWTR3SXZzOTdfdGV4OGk2?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-22 02:24",
+      "timestamp": 1797906283
+    },
+    {
+      "id": "dd502a3b1715",
+      "categoria": "Criptomonedas",
+      "titulo": "El proveedor de billeteras de Bitcoin Casa advierte sobre phishing tras una filtración de datos de clientes",
+      "resumen": "La información expuesta incluyó direcciones de correo electrónico y detalles de suscripciones, pero no información personal sensible como números de teléfono y direcciones.",
+      "contenido": "La información expuesta incluyó direcciones de correo electrónico y detalles de suscripciones, pero no información personal sensible como números de teléfono y direcciones.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg",
+      "fecha": "2026-12-22 00:25",
+      "timestamp": 1797899154
+    },
+    {
+      "id": "ad192a83768a",
+      "categoria": "Criptomonedas",
+      "titulo": "Los bancos de Bangladesh comienzan a restablecer los servicios en línea tras temores de un ciberataque",
+      "resumen": "Decenas de entidades crediticias suspendieron o restringieron los servicios de banca digital como medida de precaución, aunque el banco central afirma que no se han denunciado ciberataques importantes ni pérdidas financieras.",
+      "contenido": "Decenas de entidades crediticias suspendieron o restringieron los servicios de banca digital como medida de precaución, aunque el banco central afirma que no se han denunciado ciberataques importantes ni pérdidas financieras.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg",
+      "fecha": "2026-12-21 23:56",
+      "timestamp": 1797897396
+    },
+    {
+      "id": "e270744d7325",
+      "categoria": "Criptomonedas",
+      "titulo": "Los incidentes cibernéticos bancarios se duplican en Europa mientras el BCE alerta sobre los riesgos de la IA y las criptomonedas",
+      "resumen": "Una funcionaria del BCE advirtió que los avances en IA están haciendo que los ciberataques sean más sofisticados y pidió una autoridad de ciberseguridad de la UE dedicada.",
+      "contenido": "Una funcionaria del BCE advirtió que los avances en IA están haciendo que los ciberataques sean más sofisticados y pidió una autoridad de ciberseguridad de la UE dedicada.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png",
+      "fecha": "2026-12-21 23:08",
+      "timestamp": 1797894495
+    },
     {
       "id": "6dedbbb0c1db",
       "categoria": "Criptomonedas",
@@ -27,58 +92,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-21 22:00",
       "timestamp": 1797890427
-    },
-    {
-      "id": "b65afac369e8",
-      "categoria": "Criptomonedas",
-      "titulo": "Ciudadela Interior XIII: el regalo que nadie puede detener",
-      "resumen": "Millones de familias pasarán esta Navidad partidas por la migración, y entre ellas viaja un regalo que necesita permisos para llegar. O no... La nota Ciudadela Interior XIII: el regalo que nadie puede detener se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Millones de familias pasarán esta Navidad partidas por la migración, y entre ellas viaja un regalo que necesita permisos para llegar. O no... La nota Ciudadela Interior XIII: el regalo que nadie puede detener se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/opinion/ciudadela-interior-xiii-regalo-que-nadie-puede-detener/",
-      "url_original": "https://www.criptonoticias.com/opinion/ciudadela-interior-xiii-regalo-que-nadie-puede-detener/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-21 22:00",
-      "timestamp": 1797890400
-    },
-    {
-      "id": "fbecd53bce09",
-      "categoria": "Criptomonedas",
-      "titulo": "Los modelos de IA ponen en duda que los pagos agénticos cobren impulso en 2027",
-      "resumen": "Una investigación de HashKey y académicos de Hong Kong apunta a la incertidumbre sobre la demanda empresarial, el uso recurrente y el ahorro de costos derivado de los pagos autónomos.",
-      "contenido": "Una investigación de HashKey y académicos de Hong Kong apunta a la incertidumbre sobre la demanda empresarial, el uso recurrente y el ahorro de costos derivado de los pagos autónomos.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg",
-      "fecha": "2026-12-21 21:00",
-      "timestamp": 1797886829
-    },
-    {
-      "id": "e7024eb9f9f8",
-      "categoria": "Criptomonedas",
-      "titulo": "JPMorgan amplía los servicios de depósitos en blockchain a prestamistas japoneses: informe",
-      "resumen": "La medida amplía el acceso a Kinexys en Japón, donde JPMorgan ya ha ofrecido servicios de pagos basados en blockchain a clientes corporativos.",
-      "contenido": "La medida amplía el acceso a Kinexys en Japón, donde JPMorgan ya ha ofrecido servicios de pagos basados en blockchain a clientes corporativos.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png",
-      "fecha": "2026-12-21 20:38",
-      "timestamp": 1797885515
-    },
-    {
-      "id": "d32b4857c8ca",
-      "categoria": "Criptomonedas",
-      "titulo": "Tres propuestas buscan preparar las wallets de Bitcoin para la era postcuántica",
-      "resumen": "Las iniciativas en Delving Bitcoin abordan retos operativos como el tamaño de firmas, la lectura de códigos QR y la custodia de claves. La nota Tres propuestas buscan preparar las wallets de Bitcoin para la era postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Las iniciativas en Delving Bitcoin abordan retos operativos como el tamaño de firmas, la lectura de códigos QR y la custodia de claves. La nota Tres propuestas buscan preparar las wallets de Bitcoin para la era postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/tres-propuestas-buscan-preparar-wallets-bitcoin-era-postcuantica/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/tres-propuestas-buscan-preparar-wallets-bitcoin-era-postcuantica/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-21 20:23",
-      "timestamp": 1797884620
     },
     {
       "id": "5749f69c8b8b",
@@ -209,19 +222,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-21 14:03",
       "timestamp": 1797861826
-    },
-    {
-      "id": "ef5394eabfca",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Lang Son tiene como objetivo crear valor práctico a partir de la innovación y la transformación digital.",
-      "resumen": "Lang Son tiene como objetivo crear valor práctico a partir de la innovación y la transformación digital. Vietnam.vn",
-      "contenido": "Lang Son tiene como objetivo crear valor práctico a partir de la innovación y la transformación digital. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjFpMzFXdmx0UVVocmRvNlplbDRPRzJhNHRfR2pTVUs4dm1yNmdHNkhkUm91eUVubk9TanFtU19SLW5oR2xsdU5SYThERzJfSldpMjlubmNvcGFHVGcwVHlmdjJielFIYldCSVFBWUJpNTNBTk56WVEyd0REa3RDb0paWWI5aWY1ekR5VVRYTloza2JLWmwxakFaRlpsYmxfaWZjbld3?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjFpMzFXdmx0UVVocmRvNlplbDRPRzJhNHRfR2pTVUs4dm1yNmdHNkhkUm91eUVubk9TanFtU19SLW5oR2xsdU5SYThERzJfSldpMjlubmNvcGFHVGcwVHlmdjJielFIYldCSVFBWUJpNTNBTk56WVEyd0REa3RDb0paWWI5aWY1ekR5VVRYTloza2JLWmwxakFaRlpsYmxfaWZjbld3?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-21 08:54",
-      "timestamp": 1797843268
     },
     {
       "id": "0d52e70d8917",
@@ -419,19 +419,6 @@
       "timestamp": 1789542000
     },
     {
-      "id": "5eb53b923018",
-      "categoria": "Datos Curiosos",
-      "titulo": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible",
-      "resumen": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
-      "contenido": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
-      "fuente": "República de Corrientes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-17 07:00",
-      "timestamp": 1786950000
-    },
-    {
       "id": "ba343e9cecc9",
       "categoria": "Datos Curiosos",
       "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
@@ -443,6 +430,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-31 07:00",
       "timestamp": 1785481200
+    },
+    {
+      "id": "085e43f20c6e",
+      "categoria": "Datos Curiosos",
+      "titulo": "Mejores curiosidades de películas de Spider-Man del MCU",
+      "resumen": "Mejores curiosidades de películas de Spider-Man del MCU Atomix",
+      "contenido": "Mejores curiosidades de películas de Spider-Man del MCU Atomix",
+      "fuente": "Atomix",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYVRYSk1lNlNMQTlMVDVvN3h2LUdEeWE1ekpBeXJSU3lDZ2luaGYzOUZWNDhhRERjNllldUo4NTBWaTl2VlJxSm1zaDFZVVh5SWtpeWx4Yl9ZYlZ2dnlyZDI2LTZaNGZZb01PY2R0bjkyOW5vaVU1UFBoU0hJZw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYVRYSk1lNlNMQTlMVDVvN3h2LUdEeWE1ekpBeXJSU3lDZ2luaGYzOUZWNDhhRERjNllldUo4NTBWaTl2VlJxSm1zaDFZVVh5SWtpeWx4Yl9ZYlZ2dnlyZDI2LTZaNGZZb01PY2R0bjkyOW5vaVU1UFBoU0hJZw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-07-29 07:00",
+      "timestamp": 1785308400
     },
     {
       "id": "f17650f82309",
