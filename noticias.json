@@ -1,7 +1,111 @@
 {
-  "ultima_actualizacion": "2026-12-23 01:57 UTC",
+  "ultima_actualizacion": "2026-12-23 08:32 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "a564a9283bae",
+      "categoria": "Biotecnología",
+      "titulo": "Nos estábamos perdiendo gran parte del paisaje",
+      "resumen": "Nos estábamos perdiendo gran parte del paisaje Genotipia",
+      "contenido": "Nos estábamos perdiendo gran parte del paisaje Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GTHVZWWl4U3l6THZHa2JKVDMzUXNHWWxQRG9YcmdZRzlOeHl4d3kyZ2tUVnBVVTMxYXRoeGpFRWRkd0hIZUpPaGdFSFFXZGstbERtQXVlZGFaeGFBNEJUWWlXajU?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GTHVZWWl4U3l6THZHa2JKVDMzUXNHWWxQRG9YcmdZRzlOeHl4d3kyZ2tUVnBVVTMxYXRoeGpFRWRkd0hIZUpPaGdFSFFXZGstbERtQXVlZGFaeGFBNEJUWWlXajU?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 08:21",
+      "timestamp": 1798014082
+    },
+    {
+      "id": "d0dc8811c33d",
+      "categoria": "Nuevo Software",
+      "titulo": "Arnold Schwarzenegger, actor: “Todo el mundo debería levantar cargas más pesadas al menos una o dos veces por semana”",
+      "resumen": "Arnold Schwarzenegger ha mantenido sus entrenamientos con pesas a sus 79 años de edad . Ha sido protagonista de películas como “Terminator”, “Depredador” o “Comando” e incluso ha ganado siete veces el título de Mr. Olympia. En su boletín Arnold’s Pump Club , su equipo recomienda utilizar más peso en nuestros...",
+      "contenido": "Arnold Schwarzenegger ha mantenido sus entrenamientos con pesas a sus 79 años de edad . Ha sido protagonista de películas como “Terminator”, “Depredador” o “Comando” e incluso ha ganado siete veces el título de Mr. Olympia. En su boletín Arnold’s Pump Club , su equipo recomienda utilizar más peso en nuestros...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/celebrities/arnold-schwarzenegger-actor-todo-mundo-deberia-levantar-cargas-pesadas-al-dos-veces-semana",
+      "url_original": "https://www.genbeta.com/celebrities/arnold-schwarzenegger-actor-todo-mundo-deberia-levantar-cargas-pesadas-al-dos-veces-semana",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 09:01",
+      "timestamp": 1798012872
+    },
+    {
+      "id": "f3fd73d9ef32",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Hollow Knight: Silksong tendrá otra expansión gratuita en 2027 y recuperará a un personaje que lleva ocho años esperando",
+      "resumen": "Si alguien pensaba que Team Cherry iba a tomarse un descanso después del lanzamiento de la primera expansión de Hollow Knight: Silksong, parece que tendrá que esperar. El estudio australiano acaba de anunciar Steelslayer , un segundo DLC que llegará en 2027 y que, al igual que el anterior, será completamente...",
+      "contenido": "Si alguien pensaba que Team Cherry iba a tomarse un descanso después del lanzamiento de la primera expansión de Hollow Knight: Silksong, parece que tendrá que esperar. El estudio australiano acaba de anunciar Steelslayer , un segundo DLC que llegará en 2027 y que, al igual que el anterior, será completamente...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/juegos/segunda-expansion-hollow-knight-silksong-steelslayer/",
+      "url_original": "https://hardzone.es/noticias/juegos/segunda-expansion-hollow-knight-silksong-steelslayer/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 07:24",
+      "timestamp": 1798010678
+    },
+    {
+      "id": "698fa6a2dc9a",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Eliminar los obstáculos y promover el desarrollo de la ciencia, la tecnología, la innovación y la transformación digital en Dak Lak.",
+      "resumen": "Eliminar los obstáculos y promover el desarrollo de la ciencia, la tecnología, la innovación y la transformación digital en Dak Lak. Vietnam.vn",
+      "contenido": "Eliminar los obstáculos y promover el desarrollo de la ciencia, la tecnología, la innovación y la transformación digital en Dak Lak. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnktbjlReFRKa1lIQnpyYTQ1X0tJeGYwcjh4VVZBc2JJMVZIaUJnSllxUTd4UWJycy1MeVh0UVhGZEtRWE5ROFJya09VLVVyV0FtUTI1YWF6UUE5MEdoZFZmalBJdFNuZ1hHUDdFMFpuMmVuRDJkUXNybGNGeDJvSkpfNGtWX01NNGdjZVdEYmNCNmlMWXFVSFVwa1ZKNVhHME9rNXpHZG9XWjF6R29vNkhScGFzTm1UcUxVSE5RWmZfY1NPRjhhSVdScXlIdw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnktbjlReFRKa1lIQnpyYTQ1X0tJeGYwcjh4VVZBc2JJMVZIaUJnSllxUTd4UWJycy1MeVh0UVhGZEtRWE5ROFJya09VLVVyV0FtUTI1YWF6UUE5MEdoZFZmalBJdFNuZ1hHUDdFMFpuMmVuRDJkUXNybGNGeDJvSkpfNGtWX01NNGdjZVdEYmNCNmlMWXFVSFVwa1ZKNVhHME9rNXpHZG9XWjF6R29vNkhScGFzTm1UcUxVSE5RWmZfY1NPRjhhSVdScXlIdw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 07:13",
+      "timestamp": 1798010012
+    },
+    {
+      "id": "766edb98c376",
+      "categoria": "Nueva Tecnología",
+      "titulo": "La nueva Retroid Pocket Flip 3 apuesta por el diseño retro de concha y estrena botones adicionales",
+      "resumen": "Retroid está trabajando en una nueva consola retro portátil que recupera uno de los formatos más queridos de los usuarios: el diseño plegable de concha . Estamos hablando de la Retroid Pocket Flip 3 , una consola que acaba de mostrar sus primeras fotografías reales y que llega con cambios en su diseño, nuevos...",
+      "contenido": "Retroid está trabajando en una nueva consola retro portátil que recupera uno de los formatos más queridos de los usuarios: el diseño plegable de concha . Estamos hablando de la Retroid Pocket Flip 3 , una consola que acaba de mostrar sus primeras fotografías reales y que llega con cambios en su diseño, nuevos...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/equipos/retroid-pocket-flip-fotos-diseno-colores/",
+      "url_original": "https://hardzone.es/noticias/equipos/retroid-pocket-flip-fotos-diseno-colores/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 06:55",
+      "timestamp": 1798008917
+    },
+    {
+      "id": "6dedbbb0c1db",
+      "categoria": "Criptomonedas",
+      "titulo": "Esto es lo que ocurrió hoy en el mundo cripto",
+      "resumen": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
+      "contenido": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+      "fecha": "2026-12-23 05:57",
+      "timestamp": 1798005442
+    },
+    {
+      "id": "bf047345a320",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Secretario General y Presidente: Debemos ayudar a la mayoría de la gente a aprender a usar la inteligencia artificial.",
+      "resumen": "Secretario General y Presidente: Debemos ayudar a la mayoría de la gente a aprender a usar la inteligencia artificial. Vietnam.vn",
+      "contenido": "Secretario General y Presidente: Debemos ayudar a la mayoría de la gente a aprender a usar la inteligencia artificial. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGxadURuMm91MDZFcnhhWjZfM3MwellHZVA1ZWJGYkMtLTlrZlQ4R3ZrcndvUmhTd2pJRDRKZDliYkdMY05UQWdyUFpxd2dIeHUwOU1VNVg0NDE2NnZPUnpRYmlha2lZMVhBeXY4MFJFdUVKUDRWai1fU2ZFU0xFLUE0VTlHN3M4dnVrbGN6VjZFVk51QV9kb0wwdENrcnJhMlR4am9Mc0V4RFhhT3ZR?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGxadURuMm91MDZFcnhhWjZfM3MwellHZVA1ZWJGYkMtLTlrZlQ4R3ZrcndvUmhTd2pJRDRKZDliYkdMY05UQWdyUFpxd2dIeHUwOU1VNVg0NDE2NnZPUnpRYmlha2lZMVhBeXY4MFJFdUVKUDRWai1fU2ZFU0xFLUE0VTlHN3M4dnVrbGN6VjZFVk51QV9kb0wwdENrcnJhMlR4am9Mc0V4RFhhT3ZR?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 05:03",
+      "timestamp": 1798002224
+    },
+    {
+      "id": "8b0d0798b5a8",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "La ciencia y la tecnología marcan un año de progreso.",
+      "resumen": "La ciencia y la tecnología marcan un año de progreso. Vietnam.vn",
+      "contenido": "La ciencia y la tecnología marcan un año de progreso. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjdlcxVzZ0WVE1OU82NTREcHZJZEdiZllaM0VINkNhU1JrblIyQ3FZa2h5XzE3X1ZSTXFxQjJDRDVUMkdROG5FX1k0dkx4cXN0U2ltTnFrUzRUd2QyOG1EOEI3cURSeXYyVk5ZX2RqM2FqM3BkZEpMYmNKRXc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjdlcxVzZ0WVE1OU82NTREcHZJZEdiZllaM0VINkNhU1JrblIyQ3FZa2h5XzE3X1ZSTXFxQjJDRDVUMkdROG5FX1k0dkx4cXN0U2ltTnFrUzRUd2QyOG1EOEI3cURSeXYyVk5ZX2RqM2FqM3BkZEpMYmNKRXc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-23 01:12",
+      "timestamp": 1797988324
+    },
     {
       "id": "4094dc12883d",
       "categoria": "Criptomonedas",
@@ -42,69 +146,30 @@
       "timestamp": 1797983925
     },
     {
-      "id": "283e96249e03",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "#EnVideo📹| Ministro de Ciencia y Tecnología, Yván Gil, aseguró que Venezuela cuenta con una red climatológica integrada por el #INAMEH...",
-      "resumen": "#EnVideo📹| Ministro de Ciencia y Tecnología, Yván Gil, aseguró que Venezuela cuenta con una red climatológica integrada por el #INAMEH estaciones meteorológicas de la Fuerza Aérea, el Instituto Nacional de Investigaciones Agrícolas #INIA y otros siste Instagram",
-      "contenido": "#EnVideo📹| Ministro de Ciencia y Tecnología, Yván Gil, aseguró que Venezuela cuenta con una red climatológica integrada por el #INAMEH estaciones meteorológicas de la Fuerza Aérea, el Instituto Nacional de Investigaciones Agrícolas #INIA y otros siste Instagram",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oalU5d3JYUTlETjEzSmNFS3Y2LXJTYldHc0JKd0RWd0NUdEdaTEFtaFRBNC1lOXVBX1dXekJoNlV1OEtDQW9VNG1KSUphMG1xQ3RBSm53?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oalU5d3JYUTlETjEzSmNFS3Y2LXJTYldHc0JKd0RWd0NUdEdaTEFtaFRBNC1lOXVBX1dXekJoNlV1OEtDQW9VNG1KSUphMG1xQ3RBSm53?oc=5",
+      "id": "c34f2afb5caa",
+      "categoria": "Criptomonedas",
+      "titulo": "Bitcoin sorprende con un repunte del 7% tras publicación de Anthropic sobre defensas poscuánticas",
+      "resumen": "La protección contra la cuántica podría tener un precio inesperado: menos transacciones, más recursos y nuevos desafíos de seguridad. La nota Bitcoin sorprende con un repunte del 7% tras publicación de Anthropic sobre defensas poscuánticas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "contenido": "La protección contra la cuántica podría tener un precio inesperado: menos transacciones, más recursos y nuevos desafíos de seguridad. La nota Bitcoin sorprende con un repunte del 7% tras publicación de Anthropic sobre defensas poscuánticas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-sorprende-repunte-7-tras-publicacion-anthropic-sobre/",
+      "url_original": "https://www.criptonoticias.com/mercados/bitcoin-sorprende-repunte-7-tras-publicacion-anthropic-sobre/",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 23:41",
-      "timestamp": 1797982903
-    },
-    {
-      "id": "6df75f925bd4",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "El ICCTI presentó el balance anual de su trabajo en ciencia, tecnología y desarrollo productivo",
-      "resumen": "El ICCTI presentó el balance anual de su trabajo en ciencia, tecnología y desarrollo productivo BARRANQUERAS ONLINE",
-      "contenido": "El ICCTI presentó el balance anual de su trabajo en ciencia, tecnología y desarrollo productivo BARRANQUERAS ONLINE",
-      "fuente": "BARRANQUERAS ONLINE",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbXhjdXJGZVJfTFFlU0JmZ0pQS0J3Vl9sS01tRXduR3pKUHlhTWp3dVpkbjI1bldNSXJLZ1dUT1Y0aEg1c1dPc0RTd05FdW1BbWMxTDF2M1BFakR0cHNfNEtCWEU3ZVFCSG5Eb3RQcVRNTHpxMjVKMnN2cWN4ZlJrZGxseEtYU3Q1TGhQTS1UZFh3SVA1NDUtLVM4RnlrRnNRek1xZ3pqdUptMUV1eGpLNmZEMTJwTzdmTmluSVdPTW9ZcXRrNkxaVg?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbXhjdXJGZVJfTFFlU0JmZ0pQS0J3Vl9sS01tRXduR3pKUHlhTWp3dVpkbjI1bldNSXJLZ1dUT1Y0aEg1c1dPc0RTd05FdW1BbWMxTDF2M1BFakR0cHNfNEtCWEU3ZVFCSG5Eb3RQcVRNTHpxMjVKMnN2cWN4ZlJrZGxseEtYU3Q1TGhQTS1UZFh3SVA1NDUtLVM4RnlrRnNRek1xZ3pqdUptMUV1eGpLNmZEMTJwTzdmTmluSVdPTW9ZcXRrNkxaVg?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 23:26",
-      "timestamp": 1797981960
+      "fecha": "2026-12-22 23:50",
+      "timestamp": 1797983400
     },
     {
       "id": "795d948a4621",
       "categoria": "Criptomonedas",
-      "titulo": "El exchange de criptomonedas Paribu suspende los retiros tras un incidente en su billetera caliente",
-      "resumen": "El fundador de Paribu, Yasin Oral, afirmó que los fondos de los clientes están seguros y que la mayoría de sus activos se almacenan en billeteras frías.",
-      "contenido": "El fundador de Paribu, Yasin Oral, afirmó que los fondos de los clientes están seguros y que la mayoría de sus activos se almacenan en billeteras frías.",
+      "titulo": "El exchange cripto Paribu cubrirá las pérdidas tras el robo de su billetera caliente",
+      "resumen": "Paribu confirmó que el incidente involucró retiros no autorizados y se comprometió a cubrir todas las pérdidas.",
+      "contenido": "Paribu confirmó que el incidente involucró retiros no autorizados y se comprometió a cubrir todas las pérdidas.",
       "fuente": "es.cointelegraph.com",
       "url": "https://cointelegraph.es/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "url_original": "https://cointelegraph.es/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg",
       "fecha": "2026-12-22 23:02",
       "timestamp": 1797980548
-    },
-    {
-      "id": "6dedbbb0c1db",
-      "categoria": "Criptomonedas",
-      "titulo": "Esto es lo que ocurrió hoy en el mundo cripto",
-      "resumen": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
-      "contenido": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-      "fecha": "2026-12-22 22:41",
-      "timestamp": 1797979282
-    },
-    {
-      "id": "16d503a50ba2",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Aportan científicos avileños tecnologías para el desarrollo sostenible -",
-      "resumen": "Aportan científicos avileños tecnologías para el desarrollo sostenible - Radio Rebelde -",
-      "contenido": "Aportan científicos avileños tecnologías para el desarrollo sostenible - Radio Rebelde -",
-      "fuente": "Radio Rebelde -",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2dYb3FYOWxOZzBoRE4zU2xSX3NQbkRabzl1LUx2NWtIMkhFOGduTmhENDBzQ1IyQUIzV0xXMDlHYm90MUUtMHJhZVZrbUtkMXNSdGowSm56dTBRQVJ6UWFqbDRueFhidWtnMWo5S2dIQWpoLWtrV3RNRjIyQ1lsVlhDb3NuQW9pMkZLdXloU04wSlZhUFZhWmE1Y09EemdTbC1vN29mb2NmTEhE?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2dYb3FYOWxOZzBoRE4zU2xSX3NQbkRabzl1LUx2NWtIMkhFOGduTmhENDBzQ1IyQUIzV0xXMDlHYm90MUUtMHJhZVZrbUtkMXNSdGowSm56dTBRQVJ6UWFqbDRueFhidWtnMWo5S2dIQWpoLWtrV3RNRjIyQ1lsVlhDb3NuQW9pMkZLdXloU04wSlZhUFZhWmE1Y09EemdTbC1vN29mb2NmTEhE?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 22:18",
-      "timestamp": 1797977882
     },
     {
       "id": "5de3b7c0a912",
@@ -131,19 +196,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-22 21:29",
       "timestamp": 1797974988
-    },
-    {
-      "id": "3d3530a33f53",
-      "categoria": "Criptomonedas",
-      "titulo": "El paternalismo divide a quienes buscan proteger a Bitcoin de un robo de firmas",
-      "resumen": "Algunos desarrolladores quieren que las direcciones nuevas admitan la firma actual, mientras que otros prefieren omitirla por una firma más fuerte. La nota El paternalismo divide a quienes buscan proteger a Bitcoin de un robo de firmas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "contenido": "Algunos desarrolladores quieren que las direcciones nuevas admitan la firma actual, mientras que otros prefieren omitirla por una firma más fuerte. La nota El paternalismo divide a quienes buscan proteger a Bitcoin de un robo de firmas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/paternalismo-criptografia-bitcoin-cuantica-desarrolladores/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/paternalismo-criptografia-bitcoin-cuantica-desarrolladores/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 21:27",
-      "timestamp": 1797974863
     },
     {
       "id": "bef75f1358fb",
@@ -224,45 +276,6 @@
       "timestamp": 1797958510
     },
     {
-      "id": "51a4001fba3f",
-      "categoria": "Nuevo Software",
-      "titulo": "Li Ping, experta en medicina tradicional china: «Desayunar pan con jamón y una siesta española son una rutina buenísima de salud»",
-      "resumen": "Hace casi cuatro décadas que Li Ping se instaló en Barcelona, donde compagina su trabajo como acupuntora con la enseñanza de la medicina tradicional china. En este tiempo ha ido incorporando algunas costumbres españolas, especialmente en lo que respecta a la alimentación. Hay otras, como sentarse a cenar a las diez...",
-      "contenido": "Hace casi cuatro décadas que Li Ping se instaló en Barcelona, donde compagina su trabajo como acupuntora con la enseñanza de la medicina tradicional china. En este tiempo ha ido incorporando algunas costumbres españolas, especialmente en lo que respecta a la alimentación. Hay otras, como sentarse a cenar a las diez...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/li-ping-experta-medicina-tradicional-china-desayunar-pan-jamon-siesta-espanola-rutina-buenisima-salud",
-      "url_original": "https://www.genbeta.com/actualidad/li-ping-experta-medicina-tradicional-china-desayunar-pan-jamon-siesta-espanola-rutina-buenisima-salud",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 17:01",
-      "timestamp": 1797955273
-    },
-    {
-      "id": "a9053aa08f2b",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Killzone 2 vuelve por sorpresa: un port no oficial lo lleva a PC superando los 200 FPS a 4K",
-      "resumen": "Uno de los juegos exclusivos de PS3 con mayor éxito fue Killzone 2 , sin embargo, no pudimos jugarlo nunca en otras consolas y plataformas, por lo que se quedó en el olvido. O al menos hasta hoy, donde un port no oficial lo lleva a PCs con gráficos y rendimiento excelente. En el día de hoy veremos bien cómo...",
-      "contenido": "Uno de los juegos exclusivos de PS3 con mayor éxito fue Killzone 2 , sin embargo, no pudimos jugarlo nunca en otras consolas y plataformas, por lo que se quedó en el olvido. O al menos hasta hoy, donde un port no oficial lo lleva a PCs con gráficos y rendimiento excelente. En el día de hoy veremos bien cómo...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/killzone-2-port-pc-200fps-4k/",
-      "url_original": "https://hardzone.es/noticias/juegos/killzone-2-port-pc-200fps-4k/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 15:24",
-      "timestamp": 1797953093
-    },
-    {
-      "id": "d534f862b286",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Un fan utiliza IA para recuperar en Final Fantasy VII Rebirth el sistema de invocaciones de 1997",
-      "resumen": "Y es que la IA no es solo una herramienta que nos permita crear juegos desde cero, sino que también nos ayuda a modificar los existentes, como se le habría ocurrido a este usuario, el cual habría creado un mod para recuperar en Final Fantasy VII Rebirth el sistema de invocaciones que tenía el original de 1997 ....",
-      "contenido": "Y es que la IA no es solo una herramienta que nos permita crear juegos desde cero, sino que también nos ayuda a modificar los existentes, como se le habría ocurrido a este usuario, el cual habría creado un mod para recuperar en Final Fantasy VII Rebirth el sistema de invocaciones que tenía el original de 1997 ....",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/final-fantasy-vii-rebirth-mod-sistema-invocaciones-1997/",
-      "url_original": "https://hardzone.es/noticias/juegos/final-fantasy-vii-rebirth-mod-sistema-invocaciones-1997/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-22 14:02",
-      "timestamp": 1797948137
-    },
-    {
       "id": "ab9723f7fcfb",
       "categoria": "Juegos y Reseñas",
       "titulo": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera",
@@ -300,6 +313,32 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-08 08:00",
       "timestamp": 1796716800
+    },
+    {
+      "id": "64660c87136e",
+      "categoria": "Biotecnología",
+      "titulo": "Dulce Iborra",
+      "resumen": "Dulce Iborra Genotipia",
+      "contenido": "Dulce Iborra Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ycEFuX0wteVZ5V1E0R2N0SzJTZGZpQzRHWEZsTFJ5MHNYWVd0cU14NmRwdTJ2bUxUOHhnZS10S2R6MHdXX1pfajJFMkY2Zms2OGtOUkoyZVV4U0h0X1BUQ0RGYzRBOVhK?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ycEFuX0wteVZ5V1E0R2N0SzJTZGZpQzRHWEZsTFJ5MHNYWVd0cU14NmRwdTJ2bUxUOHhnZS10S2R6MHdXX1pfajJFMkY2Zms2OGtOUkoyZVV4U0h0X1BUQ0RGYzRBOVhK?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-03 08:00",
+      "timestamp": 1796284800
+    },
+    {
+      "id": "b3b413f766a6",
+      "categoria": "Biotecnología",
+      "titulo": "Nicaragua se adhiere al Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología",
+      "resumen": "Nicaragua se adhiere al Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología El 19 Digital",
+      "contenido": "Nicaragua se adhiere al Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología El 19 Digital",
+      "fuente": "El 19 Digital",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWx0UldmQzNXUjNac1lDTWkzZVF6THQ0bFJoZVF2RXVJNVpqMzQzR3ZNaE5rWVFNb3A4N0NkVHRFVnk1YnJoV1JQTzh2Qm00VjFkaXVXWTVOdTROUE81bU9YQ2RBYVFuaDJaa29BOEQ4RmVlaUczbkQxaW5VMTMyNGl4UFVVOWs4cFRCdU9mZmlZS255eTBZbjFST1RjZUotclFHc0VyTVZUeU9CU0tWUnFkeDE0OVY4ZXlnVk1qcF8ySFNMb2YxMTNoNTduMU5DTThySWwwYm9vQjVvaFE?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWx0UldmQzNXUjNac1lDTWkzZVF6THQ0bFJoZVF2RXVJNVpqMzQzR3ZNaE5rWVFNb3A4N0NkVHRFVnk1YnJoV1JQTzh2Qm00VjFkaXVXWTVOdTROUE81bU9YQ2RBYVFuaDJaa29BOEQ4RmVlaUczbkQxaW5VMTMyNGl4UFVVOWs4cFRCdU9mZmlZS255eTBZbjFST1RjZUotclFHc0VyTVZUeU9CU0tWUnFkeDE0OVY4ZXlnVk1qcF8ySFNMb2YxMTNoNTduMU5DTThySWwwYm9vQjVvaFE?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-03 08:00",
+      "timestamp": 1796284800
     },
     {
       "id": "b2b93818a90b",
@@ -380,32 +419,6 @@
       "timestamp": 1793779200
     },
     {
-      "id": "1115e4501a38",
-      "categoria": "Biotecnología",
-      "titulo": "Biotecnología e IA: tres valores para seguir la transformación de la medicina",
-      "resumen": "Biotecnología e IA: tres valores para seguir la transformación de la medicina Bolsamania",
-      "contenido": "Biotecnología e IA: tres valores para seguir la transformación de la medicina Bolsamania",
-      "fuente": "Bolsamania",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZElCQkJMZS1JR1dEbzIyZnJrRlhydU9OMDFpRWdZRTN4enpicEhmbDFBOGNPYTJadmRyYWxzOWdkMXNibmoyOGdHQjh1ZnVCNlFoX0poN1FFdVRacVpyX0VWeGxMLWJyUzU0R3JoZVkxeno0V1BBQkxpUTlVUDlQVlA4ZjlMTTBmWDJDTFVPUzUxLWlvQW5tUTFWcEJPN3BxdnAyUk43TGdkbUcwRm9hai00MV9ZaGdMcUhRedIBwgFBVV95cUxPVzBDWEw5V2V3VzRoaG5lbkx4SjJVbVV3NDlnR2JxRVg0cDVOUGpZbFJ4enphZi1yMmdmTUdzWmtlWkYyRVd3d3ZhR0hPNnpuRGdvYm5qS3hwNzhaT3ZaX2lxaU5jWW9lZzR6a2JScTNDWTVsVk9GTUdMd3BBV0FDVUtaMEZNRGNOS3VXclVQdkFwR3hrOFpmdUdXdF84R01GYjIyVEJkYlB1VURya2tiQkdwZGdTTE5qQ3l1VDNqdTBvQQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZElCQkJMZS1JR1dEbzIyZnJrRlhydU9OMDFpRWdZRTN4enpicEhmbDFBOGNPYTJadmRyYWxzOWdkMXNibmoyOGdHQjh1ZnVCNlFoX0poN1FFdVRacVpyX0VWeGxMLWJyUzU0R3JoZVkxeno0V1BBQkxpUTlVUDlQVlA4ZjlMTTBmWDJDTFVPUzUxLWlvQW5tUTFWcEJPN3BxdnAyUk43TGdkbUcwRm9hai00MV9ZaGdMcUhRedIBwgFBVV95cUxPVzBDWEw5V2V3VzRoaG5lbkx4SjJVbVV3NDlnR2JxRVg0cDVOUGpZbFJ4enphZi1yMmdmTUdzWmtlWkYyRVd3d3ZhR0hPNnpuRGdvYm5qS3hwNzhaT3ZaX2lxaU5jWW9lZzR6a2JScTNDWTVsVk9GTUdMd3BBV0FDVUtaMEZNRGNOS3VXclVQdkFwR3hrOFpmdUdXdF84R01GYjIyVEJkYlB1VURya2tiQkdwZGdTTE5qQ3l1VDNqdTBvQQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-29 07:00",
-      "timestamp": 1793257200
-    },
-    {
-      "id": "ec41c8457687",
-      "categoria": "Biotecnología",
-      "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
-      "resumen": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
-      "contenido": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
-      "fuente": "IM Médico",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-20 07:00",
-      "timestamp": 1792479600
-    },
-    {
       "id": "46c53fdaa8a2",
       "categoria": "Datos Curiosos",
       "titulo": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia",
@@ -419,17 +432,17 @@
       "timestamp": 1789542000
     },
     {
-      "id": "4487236946f0",
-      "categoria": "Biotecnología",
-      "titulo": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA",
-      "resumen": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
-      "contenido": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
-      "fuente": "Red Uno",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
+      "id": "5eb53b923018",
+      "categoria": "Datos Curiosos",
+      "titulo": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible",
+      "resumen": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
+      "contenido": "Curiosidades de la WWII: el mito de la zanahoria y la guerra invisible República de Corrientes",
+      "fuente": "República de Corrientes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjJDejg0NGNPZE1DdmR5SVQ3SnZoUnNpS2FKUWV3LWZhUjhVTGZvVXNyMlNnM1ZUR29jM2pVY1NUUWtDaWNGYXRobEJZR0RfRjhuZWxaZDV0cVAyNE9wdDQ5ejhaRmEyVVFRbDlWcGFHZ2JLdVYwRC1xdW5DNlIzSXRNbm13TnRjR2RNeTdNVzFfSk9mUnFiRXJTZWs2aUgzUlEtSFM4WW9QX0xodm8yaDZtdw?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-23 07:00",
-      "timestamp": 1787468400
+      "fecha": "2026-08-17 07:00",
+      "timestamp": 1786950000
     },
     {
       "id": "ba343e9cecc9",
@@ -443,19 +456,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-31 07:00",
       "timestamp": 1785481200
-    },
-    {
-      "id": "085e43f20c6e",
-      "categoria": "Datos Curiosos",
-      "titulo": "Mejores curiosidades de películas de Spider-Man del MCU",
-      "resumen": "Mejores curiosidades de películas de Spider-Man del MCU Atomix",
-      "contenido": "Mejores curiosidades de películas de Spider-Man del MCU Atomix",
-      "fuente": "Atomix",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYVRYSk1lNlNMQTlMVDVvN3h2LUdEeWE1ekpBeXJSU3lDZ2luaGYzOUZWNDhhRERjNllldUo4NTBWaTl2VlJxSm1zaDFZVVh5SWtpeWx4Yl9ZYlZ2dnlyZDI2LTZaNGZZb01PY2R0bjkyOW5vaVU1UFBoU0hJZw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYVRYSk1lNlNMQTlMVDVvN3h2LUdEeWE1ekpBeXJSU3lDZ2luaGYzOUZWNDhhRERjNllldUo4NTBWaTl2VlJxSm1zaDFZVVh5SWtpeWx4Yl9ZYlZ2dnlyZDI2LTZaNGZZb01PY2R0bjkyOW5vaVU1UFBoU0hJZw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-29 07:00",
-      "timestamp": 1785308400
     }
   ]
 }
