@@ -1,7 +1,46 @@
 {
-  "ultima_actualizacion": "2026-12-24 19:47 UTC",
+  "ultima_actualizacion": "2026-12-24 23:54 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "0245b52a01a2",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Eliminar los obstáculos institucionales para permitir que la tecnología impulse un crecimiento sostenible.",
+      "resumen": "Eliminar los obstáculos institucionales para permitir que la tecnología impulse un crecimiento sostenible. Vietnam.vn",
+      "contenido": "Eliminar los obstáculos institucionales para permitir que la tecnología impulse un crecimiento sostenible. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkhHNTZCTnlZemtpN1h0ZU8yT0xlUGo3NWIxNVdmTmNYVjRMbXpnLXE5TFYteEkyeHBzMUxPTk9JQ1B1ajlLRlF6VlNlbVkwVVpiRUVVeVZTWms3X1BtY3ZTYlN5SXVYN3lCYzY3eWVkcllUanF6VVUxWXZRazJjV0NLY3R6ZVNkaFNvWlkzOHQ1dUU?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVkhHNTZCTnlZemtpN1h0ZU8yT0xlUGo3NWIxNVdmTmNYVjRMbXpnLXE5TFYteEkyeHBzMUxPTk9JQ1B1ajlLRlF6VlNlbVkwVVpiRUVVeVZTWms3X1BtY3ZTYlN5SXVYN3lCYzY3eWVkcllUanF6VVUxWXZRazJjV0NLY3R6ZVNkaFNvWlkzOHQ1dUU?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-24 23:31",
+      "timestamp": 1798155104
+    },
+    {
+      "id": "fcee1a2c30f6",
+      "categoria": "Nuevo Software",
+      "titulo": "¡Feliz Navidad!",
+      "resumen": "Dejamos por un momento la actualidad a un lado para cumplir con una de las tradiciones de MuyLinux: felicitaros la Navidad. Celebréis o no estas fiestas, esperamos que disfrutéis de estos días. Y hablando de tradiciones, recordad que nuestra encuesta de fin de año sigue en marcha. Tenéis hasta el 31 de diciembre...",
+      "contenido": "Dejamos por un momento la actualidad a un lado para cumplir con una de las tradiciones de MuyLinux: felicitaros la Navidad. Celebréis o no estas fiestas, esperamos que disfrutéis de estos días. Y hablando de tradiciones, recordad que nuestra encuesta de fin de año sigue en marcha. Tenéis hasta el 31 de diciembre...",
+      "fuente": "muylinux.com",
+      "url": "https://www.muylinux.com/2026/12/25/feliz-navidad-2026/",
+      "url_original": "https://www.muylinux.com/2026/12/25/feliz-navidad-2026/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-24 23:30",
+      "timestamp": 1798155004
+    },
+    {
+      "id": "e4241c1087bd",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Parece un mando de Xbox, pero basta con cambiar una pieza para convertirlo en un Steam Controller",
+      "resumen": "Si estás buscando un mando modular con múltiples funciones y compatible con bastantes dispositivos, el nuevo de JSAUX puede ser el ideal. Tiene un diseño muy parecido al de Xbox, aunque lo más curioso de todo es que no es compatible con esta consola. Por tanto, si por la imagen, querías un sustituto para tu mando...",
+      "contenido": "Si estás buscando un mando modular con múltiples funciones y compatible con bastantes dispositivos, el nuevo de JSAUX puede ser el ideal. Tiene un diseño muy parecido al de Xbox, aunque lo más curioso de todo es que no es compatible con esta consola. Por tanto, si por la imagen, querías un sustituto para tu mando...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/perifericos/mando-modulos-steam-controller-voidjoy-pro-elite-controller/",
+      "url_original": "https://hardzone.es/noticias/perifericos/mando-modulos-steam-controller-voidjoy-pro-elite-controller/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-24 19:55",
+      "timestamp": 1798142102
+    },
     {
       "id": "bd55499d1f22",
       "categoria": "Avances Tecnológicos",
@@ -146,6 +185,19 @@
       "timestamp": 1798129674
     },
     {
+      "id": "b8aee2fb6a39",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Mejorar la eficacia de la aplicación de la ciencia y la tecnología para promover el crecimiento.",
+      "resumen": "Mejorar la eficacia de la aplicación de la ciencia y la tecnología para promover el crecimiento. Vietnam.vn",
+      "contenido": "Mejorar la eficacia de la aplicación de la ciencia y la tecnología para promover el crecimiento. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVRHR2FCN21WaTZqaUlmVEJROXl4NXc0djFEckRHVU5aSDFsaE81bEZQODFFQjVmdUFqV1IxRFR3d1FNM2VObVRiZ0hHOXBzX1VGcENoM0lFdGRPZURUck1wUVBpbmZDSm1Bb29keHVSZEpkVXVyUV9GbDB6Zlk0VGtkNTRQM1pxQU52NG5XRnMtSTQwX2toMzl2VQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVRHR2FCN21WaTZqaUlmVEJROXl4NXc0djFEckRHVU5aSDFsaE81bEZQODFFQjVmdUFqV1IxRFR3d1FNM2VObVRiZ0hHOXBzX1VGcENoM0lFdGRPZURUck1wUVBpbmZDSm1Bb29keHVSZEpkVXVyUV9GbDB6Zlk0VGtkNTRQM1pxQU52NG5XRnMtSTQwX2toMzl2VQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-24 16:26",
+      "timestamp": 1798129603
+    },
+    {
       "id": "179947da028e",
       "categoria": "Nuevo Software",
       "titulo": "Soledad, tripulante de cabina de avión: “Yo era auxiliar de enfermería y cambié de profesión a los 50 años; nunca es tarde para hacer lo que...",
@@ -172,19 +224,6 @@
       "timestamp": 1798127066
     },
     {
-      "id": "17c648e4db29",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Representantes del Gobierno Nacional y la Alcaldía de Manizales conocieron las capacidades científicas y tecnológicas de Bios y sus aportes...",
-      "resumen": "Representantes del Gobierno Nacional y la Alcaldía de Manizales conocieron las capacidades científicas y tecnológicas de Bios y sus aportes al desarrollo del país. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️ Facebook",
-      "contenido": "Representantes del Gobierno Nacional y la Alcaldía de Manizales conocieron las capacidades científicas y tecnológicas de Bios y sus aportes al desarrollo del país. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️ Facebook",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbWZVb1RhTUs2VHliclhfTGtkdnpfUHdfZk5ZQklfbU9UdEl0WURMRTlOWlhmRVVfOHF0b2pzd2t3UzdRS1FVdGU1OWp4eWsxNFdSVEIzRC1PZkRGU3NOSHQ3cjMyRy1yQVBQbUVOTzFxdzBHd1dHdEJ1WWMyN2U5Nmd2UTRucGxWb21TN0xMbGxGM2h2akFUMTNlaG9nZHo4TFlhQkpCSG1YcVk3YmVUbFVEZEtNZHNnWVQ2MFIxSDZkYmhCLTAzNWp6VnFaSXhoeGVBVzVEMFZKckVhcV9RLXV4Ym9fMkZ4?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbWZVb1RhTUs2VHliclhfTGtkdnpfUHdfZk5ZQklfbU9UdEl0WURMRTlOWlhmRVVfOHF0b2pzd2t3UzdRS1FVdGU1OWp4eWsxNFdSVEIzRC1PZkRGU3NOSHQ3cjMyRy1yQVBQbUVOTzFxdzBHd1dHdEJ1WWMyN2U5Nmd2UTRucGxWb21TN0xMbGxGM2h2akFUMTNlaG9nZHo4TFlhQkpCSG1YcVk3YmVUbFVEZEtNZHNnWVQ2MFIxSDZkYmhCLTAzNWp6VnFaSXhoeGVBVzVEMFZKckVhcV9RLXV4Ym9fMkZ4?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-24 15:41",
-      "timestamp": 1798126901
-    },
-    {
       "id": "32384137ee72",
       "categoria": "Nueva Tecnología",
       "titulo": "Star Wars KOTOR 2 está cada vez más cerca de tener un remake dos décadas después de su lanzamiento",
@@ -196,19 +235,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-24 15:33",
       "timestamp": 1798126432
-    },
-    {
-      "id": "65b27e90ad2b",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Ciepe crea bioinsumo a partir del orégano para el control de plagas La División de Metrología de la Fundación Centro de Investigaciones del...",
-      "resumen": "Ciepe crea bioinsumo a partir del orégano para el control de plagas La División de Metrología de la Fundación Centro de Investigaciones del Estado para la Producción Agroindustrial (Ciepe) desarrolló durante 2026 un bioinsumo para el manejo de plagas, Instagram",
-      "contenido": "Ciepe crea bioinsumo a partir del orégano para el control de plagas La División de Metrología de la Fundación Centro de Investigaciones del Estado para la Producción Agroindustrial (Ciepe) desarrolló durante 2026 un bioinsumo para el manejo de plagas, Instagram",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnbGwzSXZ2UGpXdnRzLVdqdE94aEhpYnVackI3UlgzaUdEc0dhMkNXMlNxaktpQUZfaGNmZzlHZVhPYmVIZ0U2c0JnMEVJZ3p2d1E?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnbGwzSXZ2UGpXdnRzLVdqdE94aEhpYnVackI3UlgzaUdEc0dhMkNXMlNxaktpQUZfaGNmZzlHZVhPYmVIZ0U2c0JnMEVJZ3p2d1E?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-24 15:28",
-      "timestamp": 1798126119
     },
     {
       "id": "95b8731a40d3",
@@ -235,32 +261,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-24 14:03",
       "timestamp": 1798121007
-    },
-    {
-      "id": "fe24eba7ffd5",
-      "categoria": "Nuevo Software",
-      "titulo": "Expertos en nutrición concuerdan: a partir de los 50 años, el desayuno ideal es una tostada de pan de masa madre con huevo cocido y café con...",
-      "resumen": "Hay quienes llevan toda la vida desayunando unas tostadas con mantequilla y mermelada acompañadas de un café. No es necesario renunciar al pan conforme nos hacemos mayores, pero sí podemos cambiar lo que ponemos encima. A partir de los 50 años, prestar atención al consumo de proteínas cobra especial interés para...",
-      "contenido": "Hay quienes llevan toda la vida desayunando unas tostadas con mantequilla y mermelada acompañadas de un café. No es necesario renunciar al pan conforme nos hacemos mayores, pero sí podemos cambiar lo que ponemos encima. A partir de los 50 años, prestar atención al consumo de proteínas cobra especial interés para...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/actualidad/expertos-nutricion-concuerdan-a-partir-50-anos-desayuno-ideal-tostada-pan-masa-madre-huevo-cocido-cafe-leche-vegetal-azucar",
-      "url_original": "https://www.genbeta.com/actualidad/expertos-nutricion-concuerdan-a-partir-50-anos-desayuno-ideal-tostada-pan-masa-madre-huevo-cocido-cafe-leche-vegetal-azucar",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-24 15:00",
-      "timestamp": 1798120826
-    },
-    {
-      "id": "3e468f124938",
-      "categoria": "Nueva Tecnología",
-      "titulo": "El formato físico gana otra batalla: LEGO Los Increíbles desaparece de las tiendas digitales",
-      "resumen": "El formato físico acaba de ganar un argumento más frente a la distribución digital de videojuegos. LEGO Los Increíbles ha desaparecido sin previo aviso de Steam, PlayStation Store, Xbox Store y Nintendo eShop, por lo que ya no es posible comprarlo en ninguna de estas plataformas. Si tenías pensado hacerte con él...",
-      "contenido": "El formato físico acaba de ganar un argumento más frente a la distribución digital de videojuegos. LEGO Los Increíbles ha desaparecido sin previo aviso de Steam, PlayStation Store, Xbox Store y Nintendo eShop, por lo que ya no es posible comprarlo en ninguna de estas plataformas. Si tenías pensado hacerte con él...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/lego-increibles-desaparece-tiendas-digitales/",
-      "url_original": "https://hardzone.es/noticias/juegos/lego-increibles-desaparece-tiendas-digitales/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-24 12:30",
-      "timestamp": 1798115406
     },
     {
       "id": "ab9723f7fcfb",
@@ -419,6 +419,19 @@
       "timestamp": 1792479600
     },
     {
+      "id": "46c53fdaa8a2",
+      "categoria": "Datos Curiosos",
+      "titulo": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia",
+      "resumen": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
+      "contenido": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
+      "fuente": "Horacio Alonso",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-09-16 07:00",
+      "timestamp": 1789542000
+    },
+    {
       "id": "ba343e9cecc9",
       "categoria": "Datos Curiosos",
       "titulo": "Ada Lovelace, la visionaria hija de Lord Byron",
@@ -443,19 +456,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-29 07:00",
       "timestamp": 1785308400
-    },
-    {
-      "id": "5eb2b31c61ba",
-      "categoria": "Datos Curiosos",
-      "titulo": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral",
-      "resumen": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral Municipalidad de Córdoba.",
-      "contenido": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral Municipalidad de Córdoba.",
-      "fuente": "Municipalidad de Córdoba.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SdTNWX3g1Ri1HM29BbXh1SDk5UFZmMWpsVXNjYjBvQnNOdUNPVTRTYkhicHpNeDdzd0t4N01TOGFFMHZCLThWbTdIbWJiRzhPTEZCT2FHV1R4SG1BWFA4VmtHcw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SdTNWX3g1Ri1HM29BbXh1SDk5UFZmMWpsVXNjYjBvQnNOdUNPVTRTYkhicHpNeDdzd0t4N01TOGFFMHZCLThWbTdIbWJiRzhPTEZCT2FHV1R4SG1BWFA4VmtHcw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-15 07:00",
-      "timestamp": 1784098800
     }
   ]
 }
