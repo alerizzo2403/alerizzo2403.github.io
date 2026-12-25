@@ -1,7 +1,85 @@
 {
-  "ultima_actualizacion": "2026-12-25 19:34 UTC",
+  "ultima_actualizacion": "2026-12-25 23:42 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "ea1b7a28e3da",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Senacyt impulsa becas, investigación e innovación científica",
+      "resumen": "Senacyt impulsa becas, investigación e innovación científica Agencia Guatemalteca de Noticias | AGN",
+      "contenido": "Senacyt impulsa becas, investigación e innovación científica Agencia Guatemalteca de Noticias | AGN",
+      "fuente": "Agencia Guatemalteca de Noticias | AGN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tamFjRGxNTWJpNU1yRmNYQ1JVRkRHUGMxTmE0Tkt3cTVtUjFsVnU1M3IwMUtUUDhtUVE5V3NidlRKMGlZdnBFbDlJeUhCaDZZOUQ3SlBoaTgxLXF1VV9EN3IxRGxOcFRQODVXcm83d1QtaTl3WUM4XzlWa2FKMlE?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tamFjRGxNTWJpNU1yRmNYQ1JVRkRHUGMxTmE0Tkt3cTVtUjFsVnU1M3IwMUtUUDhtUVE5V3NidlRKMGlZdnBFbDlJeUhCaDZZOUQ3SlBoaTgxLXF1VV9EN3IxRGxOcFRQODVXcm83d1QtaTl3WUM4XzlWa2FKMlE?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-25 23:03",
+      "timestamp": 1798239798
+    },
+    {
+      "id": "48746d8a0020",
+      "categoria": "Criptomonedas",
+      "titulo": "El hashrate de Bitcoin resistió un año de crisis, pero 2027 será la prueba más dura",
+      "resumen": "En 2026, ni los fallos de software, ni los hackeos ni la fuga a la IA quebraron la confianza de los mineros por Bitcoin. La nota El hashrate de Bitcoin resistió un año de crisis, pero 2027 será la prueba más dura se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "En 2026, ni los fallos de software, ni los hackeos ni la fuga a la IA quebraron la confianza de los mineros por Bitcoin. La nota El hashrate de Bitcoin resistió un año de crisis, pero 2027 será la prueba más dura se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/mineria/hashrate-bitcoin-2026-crisis-prueba-2027/",
+      "url_original": "https://www.criptonoticias.com/mineria/hashrate-bitcoin-2026-crisis-prueba-2027/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-25 21:00",
+      "timestamp": 1798232400
+    },
+    {
+      "id": "4f1b0ae32648",
+      "categoria": "Criptomonedas",
+      "titulo": "Coinbase sufre un robo de más de USD 80 millones por un error en su plataforma",
+      "resumen": "Un error en el procesamiento de depósitos abrió la puerta a movimientos millonarios. Los rastreadores siguen el recorrido del dinero. La nota Coinbase sufre un robo de más de USD 80 millones por un error en su plataforma se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Un error en el procesamiento de depósitos abrió la puerta a movimientos millonarios. Los rastreadores siguen el recorrido del dinero. La nota Coinbase sufre un robo de más de USD 80 millones por un error en su plataforma se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/coinbase-sufre-robo-mas-usd-80-millones-error-plataforma/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/coinbase-sufre-robo-mas-usd-80-millones-error-plataforma/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-25 20:03",
+      "timestamp": 1798229010
+    },
+    {
+      "id": "4a0abd41e293",
+      "categoria": "Nueva Tecnología",
+      "titulo": "NVIDIA sin Jensen Huang: qué pasó con otras empresas de hardware cuando se fue su fundador",
+      "resumen": "Jensen Huang lleva más de 30 años al frente de NVIDIA, convirtiendo a la compañía en la empresa más valiosa del mundo por capitalización bursátil. Su reciente salida del cargo , seguida de una marcha atrás del consejo de administración que ha votado por unanimidad su restitución como presidente, CEO y miembro de la...",
+      "contenido": "Jensen Huang lleva más de 30 años al frente de NVIDIA, convirtiendo a la compañía en la empresa más valiosa del mundo por capitalización bursátil. Su reciente salida del cargo , seguida de una marcha atrás del consejo de administración que ha votado por unanimidad su restitución como presidente, CEO y miembro de la...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/equipos/empresas-hardware-historia-marcha-fundador/",
+      "url_original": "https://hardzone.es/noticias/equipos/empresas-hardware-historia-marcha-fundador/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-25 20:02",
+      "timestamp": 1798228924
+    },
+    {
+      "id": "b5a1f2753a77",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "El rey Carlos III llama a no permitir que la IA eclipse a la humanidad: \"Tiene un poder casi ilimitado\"",
+      "resumen": "El rey Carlos III llama a no permitir que la IA eclipse a la humanidad: \"Tiene un poder casi ilimitado\" UnoTV",
+      "contenido": "El rey Carlos III llama a no permitir que la IA eclipse a la humanidad: \"Tiene un poder casi ilimitado\" UnoTV",
+      "fuente": "UnoTV",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1VBVXNjeEJNM0NlQXI2eTlwdkwxRzAwZDhQUzAySTQydTk2LTZqUDA2Wm0ydTZEd3BVdmNTQmpzaHNITl9ETmY3cVhBMzVLQmlVbFU0dVB6ZGxCdWMxUHk3aGtITEQ3QjhkLVZ4cWxDODVoUlg4X0dWX1JXWmZJcll1QlVqNE9xZndkZDVPTV9Idml5dEhqcDdTT21jMExqeTl1WktMMGdQYUl0VDRCUXdiaFBiMGdKelFUbQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1VBVXNjeEJNM0NlQXI2eTlwdkwxRzAwZDhQUzAySTQydTk2LTZqUDA2Wm0ydTZEd3BVdmNTQmpzaHNITl9ETmY3cVhBMzVLQmlVbFU0dVB6ZGxCdWMxUHk3aGtITEQ3QjhkLVZ4cWxDODVoUlg4X0dWX1JXWmZJcll1QlVqNE9xZndkZDVPTV9Idml5dEhqcDdTT21jMExqeTl1WktMMGdQYUl0VDRCUXdiaFBiMGdKelFUbQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-25 19:58",
+      "timestamp": 1798228736
+    },
+    {
+      "id": "8a0ffb04f499",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "El rey Carlos III llama a no permitir que la IA eclipse a la humanidad: \"Tiene un poder casi ilimitado\" - UnoTV",
+      "resumen": "El rey Carlos III llama a no permitir que la IA eclipse a la humanidad: \"Tiene un poder casi ilimitado\" - UnoTV Howl.link",
+      "contenido": "El rey Carlos III llama a no permitir que la IA eclipse a la humanidad: \"Tiene un poder casi ilimitado\" - UnoTV Howl.link",
+      "fuente": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lVlNjTVdBNU1kY0pTZ0NRTUdJUUF4bTRYRS1GMng2VVRUa0pqYkpiYW9ZTlpobWlsVDE0?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lVlNjTVdBNU1kY0pTZ0NRTUdJUUF4bTRYRS1GMng2VVRUa0pqYkpiYW9ZTlpobWlsVDE0?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-25 19:58",
+      "timestamp": 1798228736
+    },
     {
       "id": "2c4b45381df5",
       "categoria": "Nuevo Software",
@@ -120,19 +198,6 @@
       "timestamp": 1798210831
     },
     {
-      "id": "c9047a7755d8",
-      "categoria": "Criptomonedas",
-      "titulo": "De Ledger a Tether, las fallas de la industria de Bitcoin que debes cuestionar",
-      "resumen": "Doce integrantes del equipo de CriptoNoticias exponen las grietas de la autocustodia, el rol de los Estados y los vacíos en la industria. La nota De Ledger a Tether, las fallas de la industria de Bitcoin que debes cuestionar se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Doce integrantes del equipo de CriptoNoticias exponen las grietas de la autocustodia, el rol de los Estados y los vacíos en la industria. La nota De Ledger a Tether, las fallas de la industria de Bitcoin que debes cuestionar se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/ledger-a-tether-fallas-industria-bitcoin-debes-cuestionar/",
-      "url_original": "https://www.criptonoticias.com/comunidad/adopcion/ledger-a-tether-fallas-industria-bitcoin-debes-cuestionar/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-25 15:00",
-      "timestamp": 1798210800
-    },
-    {
       "id": "145c77424c41",
       "categoria": "Nuevo Software",
       "titulo": "Subida de pensiones 2027: así queda la tabla con las cuantías para la pensión",
@@ -157,19 +222,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-25 14:00",
       "timestamp": 1798207215
-    },
-    {
-      "id": "6dedbbb0c1db",
-      "categoria": "Criptomonedas",
-      "titulo": "Esto es lo que ocurrió hoy en el mundo cripto",
-      "resumen": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
-      "contenido": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-      "fecha": "2026-12-25 13:33",
-      "timestamp": 1798205618
     },
     {
       "id": "d82bd02f77a7",
@@ -198,45 +250,6 @@
       "timestamp": 1798203747
     },
     {
-      "id": "a5b8c26eae07",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Asociación General de Agricultura y Desarrollo Rural de Vietnam: Promoviendo la conexión entre la ciencia, la tecnología y la producción. -...",
-      "resumen": "Asociación General de Agricultura y Desarrollo Rural de Vietnam: Promoviendo la conexión entre la ciencia, la tecnología y la producción. Vietnam.vn",
-      "contenido": "Asociación General de Agricultura y Desarrollo Rural de Vietnam: Promoviendo la conexión entre la ciencia, la tecnología y la producción. Vietnam.vn",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUtkMFZxbGU4SGdHMGViZlB2WHEtREhYMElXLW9XMkdfeXhhMjNpcnQxbnJhV1FPZFVNcEhuMHduT3N0MHMtbHp6bEFqSzBzU19VTkI1bnpFRWNES2pRRHJHZ0htMGs2V0pOT2hDYXp2aVNZby13OEtGNWdiMXkyVDQzc0IxdmpzOHg3ZjRKdkxXX2IxVk1WTHVSLWZON3kzNFZoeGpoY20xU1JzcEhIZmViaGVuTVpUYzBFYnllQjROY3RRRXRZ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUtkMFZxbGU4SGdHMGViZlB2WHEtREhYMElXLW9XMkdfeXhhMjNpcnQxbnJhV1FPZFVNcEhuMHduT3N0MHMtbHp6bEFqSzBzU19VTkI1bnpFRWNES2pRRHJHZ0htMGs2V0pOT2hDYXp2aVNZby13OEtGNWdiMXkyVDQzc0IxdmpzOHg3ZjRKdkxXX2IxVk1WTHVSLWZON3kzNFZoeGpoY20xU1JzcEhIZmViaGVuTVpUYzBFYnllQjROY3RRRXRZ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-25 12:16",
-      "timestamp": 1798201017
-    },
-    {
-      "id": "398eb23d98f3",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "La ciencia y la tecnología mejoran la cadena de valor de la producción de madera de plantación.",
-      "resumen": "La ciencia y la tecnología mejoran la cadena de valor de la producción de madera de plantación. Vietnam.vn",
-      "contenido": "La ciencia y la tecnología mejoran la cadena de valor de la producción de madera de plantación. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORDROWEwxWUhSakVDV0tKM3pHTmN1YUw3RlN1MWxyQnpaV2hIc2x6WXVRcWdpUlZMRzh6RkRjQUNGa1hsQnRpaVY4ZEN1b0FGSDdIckZyeFlPMmhzUFBhdDc4ZUs1aE0wMFlqUWd5ZWM0UzE0Tm9YeUcxYkpoSXZBUDM5eFJINzhWSTducFBCT2htVEVsb1FCYQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORDROWEwxWUhSakVDV0tKM3pHTmN1YUw3RlN1MWxyQnpaV2hIc2x6WXVRcWdpUlZMRzh6RkRjQUNGa1hsQnRpaVY4ZEN1b0FGSDdIckZyeFlPMmhzUFBhdDc4ZUs1aE0wMFlqUWd5ZWM0UzE0Tm9YeUcxYkpoSXZBUDM5eFJINzhWSTducFBCT2htVEVsb1FCYQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-25 11:01",
-      "timestamp": 1798196483
-    },
-    {
-      "id": "5c1f1ac1a104",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Aplicar la ciencia y la tecnología para mejorar la eficiencia del cultivo de arroz con bajas emisiones.",
-      "resumen": "Aplicar la ciencia y la tecnología para mejorar la eficiencia del cultivo de arroz con bajas emisiones. Vietnam.vn",
-      "contenido": "Aplicar la ciencia y la tecnología para mejorar la eficiencia del cultivo de arroz con bajas emisiones. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQXhpZllXOXRYem84aGxtaE5lelpDcDE5Z3lxRUFIWGZ2VWl3TkZZTzdZNjRIbklRejh3VzhsbmJIWEJlMkk1aGNWdzdGX1prQjAyS2VkSFNtVG5VcFBvaEhwT1pHZzdnc3hKVzlPNlExX0pMMkJmNTRNZDQwaFBUQmhuQU1LOGRfZS13WWltUzlVbzJiNW9RWGlvWVF6ZlJ6?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQXhpZllXOXRYem84aGxtaE5lelpDcDE5Z3lxRUFIWGZ2VWl3TkZZTzdZNjRIbklRejh3VzhsbmJIWEJlMkk1aGNWdzdGX1prQjAyS2VkSFNtVG5VcFBvaEhwT1pHZzdnc3hKVzlPNlExX0pMMkJmNTRNZDQwaFBUQmhuQU1LOGRfZS13WWltUzlVbzJiNW9RWGlvWVF6ZlJ6?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-25 10:59",
-      "timestamp": 1798196398
-    },
-    {
       "id": "8bce33c5f763",
       "categoria": "Nueva Tecnología",
       "titulo": "Cómo montar un rincón gaming en tu piso de estudiante sin molestar a compañeros",
@@ -248,19 +261,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-25 10:25",
       "timestamp": 1798194308
-    },
-    {
-      "id": "5ec69568ba18",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Cómo jugar juegos LAN antiguos por Internet: Hamachi, Radmin VPN y ZeroTier",
-      "resumen": "Entre finales de los 90 y principios de los 2000, jugar con amigos desde nuestro PC no siempre implicaba jugar online como en la actualidad cómodamente desde nuestra casa a través de Internet. Si queríamos jugar con nuestros colegas, teníamos que llevar la torre, monitor (que pesaba unos cuantos kilos) y los...",
-      "contenido": "Entre finales de los 90 y principios de los 2000, jugar con amigos desde nuestro PC no siempre implicaba jugar online como en la actualidad cómodamente desde nuestra casa a través de Internet. Si queríamos jugar con nuestros colegas, teníamos que llevar la torre, monitor (que pesaba unos cuantos kilos) y los...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/equipos/jugar-juegos-lan-antiguos-internet/",
-      "url_original": "https://hardzone.es/noticias/equipos/jugar-juegos-lan-antiguos-internet/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-25 08:00",
-      "timestamp": 1798185619
     },
     {
       "id": "ab9723f7fcfb",
@@ -406,19 +406,6 @@
       "timestamp": 1792479600
     },
     {
-      "id": "46c53fdaa8a2",
-      "categoria": "Datos Curiosos",
-      "titulo": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia",
-      "resumen": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
-      "contenido": "La planta de Ford de General Pacheco cumple 65 años: seis curiosidades de su larga historia Horacio Alonso",
-      "fuente": "Horacio Alonso",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1ZDNjM4WVZNaUlUN2s4UVQ2X0JZa3g4ZWRLbUN4MV92a0dQV3lFd2dlaXBJcXBoWGxhNDI5bUpLQkdnRXYzOFlGWnVKcmNVbWJORmhJd3FiLVJLQ2FIZlFVTWd5dDRwQUV6THk4bkhoOXkxQkEwN093bUtSYm1pdnpBSFVJX2poaXpyS1gyQktWX0xOTGY2cl83XzVwYWZ2YWVpQlhWWTd3QXVRSWZzbXl6bEhSQ2dr?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-09-16 07:00",
-      "timestamp": 1789542000
-    },
-    {
       "id": "4487236946f0",
       "categoria": "Biotecnología",
       "titulo": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA",
@@ -448,14 +435,27 @@
       "id": "085e43f20c6e",
       "categoria": "Datos Curiosos",
       "titulo": "Mejores curiosidades de películas de Spider-Man del MCU",
-      "resumen": "Mejores curiosidades de películas de Spider-Man del MCU atomix.vg",
-      "contenido": "Mejores curiosidades de películas de Spider-Man del MCU atomix.vg",
-      "fuente": "atomix.vg",
+      "resumen": "Mejores curiosidades de películas de Spider-Man del MCU Atomix",
+      "contenido": "Mejores curiosidades de películas de Spider-Man del MCU Atomix",
+      "fuente": "Atomix",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYVRYSk1lNlNMQTlMVDVvN3h2LUdEeWE1ekpBeXJSU3lDZ2luaGYzOUZWNDhhRERjNllldUo4NTBWaTl2VlJxSm1zaDFZVVh5SWtpeWx4Yl9ZYlZ2dnlyZDI2LTZaNGZZb01PY2R0bjkyOW5vaVU1UFBoU0hJZw?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYVRYSk1lNlNMQTlMVDVvN3h2LUdEeWE1ekpBeXJSU3lDZ2luaGYzOUZWNDhhRERjNllldUo4NTBWaTl2VlJxSm1zaDFZVVh5SWtpeWx4Yl9ZYlZ2dnlyZDI2LTZaNGZZb01PY2R0bjkyOW5vaVU1UFBoU0hJZw?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-29 07:00",
       "timestamp": 1785308400
+    },
+    {
+      "id": "5eb2b31c61ba",
+      "categoria": "Datos Curiosos",
+      "titulo": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral",
+      "resumen": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral Municipalidad de Córdoba.",
+      "contenido": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral Municipalidad de Córdoba.",
+      "fuente": "Municipalidad de Córdoba.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SdTNWX3g1Ri1HM29BbXh1SDk5UFZmMWpsVXNjYjBvQnNOdUNPVTRTYkhicHpNeDdzd0t4N01TOGFFMHZCLThWbTdIbWJiRzhPTEZCT2FHV1R4SG1BWFA4VmtHcw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SdTNWX3g1Ri1HM29BbXh1SDk5UFZmMWpsVXNjYjBvQnNOdUNPVTRTYkhicHpNeDdzd0t4N01TOGFFMHZCLThWbTdIbWJiRzhPTEZCT2FHV1R4SG1BWFA4VmtHcw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-07-15 07:00",
+      "timestamp": 1784098800
     }
   ]
 }
