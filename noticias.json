@@ -1,7 +1,124 @@
 {
-  "ultima_actualizacion": "2026-12-26 18:38 UTC",
+  "ultima_actualizacion": "2026-12-26 23:23 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "55fccffe0827",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Ciencia ficción (o no)",
+      "resumen": "Ciencia ficción (o no) Ideal",
+      "contenido": "Ciencia ficción (o no) Ideal",
+      "fuente": "Ideal",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjRjd25IZmFZVDI4cHJiTzNFZEc3U29ldVk3VHNiUE9LY0NSNUhMSldmYWNKVS1XR3NZOGd3RDVtcV93cnVuR0RWRTREWjJ5U2M4RDNldjhPOVd1b2xpd2JhMUI5WEZNN0l4Q1U0SzZjMmZGQ05lZEoxYnlJTVVpcGZwZWhkLUl20gGOAUFVX3lxTE5CSnJmbmpyTUlHYnN3WG5xblNSX2FDWWJxbmdGLTJQOVZ0UXp0VHphTVpYVHQyakltOWd5aTVGQWlVSkRxanlqNVFXMUMxOUxONlZucXMtaEE5dE5EaFdZR3V6ZnhjMV9fTVZ2cnlFbHJxU29CS1paUjRJUVoyTG84VkhvcmM2ZEtpNGVfbGc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVjRjd25IZmFZVDI4cHJiTzNFZEc3U29ldVk3VHNiUE9LY0NSNUhMSldmYWNKVS1XR3NZOGd3RDVtcV93cnVuR0RWRTREWjJ5U2M4RDNldjhPOVd1b2xpd2JhMUI5WEZNN0l4Q1U0SzZjMmZGQ05lZEoxYnlJTVVpcGZwZWhkLUl20gGOAUFVX3lxTE5CSnJmbmpyTUlHYnN3WG5xblNSX2FDWWJxbmdGLTJQOVZ0UXp0VHphTVpYVHQyakltOWd5aTVGQWlVSkRxanlqNVFXMUMxOUxONlZucXMtaEE5dE5EaFdZR3V6ZnhjMV9fTVZ2cnlFbHJxU29CS1paUjRJUVoyTG84VkhvcmM2ZEtpNGVfbGc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 21:54",
+      "timestamp": 1798322077
+    },
+    {
+      "id": "e061d5458da6",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Ciberataques, cajeros e inteligencia artificial: La advertencia de Gerardo Morales en Jujuy que cobra fuerza en Europa",
+      "resumen": "Ciberataques, cajeros e inteligencia artificial: La advertencia de Gerardo Morales en Jujuy que cobra fuerza en Europa las 24 horas de jujuy",
+      "contenido": "Ciberataques, cajeros e inteligencia artificial: La advertencia de Gerardo Morales en Jujuy que cobra fuerza en Europa las 24 horas de jujuy",
+      "fuente": "las 24 horas de jujuy",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdDg2aFZ2Mjl4dW45Y1lwMGNKa1h2cUg4T1FXRkR5UW15QVhxWXlOTmFtQWIxRWNwdnBZd0FfOUZyeTNHSDZhTDBsaG44U3hEQ0xfdzZ5VnZMWVhyUXFxbk02ajl1eGtKSnF6d2dETGpFNW5PQ1BZVXJWb3p2S0xDLVo0NXZnelQzUzZielUtSHg1ckRPNnFIdlRuQjlkX1lScmtzdE9NbFBhSHQzY19UaWtNTTNOWGRpM1g5ejhvbndQSThQQ3E1aXlHUVk1UGI3Wm05VWhnbEU0QlVQd2pNd2x2NXM?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdDg2aFZ2Mjl4dW45Y1lwMGNKa1h2cUg4T1FXRkR5UW15QVhxWXlOTmFtQWIxRWNwdnBZd0FfOUZyeTNHSDZhTDBsaG44U3hEQ0xfdzZ5VnZMWVhyUXFxbk02ajl1eGtKSnF6d2dETGpFNW5PQ1BZVXJWb3p2S0xDLVo0NXZnelQzUzZielUtSHg1ckRPNnFIdlRuQjlkX1lScmtzdE9NbFBhSHQzY19UaWtNTTNOWGRpM1g5ejhvbndQSThQQ3E1aXlHUVk1UGI3Wm05VWhnbEU0QlVQd2pNd2x2NXM?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 21:04",
+      "timestamp": 1798319065
+    },
+    {
+      "id": "9a75714cb3ad",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Intel Pentium 4 y la arquitectura NetBurst: cuando la carrera por los GHz salió mal",
+      "resumen": "A comienzos de los años 2000, los GHz parecían resumir el futuro de los procesadores. Intel llevó esa idea al extremo con el Pentium 4 y la arquitectura NetBurst , diseñada para alcanzar frecuencias muy superiores a las generaciones anteriores. Sin embargo, una mayor velocidad de reloj no garantiza por sí sola más...",
+      "contenido": "A comienzos de los años 2000, los GHz parecían resumir el futuro de los procesadores. Intel llevó esa idea al extremo con el Pentium 4 y la arquitectura NetBurst , diseñada para alcanzar frecuencias muy superiores a las generaciones anteriores. Sin embargo, una mayor velocidad de reloj no garantiza por sí sola más...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/procesadores/intel-pentium-4-arquitectura-netburst-mas-ghz/",
+      "url_original": "https://hardzone.es/noticias/procesadores/intel-pentium-4-arquitectura-netburst-mas-ghz/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 19:59",
+      "timestamp": 1798315155
+    },
+    {
+      "id": "7bafab4b80fd",
+      "categoria": "Criptomonedas",
+      "titulo": "Hackers roban millones de yuanes al manipular sistemas empresariales en China",
+      "resumen": "Más de 50 proveedores de pagos quedaron bajo la lupa tras una operación que convirtió programas corporativos en herramientas para robar dinero. La nota Hackers roban millones de yuanes al manipular sistemas empresariales en China se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Más de 50 proveedores de pagos quedaron bajo la lupa tras una operación que convirtió programas corporativos en herramientas para robar dinero. La nota Hackers roban millones de yuanes al manipular sistemas empresariales en China se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/hackers-roban-millones-yuanes-manipular-sistemas-empresariales-china/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/hackers-roban-millones-yuanes-manipular-sistemas-empresariales-china/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 19:55",
+      "timestamp": 1798314946
+    },
+    {
+      "id": "68fea69f83de",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Centro Nuclear RACSO cumple 38 años impulsando la ciencia y tecnología nuclear para el desarrollo del Perú",
+      "resumen": "Centro Nuclear RACSO cumple 38 años impulsando la ciencia y tecnología nuclear para el desarrollo del Perú Diario UNO",
+      "contenido": "Centro Nuclear RACSO cumple 38 años impulsando la ciencia y tecnología nuclear para el desarrollo del Perú Diario UNO",
+      "fuente": "Diario UNO",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVlxd28zSV8tbmlTQm5ycWRMZ0J6NnViRlN5TEVwY1BGWVRlUUFSdmQ3cmJTaWU3ekZaS0o5c3VRWk1WUU02NFpUN1lXZWU4elFlWEhvcjNQUG5XSlM3RW5RWUdoVFZPSTl6cHpxblhncUhBNk9jbGRzanFwNFVyU2FjODVJOTdkQm5KLWxlT1VpRUQ5a3p4a1lzUjB4Mnd2a3cycWtMY2NMNzNjTEp4Zmc1ZFNjTHJuWUl1Wl9zWE5sakY2TTBlRnF6eXdOR0tvczlxUll30gHWAUFVX3lxTE05WXF3bzNJXy1uaVNCbnJxZExnQno2dWJGU3lMRXBjUEZZVGVRQVJ2ZDdyYlNpZTd6RlpLSjlzdVFaTVZRTTY0WlQ3WVdlZTh6UWVYSG9yM1BQbldKUzdFblFZR2hUVk9JOXpwenFuWGdxSEE2T2NsZHNqcXA0VXJTYWM4NUk5N2RCbkotbGVPVWlFRDlrenhrWXNSMHgyd3ZrdzJxa0xjY0w3M2NMSnhmZzVkU2NMcm5ZSXVaX3NYTmxqRjZNMGVGcXp5d05HS29zOXFSWXc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVlxd28zSV8tbmlTQm5ycWRMZ0J6NnViRlN5TEVwY1BGWVRlUUFSdmQ3cmJTaWU3ekZaS0o5c3VRWk1WUU02NFpUN1lXZWU4elFlWEhvcjNQUG5XSlM3RW5RWUdoVFZPSTl6cHpxblhncUhBNk9jbGRzanFwNFVyU2FjODVJOTdkQm5KLWxlT1VpRUQ5a3p4a1lzUjB4Mnd2a3cycWtMY2NMNzNjTEp4Zmc1ZFNjTHJuWUl1Wl9zWE5sakY2TTBlRnF6eXdOR0tvczlxUll30gHWAUFVX3lxTE05WXF3bzNJXy1uaVNCbnJxZExnQno2dWJGU3lMRXBjUEZZVGVRQVJ2ZDdyYlNpZTd6RlpLSjlzdVFaTVZRTTY0WlQ3WVdlZTh6UWVYSG9yM1BQbldKUzdFblFZR2hUVk9JOXpwenFuWGdxSEE2T2NsZHNqcXA0VXJTYWM4NUk5N2RCbkotbGVPVWlFRDlrenhrWXNSMHgyd3ZrdzJxa0xjY0w3M2NMSnhmZzVkU2NMcm5ZSXVaX3NYTmxqRjZNMGVGcXp5d05HS29zOXFSWXc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 19:47",
+      "timestamp": 1798314467
+    },
+    {
+      "id": "54e8fff885ee",
+      "categoria": "Criptomonedas",
+      "titulo": "CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo",
+      "resumen": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "La distancia entre ambas fortunas depende de dos cálculos: cuánto vale Binance y cuántos bitcoins conserva realmente Satoshi. La nota CZ sería más rico que Satoshi Nakamoto, aunque nadie se pone de acuerdo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
+      "url_original": "https://www.criptonoticias.com/comunidad/cz-seria-mas-rico-satoshi-nakamoto-fondos-riqueza/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 19:27",
+      "timestamp": 1798313227
+    },
+    {
+      "id": "bfb51b9bf8a0",
+      "categoria": "Nuevo Software",
+      "titulo": "El vigués Antonio del Campo (23 años) de suspender cinco asignaturas a sacar todo dieces en FP: “Un profesor me dijo que solo valía para...",
+      "resumen": "En la ESO, Antonio del Campo Oliveira llegó a suspender hasta cinco asignaturas y a repetir curso. Hoy, con 23 años, este vecino del barrio vigués de Teis ha recibido uno de los premios extraordinarios de FP de grado superior . El galardón, dotado con 1.000 euros, corresponde a la familia profesional de Servicios...",
+      "contenido": "En la ESO, Antonio del Campo Oliveira llegó a suspender hasta cinco asignaturas y a repetir curso. Hoy, con 23 años, este vecino del barrio vigués de Teis ha recibido uno de los premios extraordinarios de FP de grado superior . El galardón, dotado con 1.000 euros, corresponde a la familia profesional de Servicios...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/protagonista/vigues-antonio-campo-23-anos-suspender-cinco-asignaturas-a-sacar-todo-dieces-fp-profesor-me-dijo-que-solo-valia-para-trabajar-lonja",
+      "url_original": "https://www.genbeta.com/protagonista/vigues-antonio-campo-23-anos-suspender-cinco-asignaturas-a-sacar-todo-dieces-fp-profesor-me-dijo-que-solo-valia-para-trabajar-lonja",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 20:00",
+      "timestamp": 1798311629
+    },
+    {
+      "id": "d924c7b09134",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Las tendencias wellness que marcarán el 2027",
+      "resumen": "Las tendencias wellness que marcarán el 2027 Revista Semana",
+      "contenido": "Las tendencias wellness que marcarán el 2027 Revista Semana",
+      "fuente": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVc2TFMzU2NIV2pvOUpLSHNrbENaektaUi1VNGpycjFycUJnU3RZZ05kRmFCUzdUbFFRWGhTUUxralhWOGNmZU1VZ29Ld3RiMmZrRG82SGlnVldTVDA2d3pxR3d5NUNSX0hxSlpfRmF2NzRHN3JiUDBHcTA3b01yX2tBZFFpNHBXcEtNTEJjTDlsZU9CQzRkTXBPR2Z4U2xjWVHSAacBQVVfeXFMTkFZZjFBWTg2cDFFXzFoSXJGOE5uOU5BbDEyT242bHhOeW5HN2twZGszVEZCcVZ2WklMXzFEazU4ZC1sSFFER2NSaURBMGNKTHZvaWppQU5ZS2syRUd0STVIWURIWTNzNHZUS0oyMWExbmNmdVU1MXFRalg2eGhHZGxRT1ZUQU5zVlVBWU0tQ0xNZG9fZlZjZ2RrcXpWTGFJelVmLU5pcFE?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVc2TFMzU2NIV2pvOUpLSHNrbENaektaUi1VNGpycjFycUJnU3RZZ05kRmFCUzdUbFFRWGhTUUxralhWOGNmZU1VZ29Ld3RiMmZrRG82SGlnVldTVDA2d3pxR3d5NUNSX0hxSlpfRmF2NzRHN3JiUDBHcTA3b01yX2tBZFFpNHBXcEtNTEJjTDlsZU9CQzRkTXBPR2Z4U2xjWVHSAacBQVVfeXFMTkFZZjFBWTg2cDFFXzFoSXJGOE5uOU5BbDEyT242bHhOeW5HN2twZGszVEZCcVZ2WklMXzFEazU4ZC1sSFFER2NSaURBMGNKTHZvaWppQU5ZS2syRUd0STVIWURIWTNzNHZUS0oyMWExbmNmdVU1MXFRalg2eGhHZGxRT1ZUQU5zVlVBWU0tQ0xNZG9fZlZjZ2RrcXpWTGFJelVmLU5pcFE?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 18:50",
+      "timestamp": 1798311013
+    },
+    {
+      "id": "3bd87020a9bc",
+      "categoria": "Criptomonedas",
+      "titulo": "Hackers desatan una navidad negra para exchanges, bancos y servicios a nivel mundial",
+      "resumen": "No todos los afectados perdieron dinero: algunas intrusiones expusieron información personal y otras paralizaron servicios esenciales. La nota Hackers desatan una navidad negra para exchanges, bancos y servicios a nivel mundial se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "No todos los afectados perdieron dinero: algunas intrusiones expusieron información personal y otras paralizaron servicios esenciales. La nota Hackers desatan una navidad negra para exchanges, bancos y servicios a nivel mundial se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/hackers-desatan-navidad-negra-exchanges-bancos-servicios/",
+      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/hackers-desatan-navidad-negra-exchanges-bancos-servicios/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 18:48",
+      "timestamp": 1798310887
+    },
     {
       "id": "387e4917a798",
       "categoria": "Criptomonedas",
@@ -42,32 +159,6 @@
       "timestamp": 1798305684
     },
     {
-      "id": "b7bece7adcd0",
-      "categoria": "Criptomonedas",
-      "titulo": "Robos a exchanges se triplican y rozan los USD 9.000 millones en 2026: Chainalysis",
-      "resumen": "2026 cierra como el año con más fondos sustraídos de exchanges de criptomonedas, según Chainalysis, superando por mucho las cifras entre 2021 y 2025. La nota Robos a exchanges se triplican y rozan los USD 9.000 millones en 2026: Chainalysis se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "contenido": "2026 cierra como el año con más fondos sustraídos de exchanges de criptomonedas, según Chainalysis, superando por mucho las cifras entre 2021 y 2025. La nota Robos a exchanges se triplican y rozan los USD 9.000 millones en 2026: Chainalysis se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y...",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/seguridad-bitcoin/robos-a-exchanges-se-triplican-rozan-usd-9/",
-      "url_original": "https://www.criptonoticias.com/seguridad-bitcoin/robos-a-exchanges-se-triplican-rozan-usd-9/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 17:03",
-      "timestamp": 1798304629
-    },
-    {
-      "id": "7bdf6f2de055",
-      "categoria": "Criptomonedas",
-      "titulo": "Tether lleva USDT a la red principal de Bitcoin con un nuevo protocolo",
-      "resumen": "Una nueva infraestructura busca devolver los dólares de Tether a Bitcoin, aunque su funcionamiento todavía depende de una emisión pendiente. La nota Tether lleva USDT a la red principal de Bitcoin con un nuevo protocolo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Una nueva infraestructura busca devolver los dólares de Tether a Bitcoin, aunque su funcionamiento todavía depende de una emisión pendiente. La nota Tether lleva USDT a la red principal de Bitcoin con un nuevo protocolo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/tether-lleva-usdt-red-principal-bitcoin-nuevo-protocolo/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/tether-lleva-usdt-red-principal-bitcoin-nuevo-protocolo/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 15:56",
-      "timestamp": 1798300610
-    },
-    {
       "id": "b5d1be8732b3",
       "categoria": "Nuevo Software",
       "titulo": "Luisa, agricultora en un pueblo de Murcia que gana hasta 1.400 € al mes: “El piso más caro te vale 450 euros y tiene tres o cuatro habitaciones”",
@@ -92,19 +183,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-26 15:25",
       "timestamp": 1798298707
-    },
-    {
-      "id": "0e55d38f2aa6",
-      "categoria": "Criptomonedas",
-      "titulo": "Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas?",
-      "resumen": "La DIAN podrá conocer qué activos tiene cada contribuyente, pero no podrá pedirle las claves privadas de sus billeteras. La nota Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "La DIAN podrá conocer qué activos tiene cada contribuyente, pero no podrá pedirle las claves privadas de sus billeteras. La nota Colombia sanciona la Ley 2646: ¿quiénes deberán pagar el 5% por sus criptomonedas? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
-      "url_original": "https://www.criptonoticias.com/regulacion/colombia-sanciona-ley-quienes-deberan-pagar-criptomonedas/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 15:23",
-      "timestamp": 1798298609
     },
     {
       "id": "36596b0a37dd",
@@ -172,32 +250,6 @@
       "timestamp": 1798279229
     },
     {
-      "id": "689fc228fa2a",
-      "categoria": "Nuevo Software",
-      "titulo": "La Casa Torcida de Lavenham: el hogar de 600 años que sus dueños han convertido en una atracción turística premiada",
-      "resumen": "En diciembre de 2018, Alex Khalil-Martin pasó un fin de semana en Lavenham, un pueblo del condado inglés de Suffolk. Allí visitó un salón de té que le llamó particularmente la atención: tanto las ventanas como las paredes estaban torcidas. Le gustó tanto el edificio que se imaginó viviendo en él. Durante el...",
-      "contenido": "En diciembre de 2018, Alex Khalil-Martin pasó un fin de semana en Lavenham, un pueblo del condado inglés de Suffolk. Allí visitó un salón de té que le llamó particularmente la atención: tanto las ventanas como las paredes estaban torcidas. Le gustó tanto el edificio que se imaginó viviendo en él. Durante el...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/vivienda/casa-torcida-lavenham-hogar-600-anos-que-sus-duenos-han-convertido-atraccion-turistica-premiada",
-      "url_original": "https://www.genbeta.com/vivienda/casa-torcida-lavenham-hogar-600-anos-que-sus-duenos-han-convertido-atraccion-turistica-premiada",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 10:00",
-      "timestamp": 1798275627
-    },
-    {
-      "id": "17115b557150",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Juegos de terror para jugar con auriculares: los que mejor usan el audio 3D",
-      "resumen": "Si cuentas con unos auriculares 3D , habrás comprobado cómo son la mejor forma de disfrutar del sonido de tus juegos favoritos, especialmente en los tipo shooter, ya te permite conocer de dónde vienen exactamente los sonidos , ya sean pisadas, disparos o acciones del enemigo . Pero, además, también son ideales para...",
-      "contenido": "Si cuentas con unos auriculares 3D , habrás comprobado cómo son la mejor forma de disfrutar del sonido de tus juegos favoritos, especialmente en los tipo shooter, ya te permite conocer de dónde vienen exactamente los sonidos , ya sean pisadas, disparos o acciones del enemigo . Pero, además, también son ideales para...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/juegos-terror-mejor-sonido-3d/",
-      "url_original": "https://hardzone.es/noticias/juegos/juegos-terror-mejor-sonido-3d/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 08:04",
-      "timestamp": 1798272282
-    },
-    {
       "id": "4da64709f691",
       "categoria": "Avances Tecnológicos",
       "titulo": "Construir y desarrollar la fuerza laboral intelectual científica y tecnológica de la ciudad de Hue.",
@@ -211,58 +263,6 @@
       "timestamp": 1798271408
     },
     {
-      "id": "dc7cf52b2a98",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "El premio Make in Vietnam 2026 seleccionará por primera vez productos que incorporen inteligencia artificial.",
-      "resumen": "El premio Make in Vietnam 2026 seleccionará por primera vez productos que incorporen inteligencia artificial. Vietnam.vn",
-      "contenido": "El premio Make in Vietnam 2026 seleccionará por primera vez productos que incorporen inteligencia artificial. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHk0YlBrZWhkM2J2YkJOMDBjdmI5TW13dVU5UmZmOWJSQ043UVkxWGdJYkpCOGdBYmE3bkdRalJLTUwzRXpiWXdCbENDMHFPa2JKMTNUU25COGVkZnM5SkdkSVVUT2hJVjRmanpWY2R1UWh3czlpeW41anRWUWVLWFJ3R0RUSFNHLUY3V2lTTldYRWVVZUlHakJqYy00LUkzdDZnVQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHk0YlBrZWhkM2J2YkJOMDBjdmI5TW13dVU5UmZmOWJSQ043UVkxWGdJYkpCOGdBYmE3bkdRalJLTUwzRXpiWXdCbENDMHFPa2JKMTNUU25COGVkZnM5SkdkSVVUT2hJVjRmanpWY2R1UWh3czlpeW41anRWUWVLWFJ3R0RUSFNHLUY3V2lTTldYRWVVZUlHakJqYy00LUkzdDZnVQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 06:10",
-      "timestamp": 1798265439
-    },
-    {
-      "id": "46e32fdf1cbf",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Dak Lak: Convertir la ciencia, la tecnología y la transformación digital en el motor del crecimiento.",
-      "resumen": "Dak Lak: Convertir la ciencia, la tecnología y la transformación digital en el motor del crecimiento. Vietnam.vn",
-      "contenido": "Dak Lak: Convertir la ciencia, la tecnología y la transformación digital en el motor del crecimiento. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEFOang1dWd0RWs3OGlXcTQwaVhjYlNSS3MwQ2dlbHhIdE1hX2d4MnRhRDU4TnRhUk1zTlZWMkg1c0F0Q05MRlFkU3kyeDNxTFNCcDRNckRnUUtUQWxlWE14bndtbXVIeGF2N1RWSVlXb0pfbE4wVlEyTlA0ZGUwODVvZlFZbUVIYkpmdklCbVdEMXpxeGVPYTluMXhPUzZmZ3o2dWJzdw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEFOang1dWd0RWs3OGlXcTQwaVhjYlNSS3MwQ2dlbHhIdE1hX2d4MnRhRDU4TnRhUk1zTlZWMkg1c0F0Q05MRlFkU3kyeDNxTFNCcDRNckRnUUtUQWxlWE14bndtbXVIeGF2N1RWSVlXb0pfbE4wVlEyTlA0ZGUwODVvZlFZbUVIYkpmdklCbVdEMXpxeGVPYTluMXhPUzZmZ3o2dWJzdw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 03:48",
-      "timestamp": 1798256905
-    },
-    {
-      "id": "9a64512818b6",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Ciudad de Hue: Haciendo de la ciencia, la tecnología, la innovación y la transformación digital los pilares del crecimiento.",
-      "resumen": "Ciudad de Hue: Haciendo de la ciencia, la tecnología, la innovación y la transformación digital los pilares del crecimiento. Vietnam.vn",
-      "contenido": "Ciudad de Hue: Haciendo de la ciencia, la tecnología, la innovación y la transformación digital los pilares del crecimiento. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUN2X2VDblQ5R2xfUHF5ZWphdmc4Z3BPZHBOUjZXVGJYUGFQOHdBSG5RYUVfZnRxOWVNT1pHZkE0Y1lqYjRJbUx6ZlBVRGxWM2hmWkxobV9MSERURmxpWThaMU1MNjJ1NWJqVkJObXlkWnZDM1UyeGFQYm1xOFc1YkhmcDI1NzhpR2kzenhpc0w5alc5Q0ZpUVBvOVpnQmN2Rk5oY2xzcmFvTmJhWURsckdmTXVMY1lPMm1Z?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUN2X2VDblQ5R2xfUHF5ZWphdmc4Z3BPZHBOUjZXVGJYUGFQOHdBSG5RYUVfZnRxOWVNT1pHZkE0Y1lqYjRJbUx6ZlBVRGxWM2hmWkxobV9MSERURmxpWThaMU1MNjJ1NWJqVkJObXlkWnZDM1UyeGFQYm1xOFc1YkhmcDI1NzhpR2kzenhpc0w5alc5Q0ZpUVBvOVpnQmN2Rk5oY2xzcmFvTmJhWURsckdmTXVMY1lPMm1Z?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 03:11",
-      "timestamp": 1798254677
-    },
-    {
-      "id": "487a7805b903",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Ciencia, tecnología e innovación: concentre los recursos y utilice los resultados como referencia.",
-      "resumen": "Ciencia, tecnología e innovación: concentre los recursos y utilice los resultados como referencia. Vietnam.vn",
-      "contenido": "Ciencia, tecnología e innovación: concentre los recursos y utilice los resultados como referencia. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2xQdTIzM0I2dTk3OVBCY0pkVmE1U19kWGgyNGd1S0JUTzEzZzJxRnBuTVItdm9Wa21IOGExNVdISENXeFpVWmJfMjVZbHVaWnI2ZmZOMXJyVWctX2dGZ1VfQTBmbHBGV0tkX2pLN2t6YlFVRTlsd09HVjFsUUY5bUFCem4yVWoxVEdEdTE2c1VoclZqd3RZVjYtWEc4b21IdDhGc2M1bW56ZWh3eVE?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2xQdTIzM0I2dTk3OVBCY0pkVmE1U19kWGgyNGd1S0JUTzEzZzJxRnBuTVItdm9Wa21IOGExNVdISENXeFpVWmJfMjVZbHVaWnI2ZmZOMXJyVWctX2dGZ1VfQTBmbHBGV0tkX2pLN2t6YlFVRTlsd09HVjFsUUY5bUFCem4yVWoxVEdEdTE2c1VoclZqd3RZVjYtWEc4b21IdDhGc2M1bW56ZWh3eVE?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 02:27",
-      "timestamp": 1798252025
-    },
-    {
       "id": "ab9723f7fcfb",
       "categoria": "Juegos y Reseñas",
       "titulo": "Análisis de GTA 6 libre de spoilers: El juego de nuestras vidas llega tras 13 años de espera",
@@ -274,6 +274,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-17 08:00",
       "timestamp": 1797494400
+    },
+    {
+      "id": "d2a8b63e71a6",
+      "categoria": "Biotecnología",
+      "titulo": "Bienvenidos al número 5 de Genética Médica y Genómica",
+      "resumen": "Bienvenidos al número 5 de Genética Médica y Genómica Genotipia",
+      "contenido": "Bienvenidos al número 5 de Genética Médica y Genómica Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlPejc0RXBYRGUzYnlwTGxtMURMT0tKS1RSbnI1dFlXTlk4RGVBeFFZVjlvS2tKRkZnOXpXZ0N1OGtKd09VR0hGUzVKdHc5a1BCMUJxTElIendjeXl4UFAzTFdFa2xicnZ3SjJfY1UtUUhYLThtWGFrN1lSbUFkbV9MOUZmRm9PdTZVWHZpaXRkSllW?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlPejc0RXBYRGUzYnlwTGxtMURMT0tKS1RSbnI1dFlXTlk4RGVBeFFZVjlvS2tKRkZnOXpXZ0N1OGtKd09VR0hGUzVKdHc5a1BCMUJxTElIendjeXl4UFAzTFdFa2xicnZ3SjJfY1UtUUhYLThtWGFrN1lSbUFkbV9MOUZmRm9PdTZVWHZpaXRkSllW?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 08:00",
+      "timestamp": 1797408000
     },
     {
       "id": "5a02e08c4084",
@@ -404,19 +417,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-20 07:00",
       "timestamp": 1792479600
-    },
-    {
-      "id": "4487236946f0",
-      "categoria": "Biotecnología",
-      "titulo": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA",
-      "resumen": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
-      "contenido": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
-      "fuente": "Red Uno",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-23 07:00",
-      "timestamp": 1787468400
     },
     {
       "id": "ba343e9cecc9",
