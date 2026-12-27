@@ -1,7 +1,85 @@
 {
-  "ultima_actualizacion": "2026-12-27 18:42 UTC",
+  "ultima_actualizacion": "2026-12-27 23:29 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "c297e9ee7e57",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Moreliana Sofía García Chávez gana premio mundial Women in Tech en París",
+      "resumen": "Moreliana Sofía García Chávez gana premio mundial Women in Tech en París El Sol de México",
+      "contenido": "Moreliana Sofía García Chávez gana premio mundial Women in Tech en París El Sol de México",
+      "fuente": "El Sol de México",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWZqd3RTZ2podmtlQzBaX0RaMTZtcmwxRzlZRnFnay05Q2hyRHNHWkJ5R3o5T3hhOVpicXVQc21WNHZmOEl0OGE2Tm0wQXBuNDBWU2doZlhtMWljQUN2UlBMQi0xQWZHSlVWY0xlOEREZGlmbE1lU0p3QWRfU0lLYlNUcnBKckJOSGVxSV85d25iQklXbUlJV3ptSkdqa3dwd29tVDROTm9QVUZZbFp6NFhuZWpkbzRIT3BpYlVB?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWZqd3RTZ2podmtlQzBaX0RaMTZtcmwxRzlZRnFnay05Q2hyRHNHWkJ5R3o5T3hhOVpicXVQc21WNHZmOEl0OGE2Tm0wQXBuNDBWU2doZlhtMWljQUN2UlBMQi0xQWZHSlVWY0xlOEREZGlmbE1lU0p3QWRfU0lLYlNUcnBKckJOSGVxSV85d25iQklXbUlJV3ptSkdqa3dwd29tVDROTm9QVUZZbFp6NFhuZWpkbzRIT3BpYlVB?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-27 20:12",
+      "timestamp": 1798402348
+    },
+    {
+      "id": "344732b0e8aa",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Las claves para comprar hardware en Amazon sin que te la cuelen: cómo detectar packagings reempaquetados y vendedores sospechosos",
+      "resumen": "La mayoría de usuarios que compran algo en Amazon lo hacen debido a las garantías que les ofrece la plataforma. Sin embargo, en ocasiones, podemos sufrir un engaño, sin que Amazon se dé cuenta, y sin intención por su parte, pero comiéndonoslo sin enterarnos. Es por ello que, al recibir cualquier producto, sobre...",
+      "contenido": "La mayoría de usuarios que compran algo en Amazon lo hacen debido a las garantías que les ofrece la plataforma. Sin embargo, en ocasiones, podemos sufrir un engaño, sin que Amazon se dé cuenta, y sin intención por su parte, pero comiéndonoslo sin enterarnos. Es por ello que, al recibir cualquier producto, sobre...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/componentes/claves-comprar-hardware-amazon-detectar-packagings-reempaquetados-vendedores-sospechosos/",
+      "url_original": "https://hardzone.es/noticias/componentes/claves-comprar-hardware-amazon-detectar-packagings-reempaquetados-vendedores-sospechosos/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-27 20:05",
+      "timestamp": 1798401911
+    },
+    {
+      "id": "e2a52f453559",
+      "categoria": "Criptomonedas",
+      "titulo": "El Banco de Corea se une a las alertas del sistema financiero tradicional contra la IA",
+      "resumen": "La autoridad monetaria incluyó estos ciberataques en su plan 2027, sumándose a advertencias del BCE y reportes de intrusiones globales. La nota El Banco de Corea se une a las alertas del sistema financiero tradicional contra la IA se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "La autoridad monetaria incluyó estos ciberataques en su plan 2027, sumándose a advertencias del BCE y reportes de intrusiones globales. La nota El Banco de Corea se une a las alertas del sistema financiero tradicional contra la IA se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/regulacion/banco-corea-alertas-sistema-financiero-global-ia-hacks/",
+      "url_original": "https://www.criptonoticias.com/regulacion/banco-corea-alertas-sistema-financiero-global-ia-hacks/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-27 19:48",
+      "timestamp": 1798400912
+    },
+    {
+      "id": "0ef3b48c9a6c",
+      "categoria": "Criptomonedas",
+      "titulo": "Proponen en Ethereum que agentes de IA debatan sobre el desarrollo",
+      "resumen": "La iniciativa apunta a que agentes de inteligencia artificial discutan un problema y dejen constancia de lo que dijo cada uno. La nota Proponen en Ethereum que agentes de IA debatan sobre el desarrollo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "La iniciativa apunta a que agentes de inteligencia artificial discutan un problema y dejen constancia de lo que dijo cada uno. La nota Proponen en Ethereum que agentes de IA debatan sobre el desarrollo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/ethereum-agentes-ia-debates-desarrollo/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/ethereum-agentes-ia-debates-desarrollo/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-27 19:13",
+      "timestamp": 1798398836
+    },
+    {
+      "id": "6829812becdc",
+      "categoria": "Nuevo Software",
+      "titulo": "Juan José Ebenezer, mecánico: “Cuando enciendas el coche, espera entre 30 y 40 segundos mientras te pones el cinturón o haces otra cosa. Esos...",
+      "resumen": "Se suele pensar que, al arrancar el coche y salir lentamente del parking, se está haciendo lo correcto para proteger el motor durante esos primeros metros. Sin embargo, según el mecánico Juan José Ebenezer , vale la pena esperar un poco más antes de ponerse en marcha : dejar que funcione durante 30-40 segundos al...",
+      "contenido": "Se suele pensar que, al arrancar el coche y salir lentamente del parking, se está haciendo lo correcto para proteger el motor durante esos primeros metros. Sin embargo, según el mecánico Juan José Ebenezer , vale la pena esperar un poco más antes de ponerse en marcha : dejar que funcione durante 30-40 segundos al...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/protagonista/juan-jose-ebenezer-mecanico-cuando-enciendas-coche-espera-30-40-segundos-te-pones-cinturon-haces-otra-cosa-esos-segundos-pueden-marcar-diferencia-que-motor-se-desgaste",
+      "url_original": "https://www.genbeta.com/protagonista/juan-jose-ebenezer-mecanico-cuando-enciendas-coche-espera-30-40-segundos-te-pones-cinturon-haces-otra-cosa-esos-segundos-pueden-marcar-diferencia-que-motor-se-desgaste",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-27 20:00",
+      "timestamp": 1798398026
+    },
+    {
+      "id": "f20e601cda11",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "La IA puede ayudar a la humanidad, pero no sin las humanidades",
+      "resumen": "La IA puede ayudar a la humanidad, pero no sin las humanidades Forbes México",
+      "contenido": "La IA puede ayudar a la humanidad, pero no sin las humanidades Forbes México",
+      "fuente": "Forbes México",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmxJNnZRMHgzRTRNb1VheG1kUFJGemtrQ3FvVUQ0dnQ2RmN5c0t6S3NmcGZ1Rm9qMVlKOXE2QTFfMjAxNDMyRHpRQXpZS2hwRnMwU2hMUE5zM295Vm90RmQ4WW54SW9oVE9POUNSZ3pwTmpsV3ZpbndsT29ORkIzRTIzWEpJUzJZZzJpTQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmxJNnZRMHgzRTRNb1VheG1kUFJGemtrQ3FvVUQ0dnQ2RmN5c0t6S3NmcGZ1Rm9qMVlKOXE2QTFfMjAxNDMyRHpRQXpZS2hwRnMwU2hMUE5zM295Vm90RmQ4WW54SW9oVE9POUNSZ3pwTmpsV3ZpbndsT29ORkIzRTIzWEpJUzJZZzJpTQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-27 18:43",
+      "timestamp": 1798396980
+    },
     {
       "id": "23b304d0a714",
       "categoria": "Criptomonedas",
@@ -55,17 +133,17 @@
       "timestamp": 1798394400
     },
     {
-      "id": "6edb468198ac",
-      "categoria": "Criptomonedas",
-      "titulo": "¿Y si nadie capturó a Bitcoin?",
-      "resumen": "Un socialista alemán quiso saber por qué la revolución no llegaba a Estados Unidos. Hay algo en esa pregunta que resuena en Bitcoin. La nota ¿Y si nadie capturó a Bitcoin? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Un socialista alemán quiso saber por qué la revolución no llegaba a Estados Unidos. Hay algo en esa pregunta que resuena en Bitcoin. La nota ¿Y si nadie capturó a Bitcoin? se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/opinion/nadie-capturo-bitcoin-sombart-autocustodia/",
-      "url_original": "https://www.criptonoticias.com/opinion/nadie-capturo-bitcoin-sombart-autocustodia/",
+      "id": "d2a06b7e8014",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Venezuela consolida un año histórico en ciencia, tecnología e innovación",
+      "resumen": "Venezuela consolida un año histórico en ciencia, tecnología e innovación Ciudad Valencia",
+      "contenido": "Venezuela consolida un año histórico en ciencia, tecnología e innovación Ciudad Valencia",
+      "fuente": "Ciudad Valencia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTHVlOW5WY1o3bHRwWmhoQmN6S3BaeUF5X2lsTVVaSlNxbXFQeGlwUkJxdWV6UzRWRGxXc19GU0d6eGxQWGZ4VnNveGFSU2lRTE04bWpySXFNd3RLTExWblMwc1pTOGI0N2NuV3poNA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTHVlOW5WY1o3bHRwWmhoQmN6S3BaeUF5X2lsTVVaSlNxbXFQeGlwUkJxdWV6UzRWRGxXc19GU0d6eGxQWGZ4VnNveGFSU2lRTE04bWpySXFNd3RLTExWblMwc1pTOGI0N2NuV3poNA?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 16:22",
-      "timestamp": 1798388564
+      "fecha": "2026-12-27 16:37",
+      "timestamp": 1798389438
     },
     {
       "id": "b46bebaf6a01",
@@ -79,19 +157,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-27 17:00",
       "timestamp": 1798387226
-    },
-    {
-      "id": "0a08679f1513",
-      "categoria": "Criptomonedas",
-      "titulo": "La pelea por proteger las firmas de Bitcoin no da tregua: tres propuestas en un día",
-      "resumen": "Los desarrolladores discuten cómo resguardar los fondos ante las amenazas de la computación cuántica y de avances matemáticos con IA. La nota La pelea por proteger las firmas de Bitcoin no da tregua: tres propuestas en un día se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Los desarrolladores discuten cómo resguardar los fondos ante las amenazas de la computación cuántica y de avances matemáticos con IA. La nota La pelea por proteger las firmas de Bitcoin no da tregua: tres propuestas en un día se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/cuantica-ia-bitcoin-propuestas-adam-back-secp256k1-p521/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/cuantica-ia-bitcoin-propuestas-adam-back-secp256k1-p521/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 15:48",
-      "timestamp": 1798386483
     },
     {
       "id": "a3dd40df4f60",
@@ -133,19 +198,6 @@
       "timestamp": 1798385459
     },
     {
-      "id": "2468df16cdb1",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "¿Estamos preparados para un mundo sin trabajo?: Si los optimistas tienen razón sobre la IA, prepárense.",
-      "resumen": "¿Estamos preparados para un mundo sin trabajo?: Si los optimistas tienen razón sobre la IA, prepárense. La Propuesta Digital",
-      "contenido": "¿Estamos preparados para un mundo sin trabajo?: Si los optimistas tienen razón sobre la IA, prepárense. La Propuesta Digital",
-      "fuente": "La Propuesta Digital",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXlVUFc4RlpJT1RnUkdwRzRpbWx3c3FqZVBYUm1hNEVQV1phU3NnMlp2NG5jQ0FHcU9uMXVUdkZqWEdtN0FHNV9GTTE5X0tobkhPNGtGRWxCci1DRGtzRkxkRUZjTEh1VFdKT0pHa0cyLXBqMFoyZTNtMHBnMF9DQnItSGFuNkNMUGFZaC1OaGVpUU5BV25meHR5eTJYVUNMRlZLTUI1Y00yOHp2ZXlmU3RIcnJBV0NjN3VodXMtTUlvYm96b0tfRg?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXlVUFc4RlpJT1RnUkdwRzRpbWx3c3FqZVBYUm1hNEVQV1phU3NnMlp2NG5jQ0FHcU9uMXVUdkZqWEdtN0FHNV9GTTE5X0tobkhPNGtGRWxCci1DRGtzRkxkRUZjTEh1VFdKT0pHa0cyLXBqMFoyZTNtMHBnMF9DQnItSGFuNkNMUGFZaC1OaGVpUU5BV25meHR5eTJYVUNMRlZLTUI1Y00yOHp2ZXlmU3RIcnJBV0NjN3VodXMtTUlvYm96b0tfRg?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 14:24",
-      "timestamp": 1798381448
-    },
-    {
       "id": "296326c05434",
       "categoria": "Nueva Tecnología",
       "titulo": "¿Qué son los prompts negativos en la IA y para qué se utilizan?",
@@ -170,19 +222,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-27 14:00",
       "timestamp": 1798376430
-    },
-    {
-      "id": "9814f0ec49aa",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "La IA acelera la búsqueda de fallos en el cifrado: la NSA y ocho gigantes tecnológicos piden actuar ya",
-      "resumen": "La IA acelera la búsqueda de fallos en el cifrado: la NSA y ocho gigantes tecnológicos piden actuar ya Mnews diario digital",
-      "contenido": "La IA acelera la búsqueda de fallos en el cifrado: la NSA y ocho gigantes tecnológicos piden actuar ya Mnews diario digital",
-      "fuente": "Mnews diario digital",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM1lNUFpDcnV0VDhLbWxRQnhvRkk4bnRSSU1BY2o0UTZ5ZzdvNGJaekpjUmNZVzBSZ2lZRnFNQmxxczZ3ZzN1QmY3c1lBUG9fdVhsVjNpc2FNYUhDSl9tR1dtajdGT1NPZmZmMnFZcXFIVW9wNnp4b1ZyTUV3TlE3M3RJUGNUckRkYXh0cFdjZXo3VENPZEtoWU1UNXJDSHB4Z2x4NHltMTQzcE83Z1lUZWpxQWpJQUZYa2VkdW9iRWZQRHdpMFZLZFFaNG9mTENJ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM1lNUFpDcnV0VDhLbWxRQnhvRkk4bnRSSU1BY2o0UTZ5ZzdvNGJaekpjUmNZVzBSZ2lZRnFNQmxxczZ3ZzN1QmY3c1lBUG9fdVhsVjNpc2FNYUhDSl9tR1dtajdGT1NPZmZmMnFZcXFIVW9wNnp4b1ZyTUV3TlE3M3RJUGNUckRkYXh0cFdjZXo3VENPZEtoWU1UNXJDSHB4Z2x4NHltMTQzcE83Z1lUZWpxQWpJQUZYa2VkdW9iRWZQRHdpMFZLZFFaNG9mTENJ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 12:44",
-      "timestamp": 1798375449
     },
     {
       "id": "55e1ceb23cdf",
@@ -211,19 +250,6 @@
       "timestamp": 1798365626
     },
     {
-      "id": "0ffe59d1005e",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "ESAMUR cierra 2026 con avances en inteligencia artificial, nuevas inversiones y el reto de mantener el liderazgo europeo en reutilización de...",
-      "resumen": "ESAMUR cierra 2026 con avances en inteligencia artificial, nuevas inversiones y el reto de mantener el liderazgo europeo en reutilización de agua Cadena SER",
-      "contenido": "ESAMUR cierra 2026 con avances en inteligencia artificial, nuevas inversiones y el reto de mantener el liderazgo europeo en reutilización de agua Cadena SER",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZmIwZXBsdnB4OWZSNF94bUVYLTZYRWZia1hQZG9ZT3lkWG01aEdwaEhKWVJibEVVRl82blNBUVhmMlN4R0tqTWoxMmJ0QV9WT05VekdNR3VhaE93dGsyOXFHd2doVFo5dktYT0tiRi1aT2l2SmRwck41NlpfVGlqMkZqaXdseTdtNWZ5ZGhES041Z1pIUmNLMHRBWUJJOUladEhXa3ZFYXFiU0xTdU9XVXEwdU9WaVNMY0U2N1pmZ3hXZDNCUmdmVGNiY0ZZc2lUVWdCQUs0MmxEa1h4Ry1zZ3RtMElEVTBTR281VW8tTV9lSHlPdDJWN1I4bmNRdGlkZ1VjZFBzRDROUE9BZUU0a28wcGhLOW5tYXEySmUtQ0hPaEkt0gG4AkFVX3lxTE9mMU9RZ2lNcnZCTXRKZU9odUlVa0M5Z3hna0ltV1VLeTk2YjEySmNGUEcweFVYU09SaWFLUWt6b041RE11WHhudUdYUXFXblZ1eE9sTlZFTlVwOWV3QThSRVhmNmV6Z3NpS19zeE84MVBydzlIemJ5SUU1QlF6YmJBSEFwRHNxZHJHVHZpa0tlRlFuUWZjWW94aFNKeVluaFNaOW9BWWI2amZ1OGZkN2xDUEUxWTRPM1lZOVB1OHVpY01UVE1hQkt3XzVsSXNRaUpYY09aaWN0dTB1dW54cFc3dXI0RVNkb2dqWnI4bEZHYzFMazdqNS1xSGt6V2hJUW1Md2p5T0xpeldQcFFXdXltX2hMU3lkTDZDMFZBeFRQNG1VYnNpa1RONXc1WFBsLXBib2Z5dGdDYw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPZmIwZXBsdnB4OWZSNF94bUVYLTZYRWZia1hQZG9ZT3lkWG01aEdwaEhKWVJibEVVRl82blNBUVhmMlN4R0tqTWoxMmJ0QV9WT05VekdNR3VhaE93dGsyOXFHd2doVFo5dktYT0tiRi1aT2l2SmRwck41NlpfVGlqMkZqaXdseTdtNWZ5ZGhES041Z1pIUmNLMHRBWUJJOUladEhXa3ZFYXFiU0xTdU9XVXEwdU9WaVNMY0U2N1pmZ3hXZDNCUmdmVGNiY0ZZc2lUVWdCQUs0MmxEa1h4Ry1zZ3RtMElEVTBTR281VW8tTV9lSHlPdDJWN1I4bmNRdGlkZ1VjZFBzRDROUE9BZUU0a28wcGhLOW5tYXEySmUtQ0hPaEkt0gG4AkFVX3lxTE9mMU9RZ2lNcnZCTXRKZU9odUlVa0M5Z3hna0ltV1VLeTk2YjEySmNGUEcweFVYU09SaWFLUWt6b041RE11WHhudUdYUXFXblZ1eE9sTlZFTlVwOWV3QThSRVhmNmV6Z3NpS19zeE84MVBydzlIemJ5SUU1QlF6YmJBSEFwRHNxZHJHVHZpa0tlRlFuUWZjWW94aFNKeVluaFNaOW9BWWI2amZ1OGZkN2xDUEUxWTRPM1lZOVB1OHVpY01UVE1hQkt3XzVsSXNRaUpYY09aaWN0dTB1dW54cFc3dXI0RVNkb2dqWnI4bEZHYzFMazdqNS1xSGt6V2hJUW1Md2p5T0xpeldQcFFXdXltX2hMU3lkTDZDMFZBeFRQNG1VYnNpa1RONXc1WFBsLXBib2Z5dGdDYw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 09:33",
-      "timestamp": 1798364033
-    },
-    {
       "id": "c84b3965a48e",
       "categoria": "Nuevo Software",
       "titulo": "Ricardo, electricista: “Hace diez o doce años instalábamos un enchufe por 30 euros y nos salía rentable. Ahora, no puedo cobrar menos de 50...",
@@ -235,32 +261,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-27 10:30",
       "timestamp": 1798363827
-    },
-    {
-      "id": "af5948f886b1",
-      "categoria": "Nuevo Software",
-      "titulo": "Miguel Benito, abogado: \"Las bajas médicas cambian para siempre a partir del 1 de diciembre con el nuevo decreto ley\"",
-      "resumen": "Si en enero de 2027 nos ponemos enfermos y necesitamos pedir una baja médica, tendremos que rescatar la nómina de noviembre. Hasta hace poco nos habría bastado con la de diciembre. Es uno de los cambios que recoge el Real Decreto-ley 31/2026 , publicado en el BOE el pasado 21 de octubre. El abogado laboralista...",
-      "contenido": "Si en enero de 2027 nos ponemos enfermos y necesitamos pedir una baja médica, tendremos que rescatar la nómina de noviembre. Hasta hace poco nos habría bastado con la de diciembre. Es uno de los cambios que recoge el Real Decreto-ley 31/2026 , publicado en el BOE el pasado 21 de octubre. El abogado laboralista...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/laboral/miguel-benito-abogado-bajas-medicas-cambian-para-siempre-a-partir-1-diciembre-nuevo-decreto-ley",
-      "url_original": "https://www.genbeta.com/laboral/miguel-benito-abogado-bajas-medicas-cambian-para-siempre-a-partir-1-diciembre-nuevo-decreto-ley",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 10:00",
-      "timestamp": 1798362026
-    },
-    {
-      "id": "aaae6b29a9a3",
-      "categoria": "Nueva Tecnología",
-      "titulo": "El declive de Sierra: cómo la muerte injusta en los juegos y la llegada del 3D acabaron con la reina de las aventuras gráficas",
-      "resumen": "Si hablamos de Sierra On-Line que tenemos que hablar de aventuras gráficas, género que marcó toda una generación de jugadores y donde este estudio tuvo una representación muy importante de la mano de sagas como King’s Quest , Space Quest , Police Quest , Gabriel Knight y el siempre irreverente y cachondo mental...",
-      "contenido": "Si hablamos de Sierra On-Line que tenemos que hablar de aventuras gráficas, género que marcó toda una generación de jugadores y donde este estudio tuvo una representación muy importante de la mano de sagas como King’s Quest , Space Quest , Police Quest , Gabriel Knight y el siempre irreverente y cachondo mental...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/declive-sierra-aventuras-graficas/",
-      "url_original": "https://hardzone.es/noticias/juegos/declive-sierra-aventuras-graficas/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 07:55",
-      "timestamp": 1798358156
     },
     {
       "id": "ab9723f7fcfb",
