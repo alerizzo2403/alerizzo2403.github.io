@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-26 23:23 UTC",
+  "ultima_actualizacion": "2026-12-27 04:25 UTC",
   "total": 35,
   "noticias": [
     {
@@ -53,19 +53,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-26 19:55",
       "timestamp": 1798314946
-    },
-    {
-      "id": "68fea69f83de",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Centro Nuclear RACSO cumple 38 años impulsando la ciencia y tecnología nuclear para el desarrollo del Perú",
-      "resumen": "Centro Nuclear RACSO cumple 38 años impulsando la ciencia y tecnología nuclear para el desarrollo del Perú Diario UNO",
-      "contenido": "Centro Nuclear RACSO cumple 38 años impulsando la ciencia y tecnología nuclear para el desarrollo del Perú Diario UNO",
-      "fuente": "Diario UNO",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVlxd28zSV8tbmlTQm5ycWRMZ0J6NnViRlN5TEVwY1BGWVRlUUFSdmQ3cmJTaWU3ekZaS0o5c3VRWk1WUU02NFpUN1lXZWU4elFlWEhvcjNQUG5XSlM3RW5RWUdoVFZPSTl6cHpxblhncUhBNk9jbGRzanFwNFVyU2FjODVJOTdkQm5KLWxlT1VpRUQ5a3p4a1lzUjB4Mnd2a3cycWtMY2NMNzNjTEp4Zmc1ZFNjTHJuWUl1Wl9zWE5sakY2TTBlRnF6eXdOR0tvczlxUll30gHWAUFVX3lxTE05WXF3bzNJXy1uaVNCbnJxZExnQno2dWJGU3lMRXBjUEZZVGVRQVJ2ZDdyYlNpZTd6RlpLSjlzdVFaTVZRTTY0WlQ3WVdlZTh6UWVYSG9yM1BQbldKUzdFblFZR2hUVk9JOXpwenFuWGdxSEE2T2NsZHNqcXA0VXJTYWM4NUk5N2RCbkotbGVPVWlFRDlrenhrWXNSMHgyd3ZrdzJxa0xjY0w3M2NMSnhmZzVkU2NMcm5ZSXVaX3NYTmxqRjZNMGVGcXp5d05HS29zOXFSWXc?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOVlxd28zSV8tbmlTQm5ycWRMZ0J6NnViRlN5TEVwY1BGWVRlUUFSdmQ3cmJTaWU3ekZaS0o5c3VRWk1WUU02NFpUN1lXZWU4elFlWEhvcjNQUG5XSlM3RW5RWUdoVFZPSTl6cHpxblhncUhBNk9jbGRzanFwNFVyU2FjODVJOTdkQm5KLWxlT1VpRUQ5a3p4a1lzUjB4Mnd2a3cycWtMY2NMNzNjTEp4Zmc1ZFNjTHJuWUl1Wl9zWE5sakY2TTBlRnF6eXdOR0tvczlxUll30gHWAUFVX3lxTE05WXF3bzNJXy1uaVNCbnJxZExnQno2dWJGU3lMRXBjUEZZVGVRQVJ2ZDdyYlNpZTd6RlpLSjlzdVFaTVZRTTY0WlQ3WVdlZTh6UWVYSG9yM1BQbldKUzdFblFZR2hUVk9JOXpwenFuWGdxSEE2T2NsZHNqcXA0VXJTYWM4NUk5N2RCbkotbGVPVWlFRDlrenhrWXNSMHgyd3ZrdzJxa0xjY0w3M2NMSnhmZzVkU2NMcm5ZSXVaX3NYTmxqRjZNMGVGcXp5d05HS29zOXFSWXc?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-26 19:47",
-      "timestamp": 1798314467
     },
     {
       "id": "54e8fff885ee",
@@ -261,6 +248,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-26 07:50",
       "timestamp": 1798271408
+    },
+    {
+      "id": "dc7cf52b2a98",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "El premio Make in Vietnam 2026 seleccionará por primera vez productos que incorporen inteligencia artificial.",
+      "resumen": "El premio Make in Vietnam 2026 seleccionará por primera vez productos que incorporen inteligencia artificial. Vietnam.vn",
+      "contenido": "El premio Make in Vietnam 2026 seleccionará por primera vez productos que incorporen inteligencia artificial. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHk0YlBrZWhkM2J2YkJOMDBjdmI5TW13dVU5UmZmOWJSQ043UVkxWGdJYkpCOGdBYmE3bkdRalJLTUwzRXpiWXdCbENDMHFPa2JKMTNUU25COGVkZnM5SkdkSVVUT2hJVjRmanpWY2R1UWh3czlpeW41anRWUWVLWFJ3R0RUSFNHLUY3V2lTTldYRWVVZUlHakJqYy00LUkzdDZnVQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdHk0YlBrZWhkM2J2YkJOMDBjdmI5TW13dVU5UmZmOWJSQ043UVkxWGdJYkpCOGdBYmE3bkdRalJLTUwzRXpiWXdCbENDMHFPa2JKMTNUU25COGVkZnM5SkdkSVVUT2hJVjRmanpWY2R1UWh3czlpeW41anRWUWVLWFJ3R0RUSFNHLUY3V2lTTldYRWVVZUlHakJqYy00LUkzdDZnVQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-26 06:10",
+      "timestamp": 1798265439
     },
     {
       "id": "ab9723f7fcfb",
