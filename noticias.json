@@ -1,7 +1,72 @@
 {
-  "ultima_actualizacion": "2026-12-27 23:29 UTC",
+  "ultima_actualizacion": "2026-12-28 04:51 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "3c4f7836491d",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "El vicepresidente de Hanoi sugiere maneras de desarrollar la ciencia y la tecnología en la capital.",
+      "resumen": "El vicepresidente de Hanoi sugiere maneras de desarrollar la ciencia y la tecnología en la capital. Vietnam.vn",
+      "contenido": "El vicepresidente de Hanoi sugiere maneras de desarrollar la ciencia y la tecnología en la capital. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUIxb1k5THN0ZG0tQnhEdWpqUkxWV0JZdVlnQklWcGRIdEFhQ2ZUTVlJM001SXBzcngzbFFKcHpmOFF0ZG8wTlBnTnQ1SHhCWl83el8yLUpBTS1KNjMtSDRZMUctMHloaHNoQUdPREZCb2ZvTU5KZkZJZVd1SUU3bGYwMDd2M1FaRzYtT25YeEJLQWQtblU1azJ3?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUIxb1k5THN0ZG0tQnhEdWpqUkxWV0JZdVlnQklWcGRIdEFhQ2ZUTVlJM001SXBzcngzbFFKcHpmOFF0ZG8wTlBnTnQ1SHhCWl83el8yLUpBTS1KNjMtSDRZMUctMHloaHNoQUdPREZCb2ZvTU5KZkZJZVd1SUU3bGYwMDd2M1FaRzYtT25YeEJLQWQtblU1azJ3?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-28 03:51",
+      "timestamp": 1798429865
+    },
+    {
+      "id": "967da57aa1ee",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "\"El impulso para el desarrollo científico y tecnológico de Hanói - Parte 1: Creando impulso y logrando avances\"",
+      "resumen": "\"El impulso para el desarrollo científico y tecnológico de Hanói - Parte 1: Creando impulso y logrando avances\" Vietnam.vn",
+      "contenido": "\"El impulso para el desarrollo científico y tecnológico de Hanói - Parte 1: Creando impulso y logrando avances\" Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTNCSG9ybXFmRVR0V0dPcTQycU5KY0MxeGpWVUFMQnhaLW1qOUpvZUI4Z1pJTUNkaXVTd3hnenhURWt4OEx3T0pYbFBndTFGZEUzVzJnRklyc0RlbTBrajU4TTZWVTNZbk5tbGJia0NfbnQxeTBFNWRvSlJRUmtBc0JZcDhuaE0?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTNCSG9ybXFmRVR0V0dPcTQycU5KY0MxeGpWVUFMQnhaLW1qOUpvZUI4Z1pJTUNkaXVTd3hnenhURWt4OEx3T0pYbFBndTFGZEUzVzJnRklyc0RlbTBrajU4TTZWVTNZbk5tbGJia0NfbnQxeTBFNWRvSlJRUmtBc0JZcDhuaE0?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-28 03:48",
+      "timestamp": 1798429689
+    },
+    {
+      "id": "d255de96cc0a",
+      "categoria": "Criptomonedas",
+      "titulo": "Bitcoin cae a 48,5 mil dólares mientras el repunte navideño vuelve a perder impulso",
+      "resumen": "Bitcoin ha caído entre Navidad y Nochevieja en siete de los últimos 10 años.",
+      "contenido": "Bitcoin ha caído entre Navidad y Nochevieja en siete de los últimos 10 años.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
+      "fecha": "2026-12-28 03:28",
+      "timestamp": 1798428504
+    },
+    {
+      "id": "490d3fc7ecc9",
+      "categoria": "Criptomonedas",
+      "titulo": "El exploit navideño de Coinbase y el repunte navideño de Bitcoin: Hodler’s Digest",
+      "resumen": "Los hackers de criptomonedas no se tomaron libre la Navidad: Coinbase estuvo entre las empresas atacadas durante las fiestas. Mientras tanto, Bitcoin recuperó brevemente los 50.000 dólares y los desarrolladores de Ethereum avanzaron en sus planes para hacer frente a las amenazas cuánticas.",
+      "contenido": "Los hackers de criptomonedas no se tomaron libre la Navidad: Coinbase estuvo entre las empresas atacadas durante las fiestas. Mientras tanto, Bitcoin recuperó brevemente los 50.000 dólares y los desarrolladores de Ethereum avanzaron en sus planes para hacer frente a las amenazas cuánticas.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
+      "fecha": "2026-12-28 01:41",
+      "timestamp": 1798422083
+    },
+    {
+      "id": "f48a4d0fd919",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "La Rioja y doce meses para reestructurar su política digital con vistas al futuro",
+      "resumen": "La Rioja y doce meses para reestructurar su política digital con vistas al futuro El Español",
+      "contenido": "La Rioja y doce meses para reestructurar su política digital con vistas al futuro El Español",
+      "fuente": "El Español",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMzFEZGlhbmZ3MFdIRFZSaFFaZHEwaVVZVDNIMG5NYzVIMlFMZUw2YWV6VkZJbGpEWHEtY01ral84VjVMamFnZmhWdnJNa25BcEFZek1LRVlCRnQyU01TX05STmM4dWtLZXV0TzZ4ZEJzUnh5Tk1YeVpZQUx5NjlTem1XNklqZEZfZEhtanlCTTUwMjNUYWxSM0JnMnZqejdESVJMWjY5Mmt3Q0JsTjRWdUJnbHhTQXRFU1JXVlpUbEJsSmIyWVpaQTZMZTJNUVFhRTFtYUdjd2pqckV6WE93aGhTd2hzdXdjRUxBLXlQSdIB9AFBVV95cUxPOXZ0a01Td2xFa1JFdy02dmdDQ1dnVFpmeXplYUxPdjA4RlFZbE5BVkpiWFRLYXAyOHlUcDlKYkJOek5LWHFOX1Y3X0ZlSUFEOFVaM3JpYXJ4MjI1dkE2YXRLdHU0U255NjR3ZGRORF9sdmVuTDRrTWM5M2VNR0RlOElXaDcybzVhcFg2eF8xVkVBdElyY1cyYWhXS1c5SXo5TEVGb2swQTBFZXFHU3IybTdoZnEwa0t4Y25qMFRZLXh3bTNzbDJESFJzRlRvY2NWa05YOUFQc1lYcmVvS282Zl9XT1ptd2ZmVkZxRFRyeVJtUVBm?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMzFEZGlhbmZ3MFdIRFZSaFFaZHEwaVVZVDNIMG5NYzVIMlFMZUw2YWV6VkZJbGpEWHEtY01ral84VjVMamFnZmhWdnJNa25BcEFZek1LRVlCRnQyU01TX05STmM4dWtLZXV0TzZ4ZEJzUnh5Tk1YeVpZQUx5NjlTem1XNklqZEZfZEhtanlCTTUwMjNUYWxSM0JnMnZqejdESVJMWjY5Mmt3Q0JsTjRWdUJnbHhTQXRFU1JXVlpUbEJsSmIyWVpaQTZMZTJNUVFhRTFtYUdjd2pqckV6WE93aGhTd2hzdXdjRUxBLXlQSdIB9AFBVV95cUxPOXZ0a01Td2xFa1JFdy02dmdDQ1dnVFpmeXplYUxPdjA4RlFZbE5BVkpiWFRLYXAyOHlUcDlKYkJOek5LWHFOX1Y3X0ZlSUFEOFVaM3JpYXJ4MjI1dkE2YXRLdHU0U255NjR3ZGRORF9sdmVuTDRrTWM5M2VNR0RlOElXaDcybzVhcFg2eF8xVkVBdElyY1cyYWhXS1c5SXo5TEVGb2swQTBFZXFHU3IybTdoZnEwa0t4Y25qMFRZLXh3bTNzbDJESFJzRlRvY2NWa05YOUFQc1lYcmVvS282Zl9XT1ptd2ZmVkZxRFRyeVJtUVBm?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-28 01:30",
+      "timestamp": 1798421435
+    },
     {
       "id": "c297e9ee7e57",
       "categoria": "Avances Tecnológicos",
@@ -94,19 +159,6 @@
       "timestamp": 1798396295
     },
     {
-      "id": "00d402f99c5c",
-      "categoria": "Criptomonedas",
-      "titulo": "Una vieja pista sobre el creador de Bitcoin choca con su cautela",
-      "resumen": "Conor Grogan, de Coinbase, revisó tres versiones del white paper de Bitcoin y concluyó que no conservan el nombre que Satoshi usaba en su computadora. La nota Una vieja pista sobre el creador de Bitcoin choca con su cautela se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "contenido": "Conor Grogan, de Coinbase, revisó tres versiones del white paper de Bitcoin y concluyó que no conservan el nombre que Satoshi usaba en su computadora. La nota Una vieja pista sobre el creador de Bitcoin choca con su cautela se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
-      "fuente": "criptonoticias.com",
-      "url": "https://www.criptonoticias.com/tecnologia/vieja-pista-sobre-creador-bitcoin-satoshi-nakamoto/",
-      "url_original": "https://www.criptonoticias.com/tecnologia/vieja-pista-sobre-creador-bitcoin-satoshi-nakamoto/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 18:20",
-      "timestamp": 1798395658
-    },
-    {
       "id": "7f40c938d520",
       "categoria": "Nueva Tecnología",
       "titulo": "Baldur’s Gate y el motor Infinity: el rescate del rol basado en Dungeons & Dragons cuando la industria daba el género por muerto",
@@ -118,32 +170,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-27 18:01",
       "timestamp": 1798394462
-    },
-    {
-      "id": "ad7ba14cba59",
-      "categoria": "Criptomonedas",
-      "titulo": "La pregunta de los 10.000 millones de dólares: ¿dónde está a salvo el mundo cripto después de 2026?",
-      "resumen": "Un año récord de robos de criptoactivos dejó al descubierto vulnerabilidades en los exchanges y las billeteras de hardware, mientras los avances en IA están cambiando tanto los ataques como las defensas.",
-      "contenido": "Un año récord de robos de criptoactivos dejó al descubierto vulnerabilidades en los exchanges y las billeteras de hardware, mientras los avances en IA están cambiando tanto los ataques como las defensas.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
-      "fecha": "2026-12-27 18:00",
-      "timestamp": 1798394400
-    },
-    {
-      "id": "d2a06b7e8014",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Venezuela consolida un año histórico en ciencia, tecnología e innovación",
-      "resumen": "Venezuela consolida un año histórico en ciencia, tecnología e innovación Ciudad Valencia",
-      "contenido": "Venezuela consolida un año histórico en ciencia, tecnología e innovación Ciudad Valencia",
-      "fuente": "Ciudad Valencia",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTHVlOW5WY1o3bHRwWmhoQmN6S3BaeUF5X2lsTVVaSlNxbXFQeGlwUkJxdWV6UzRWRGxXc19GU0d6eGxQWGZ4VnNveGFSU2lRTE04bWpySXFNd3RLTExWblMwc1pTOGI0N2NuV3poNA?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mTHVlOW5WY1o3bHRwWmhoQmN6S3BaeUF5X2lsTVVaSlNxbXFQeGlwUkJxdWV6UzRWRGxXc19GU0d6eGxQWGZ4VnNveGFSU2lRTE04bWpySXFNd3RLTExWblMwc1pTOGI0N2NuV3poNA?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 16:37",
-      "timestamp": 1798389438
     },
     {
       "id": "b46bebaf6a01",
@@ -159,19 +185,6 @@
       "timestamp": 1798387226
     },
     {
-      "id": "a3dd40df4f60",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Aplicación de la levadura Saccharomyces boulardii en la ganadería cooperativa.",
-      "resumen": "Aplicación de la levadura Saccharomyces boulardii en la ganadería cooperativa. Vietnam.vn",
-      "contenido": "Aplicación de la levadura Saccharomyces boulardii en la ganadería cooperativa. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0hhYVpXMEsxZjN5N2xCR3ZpbnBxWnhmREJRT2IyUktBdVNndFBnc2dfMDFtc2RXNFFqS0JEMW0yb3locWMyaUVtbDNXakh1UDU0WEo3Si1NTzJwQV9tY0VGVmlsb2FnbHJTV3A4dTJBeWYwQnlJYkxtQ1V6NlE1V2ZXNnZLN240am12WjlybnFrX2NPeHJKWA?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0hhYVpXMEsxZjN5N2xCR3ZpbnBxWnhmREJRT2IyUktBdVNndFBnc2dfMDFtc2RXNFFqS0JEMW0yb3locWMyaUVtbDNXakh1UDU0WEo3Si1NTzJwQV9tY0VGVmlsb2FnbHJTV3A4dTJBeWYwQnlJYkxtQ1V6NlE1V2ZXNnZLN240am12WjlybnFrX2NPeHJKWA?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 15:46",
-      "timestamp": 1798386407
-    },
-    {
       "id": "d3b5836fde99",
       "categoria": "Nueva Tecnología",
       "titulo": "Cuando poner luces al PC todavía no existía: las modificaciones caseras más locas de los 90",
@@ -183,19 +196,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-27 15:32",
       "timestamp": 1798385532
-    },
-    {
-      "id": "c68af5d42dc0",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Quang Ninh: Un referente de ciencia, tecnología e innovación en 2026",
-      "resumen": "Quang Ninh: Un referente de ciencia, tecnología e innovación en 2026 Vietnam.vn",
-      "contenido": "Quang Ninh: Un referente de ciencia, tecnología e innovación en 2026 Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaTBkYWE3RGp3dkFkU1FGOTVXanp0NjhqRlZNamF5aUhYTlZNbzFGckZIY0NtekR5ak5vd3M5b09Vdk5pb2hrODlZZzFuYlRxbDJGNFdYVDRYalJJcnV3QmNyeTM4eEZRQlN1T1VqenhwWmxXNDhlMHdWLWFTSEVHLThhUU5RT3YtYl83T0tNc05TMjdMdlE?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaTBkYWE3RGp3dkFkU1FGOTVXanp0NjhqRlZNamF5aUhYTlZNbzFGckZIY0NtekR5ak5vd3M5b09Vdk5pb2hrODlZZzFuYlRxbDJGNFdYVDRYalJJcnV3QmNyeTM4eEZRQlN1T1VqenhwWmxXNDhlMHdWLWFTSEVHLThhUU5RT3YtYl83T0tNc05TMjdMdlE?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-27 15:30",
-      "timestamp": 1798385459
     },
     {
       "id": "296326c05434",
