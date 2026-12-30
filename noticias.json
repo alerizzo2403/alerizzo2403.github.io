@@ -1,7 +1,33 @@
 {
-  "ultima_actualizacion": "2026-12-29 23:06 UTC",
+  "ultima_actualizacion": "2026-12-30 04:59 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "d0e8c7238064",
+      "categoria": "Criptomonedas",
+      "titulo": "Coinbase confirma una pérdida de 87,5 millones de dólares por el exploit del día de Navidad",
+      "resumen": "Coinbase dijo que detectó los depósitos fraudulentos en ocho minutos y desde entonces introdujo una protección automatizada para detener el procesamiento de Solana.",
+      "contenido": "Coinbase dijo que detectó los depósitos fraudulentos en ocho minutos y desde entonces introdujo una protección automatizada para detener el procesamiento de Solana.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+      "fecha": "2026-12-30 03:58",
+      "timestamp": 1798603096
+    },
+    {
+      "id": "844248c97f26",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "La inteligencia artificial preocupa a Washington: Zuckerberg y Musk deberán dar explicaciones",
+      "resumen": "La inteligencia artificial preocupa a Washington: Zuckerberg y Musk deberán dar explicaciones MUNDIARIO",
+      "contenido": "La inteligencia artificial preocupa a Washington: Zuckerberg y Musk deberán dar explicaciones MUNDIARIO",
+      "fuente": "MUNDIARIO",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEJONWpZay1QbEcwMFZ0TXBXWlhVWjBoclZYTHRBQ2pSeTRFVkJIejZ2SS1BRE02bXo0TjRnVU1rV1NoNnhpVk12cndwYXB5SWYyM1lDRVdrUk5hWTBVNUhycnpPenlaNzVubS1ubmtHNGpHWThQR3VBd3A1S2xMSkFFbVlEMzFTTkVDeTJuN3JTVENlajFnZ3R2WU1ISzJ6TGVOaGdtcU1FNTREQ0hxYllJMmZwNVpFeFByTk5JYVdCeHNJcUlNYWxza0xHcW02aVNPc1k5ME80bUplbzk0dDZtQWxWT1NSN015R9IB8gFBVV95cUxNUlJ2b01zcHd6WDNkME1wTFpYR0sxMTFiQlZPRV8xMnl5ZzJ0UW1JMHZtSmpSUjRWMDVDR1ljSUQ0WjUwUldYc1JYMExEeW90ajU3V2ROdFI4anE0ZzJmZUhvRHNUMGdFZVlEYmlUOXcxOGt2Ynhzc0ZidUxQS01LMXN0c1ptemtlbUc4am9MNG9FTnozMXdUT3g1ZGxqM1ZrTUNHT0M5TVc0djY3QVpMLXBBX0FPcjlVcTU5Yk45Yzdia3c4WHJ6ZTNoRDJMazJidU9CSEdnQjdoOVNlRHI0V1E5ZmZBLVBJbjBFQkNqMkxVUQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEJONWpZay1QbEcwMFZ0TXBXWlhVWjBoclZYTHRBQ2pSeTRFVkJIejZ2SS1BRE02bXo0TjRnVU1rV1NoNnhpVk12cndwYXB5SWYyM1lDRVdrUk5hWTBVNUhycnpPenlaNzVubS1ubmtHNGpHWThQR3VBd3A1S2xMSkFFbVlEMzFTTkVDeTJuN3JTVENlajFnZ3R2WU1ISzJ6TGVOaGdtcU1FNTREQ0hxYllJMmZwNVpFeFByTk5JYVdCeHNJcUlNYWxza0xHcW02aVNPc1k5ME80bUplbzk0dDZtQWxWT1NSN015R9IB8gFBVV95cUxNUlJ2b01zcHd6WDNkME1wTFpYR0sxMTFiQlZPRV8xMnl5ZzJ0UW1JMHZtSmpSUjRWMDVDR1ljSUQ0WjUwUldYc1JYMExEeW90ajU3V2ROdFI4anE0ZzJmZUhvRHNUMGdFZVlEYmlUOXcxOGt2Ynhzc0ZidUxQS01LMXN0c1ptemtlbUc4am9MNG9FTnozMXdUT3g1ZGxqM1ZrTUNHT0M5TVc0djY3QVpMLXBBX0FPcjlVcTU5Yk45Yzdia3c4WHJ6ZTNoRDJMazJidU9CSEdnQjdoOVNlRHI0V1E5ZmZBLVBJbjBFQkNqMkxVUQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-30 03:14",
+      "timestamp": 1798600458
+    },
     {
       "id": "dde72898ebcd",
       "categoria": "Avances Tecnológicos",
@@ -12,8 +38,86 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTDNPSm43YlpULXl4QXpGTGItMmJqZnRhTlFZTFNVUXhBWVJRMTNpbXBDWnJlQTlEaElRdEI1Ujk2V0kxQldiV09JNm5RWFdzRHlnTkF2cjBNQktZam9aUU92Wmc3S1NFNGwyMjl2NndsQUtoUHBkVTBfNUo2SWNWYWZKaXVDeGNNcDh0WmRFTy1UTGkwbWFtWjd0aWdOOG4xRG9qV3JyWS1RRlg1RUZLY0tmQ2o0aEpmQ0J5Vl9OSElKREVwSDYxenBWY2ZJYmtzblFGNXIyRzFxUQ?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTDNPSm43YlpULXl4QXpGTGItMmJqZnRhTlFZTFNVUXhBWVJRMTNpbXBDWnJlQTlEaElRdEI1Ujk2V0kxQldiV09JNm5RWFdzRHlnTkF2cjBNQktZam9aUU92Wmc3S1NFNGwyMjl2NndsQUtoUHBkVTBfNUo2SWNWYWZKaXVDeGNNcDh0WmRFTy1UTGkwbWFtWjd0aWdOOG4xRG9qV3JyWS1RRlg1RUZLY0tmQ2o0aEpmQ0J5Vl9OSElKREVwSDYxenBWY2ZJYmtzblFGNXIyRzFxUQ?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-30 03:00",
+      "timestamp": 1798599600
+    },
+    {
+      "id": "0cfc9f993e7c",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Inteligencia Artificial en Chile: Reglas claras para innovar con confianza",
+      "resumen": "Inteligencia Artificial en Chile: Reglas claras para innovar con confianza Diario El Heraldo · Linares Chile",
+      "contenido": "Inteligencia Artificial en Chile: Reglas claras para innovar con confianza Diario El Heraldo · Linares Chile",
+      "fuente": "Diario El Heraldo · Linares Chile",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxNNmZZNklhN1dBdC0tX015ZDVSS0xtOHJfbF9GcWh1NVZZZVJhUWI3b2Z6UTVhbWRCd3lGaVRnUkVyUDZKbFJGdVI2c2szWE1iZEEtYWlhVG5xUVBFS2JMRVpKRlBzbURDemhGRFFBdkNTbmF6bDVQX05WZkJ4MTdfcmVSakVCUExvaGJBYkRySVhrWk0yelF5QXRDQlRDSUFBT3RSTE1rR21JaWhkbFBR?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxNNmZZNklhN1dBdC0tX015ZDVSS0xtOHJfbF9GcWh1NVZZZVJhUWI3b2Z6UTVhbWRCd3lGaVRnUkVyUDZKbFJGdVI2c2szWE1iZEEtYWlhVG5xUVBFS2JMRVpKRlBzbURDemhGRFFBdkNTbmF6bDVQX05WZkJ4MTdfcmVSakVCUExvaGJBYkRySVhrWk0yelF5QXRDQlRDSUFBT3RSTE1rR21JaWhkbFBR?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-30 02:22",
+      "timestamp": 1798597363
+    },
+    {
+      "id": "55caf5de3bc4",
+      "categoria": "Criptomonedas",
+      "titulo": "El CEO de IA de Microsoft pide una «prohibición total» de los agentes de IA autosostenibles",
+      "resumen": "Mustafa Suleyman predice que los agentes de IA podrán dirigir empresas enteras en 2027, generar sus propios ingresos y comprar los recursos necesarios para seguir funcionando.",
+      "contenido": "Mustafa Suleyman predice que los agentes de IA podrán dirigir empresas enteras en 2027, generar sus propios ingresos y comprar los recursos necesarios para seguir funcionando.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg",
+      "fecha": "2026-12-30 01:54",
+      "timestamp": 1798595658
+    },
+    {
+      "id": "2f86a48ffdbc",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Viceprimer Ministro: Integrar la ciencia en la producción para aumentar los ingresos de los agricultores.",
+      "resumen": "Viceprimer Ministro: Integrar la ciencia en la producción para aumentar los ingresos de los agricultores. Vietnam.vn",
+      "contenido": "Viceprimer Ministro: Integrar la ciencia en la producción para aumentar los ingresos de los agricultores. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWoxcXZ2MW1tT1FaMGI3Sm1BREkzV2ZsY3JITnFIb0p4ZTdfeWlmcFQyaUJlY1NKVF9UOEtVN3JLdDJIZDQ1ODEtRk44UW84UjRyZkcyaGJla21OYjR4aHZoNTdJb3N4aS1vdno1eVZZWGI4dW1PbTJtZk1DcUM0NFhXZ0RyT2c4dWdyUVEzb0Y2X0swVWtBa3hGNA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWoxcXZ2MW1tT1FaMGI3Sm1BREkzV2ZsY3JITnFIb0p4ZTdfeWlmcFQyaUJlY1NKVF9UOEtVN3JLdDJIZDQ1ODEtRk44UW84UjRyZkcyaGJla21OYjR4aHZoNTdJb3N4aS1vdno1eVZZWGI4dW1PbTJtZk1DcUM0NFhXZ0RyT2c4dWdyUVEzb0Y2X0swVWtBa3hGNA?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-30 00:07",
+      "timestamp": 1798589276
+    },
+    {
+      "id": "1e7ea34ed12b",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Dan inicio a las obras del primer centro tecnológico gratuito de Coquimbo",
+      "resumen": "Dan inicio a las obras del primer centro tecnológico gratuito de Coquimbo El Día",
+      "contenido": "Dan inicio a las obras del primer centro tecnológico gratuito de Coquimbo El Día",
+      "fuente": "El Día",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY19TcWlWQkU0LVJzTEFsR042X3RPLTFkVUttbXZYLU56TnVmdmxUZG9LcllnLWFtX1NLNV9GVnhsRWs0VmNWOUxIeWt5akczRDJsX0xIeThCcDNZbXRuQlc5WjNaaDQzRU1iaUZzWC1xQVF6ZzFOc29xelc3c0NwSmdNdkl5VHl4TDYteHQ1V0xHRy1hbGczQ0g4RXFqUFlWRklvS2FwTk52R2hmVWJIMGkwU1JiVGNWMEdDT2p0YjZRdWFBM0xqVA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY19TcWlWQkU0LVJzTEFsR042X3RPLTFkVUttbXZYLU56TnVmdmxUZG9LcllnLWFtX1NLNV9GVnhsRWs0VmNWOUxIeWt5akczRDJsX0xIeThCcDNZbXRuQlc5WjNaaDQzRU1iaUZzWC1xQVF6ZzFOc29xelc3c0NwSmdNdkl5VHl4TDYteHQ1V0xHRy1hbGczQ0g4RXFqUFlWRklvS2FwTk52R2hmVWJIMGkwU1JiVGNWMEdDT2p0YjZRdWFBM0xqVA?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-30 00:01",
+      "timestamp": 1798588881
+    },
+    {
+      "id": "0450721a99cd",
+      "categoria": "Criptomonedas",
+      "titulo": "21Shares cerrará 9 ETF cripto en Estados Unidos en enero",
+      "resumen": "Los cierres más recientes incluyen ETF de staking de Ethereum y Solana, además de un ETF de Dogecoin, tras una «revisión rutinaria» de la oferta de productos del gestor de activos en Estados Unidos.",
+      "contenido": "Los cierres más recientes incluyen ETF de staking de Ethereum y Solana, además de un ETF de Dogecoin, tras una «revisión rutinaria» de la oferta de productos del gestor de activos en Estados Unidos.",
+      "fuente": "es.cointelegraph.com",
+      "url": "https://cointelegraph.es/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url_original": "https://cointelegraph.es/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
+      "fecha": "2026-12-29 23:02",
+      "timestamp": 1798585360
+    },
+    {
+      "id": "c32d24db0cb0",
+      "categoria": "Nuevo Software",
+      "titulo": "¡Vota por tu distro, escritorio y navegador favoritos de 2026!",
+      "resumen": "Entramos en la recta final del año y eso significa una cosa: publicamos nuestra habitual encuesta, en la que os preguntamos por vuestra distribución, escritorio y navegador favoritos de 2026. Es toda una tradición en MuyLinux, qué más os puedo decir. Aun así, unas breves notas informativas de cómo funciona esto:...",
+      "contenido": "Entramos en la recta final del año y eso significa una cosa: publicamos nuestra habitual encuesta, en la que os preguntamos por vuestra distribución, escritorio y navegador favoritos de 2026. Es toda una tradición en MuyLinux, qué más os puedo decir. Aun así, unas breves notas informativas de cómo funciona esto:...",
+      "fuente": "muylinux.com",
+      "url": "https://www.muylinux.com/2026/12/30/encuesta-2026/",
+      "url_original": "https://www.muylinux.com/2026/12/30/encuesta-2026/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-29 23:00",
-      "timestamp": 1798585242
+      "timestamp": 1798585203
     },
     {
       "id": "31ba250ec20e",
@@ -55,71 +159,6 @@
       "timestamp": 1798582363
     },
     {
-      "id": "a04fdd599c4f",
-      "categoria": "Criptomonedas",
-      "titulo": "El año de stablecoins de USD 1 billón de Polygon sigue al giro hacia los pagos",
-      "resumen": "Polygon procesó un récord de 2.400 millones de transacciones en 2026 mientras expandía su negocio de pagos en mercados emergentes y buscaba nuevas fuentes de ingresos.",
-      "contenido": "Polygon procesó un récord de 2.400 millones de transacciones en 2026 mientras expandía su negocio de pagos en mercados emergentes y buscaba nuevas fuentes de ingresos.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg",
-      "fecha": "2026-12-29 22:09",
-      "timestamp": 1798582194
-    },
-    {
-      "id": "1f24aa2f4904",
-      "categoria": "Criptomonedas",
-      "titulo": "El prestamista de Solana Save cerrará tras un exploit, alegando riesgos de seguridad de la IA",
-      "resumen": "Save está cesando sus operaciones después de más de cinco años, tras un exploit de 10.000 dólares que afectó a tres de sus pools de préstamos.",
-      "contenido": "Save está cesando sus operaciones después de más de cinco años, tras un exploit de 10.000 dólares que afectó a tres de sus pools de préstamos.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-      "fecha": "2026-12-29 21:59",
-      "timestamp": 1798581585
-    },
-    {
-      "id": "a868a4b6fcc5",
-      "categoria": "Criptomonedas",
-      "titulo": "Liquidadores de BitMart y su fundador se enfrentan por transferencias de criptomonedas no autorizadas",
-      "resumen": "Con los retiros de clientes suspendidos desde agosto, crece la incertidumbre sobre los activos restantes de BitMart antes de una audiencia judicial en enero.",
-      "contenido": "Con los retiros de clientes suspendidos desde agosto, crece la incertidumbre sobre los activos restantes de BitMart antes de una audiencia judicial en enero.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
-      "fecha": "2026-12-29 21:25",
-      "timestamp": 1798579513
-    },
-    {
-      "id": "ae083a4c266e",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Plan Campeones: Coquimbo impulsa centro tecnológico gratuito para las nuevas generaciones",
-      "resumen": "Plan Campeones: Coquimbo impulsa centro tecnológico gratuito para las nuevas generaciones Howl.Link",
-      "contenido": "Plan Campeones: Coquimbo impulsa centro tecnológico gratuito para las nuevas generaciones Howl.Link",
-      "fuente": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Ga2x2MUJPYlRwR2tuV0hZZWxXNVJzbHloTVoxZkNsS1N1aHlRM2ZYTnhSYVRlVk9CTThj?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Ga2x2MUJPYlRwR2tuV0hZZWxXNVJzbHloTVoxZkNsS1N1aHlRM2ZYTnhSYVRlVk9CTThj?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-29 20:34",
-      "timestamp": 1798576475
-    },
-    {
-      "id": "caf2fd967a04",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "La Cañada tendrá una carrera gratuita de Inteligencia Artificial: cómo inscribirse y cuándo comienza",
-      "resumen": "La Cañada tendrá una carrera gratuita de Inteligencia Artificial: cómo inscribirse y cuándo comienza Diario Panorama",
-      "contenido": "La Cañada tendrá una carrera gratuita de Inteligencia Artificial: cómo inscribirse y cuándo comienza Diario Panorama",
-      "fuente": "Diario Panorama",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb2s2bnRnOEtMMWtDNFBjSlJDRlh1bzdkUU5EQ1NFdkVxSzlhMXVHN0RadVcxQndxYVI5X29NRldCajRMdDJ1anM2YUd4Z3hla2N1eW1PQjhlOW1LaF9SdEhVM0ZKdmJzTC1xLUVNYnhSbmdESi0yQXhxY2xCX1hOeGN4eE5tTlpVUXdKb1VScDhucDgyWHVsSnVDNDdqTzEzN1g5WDhhWUZqRXVTN1RBZVFiUERHRWpCZGJzRmx1UFJTRlYxUEZQWm1zbjNIUQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb2s2bnRnOEtMMWtDNFBjSlJDRlh1bzdkUU5EQ1NFdkVxSzlhMXVHN0RadVcxQndxYVI5X29NRldCajRMdDJ1anM2YUd4Z3hla2N1eW1PQjhlOW1LaF9SdEhVM0ZKdmJzTC1xLUVNYnhSbmdESi0yQXhxY2xCX1hOeGN4eE5tTlpVUXdKb1VScDhucDgyWHVsSnVDNDdqTzEzN1g5WDhhWUZqRXVTN1RBZVFiUERHRWpCZGJzRmx1UFJTRlYxUEZQWm1zbjNIUQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-29 20:32",
-      "timestamp": 1798576376
-    },
-    {
       "id": "4915e4763f2d",
       "categoria": "Nueva Tecnología",
       "titulo": "Ejecutar una IA avanzada en tu propio PC es cada vez más fácil: solo necesitas 16 GB de RAM",
@@ -159,32 +198,6 @@
       "timestamp": 1798569114
     },
     {
-      "id": "63aea8192b58",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "TOMA NOTA | ¿Qué es la singularidad? Una hipótesis sobre el futuro de la IA",
-      "resumen": "TOMA NOTA | ¿Qué es la singularidad? Una hipótesis sobre el futuro de la IA Telemundo Atlanta",
-      "contenido": "TOMA NOTA | ¿Qué es la singularidad? Una hipótesis sobre el futuro de la IA Telemundo Atlanta",
-      "fuente": "Telemundo Atlanta",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFdWamdoOFNzUFE3VWhsbGc0dUxJQmZ4dEN3Rk1MMkQ5c3piakNuOHhaNUtsUFZLSlFRQ19uSEoxaHRHQWZscWlsbnhrUk53cEtyRzZBN210LWh0SC1ZdWtLbzJtckVQcGJfa1hQMUFhVlhOeWRwLXFZa3NSdE5rZVR5NnB1dXAyV21lOWRLLThSSlZMQ2ZrbXNQN0dQU3ZoUFN3aF8zR3B4YjhwcjI0ZTRuYTXSAcgBQVVfeXFMT2ctbUZ4YkNRcUdSYW84Q3piMGVFZW1sNW8xWGg5SUFDeWd6NHltc2NqYnViZkc1U2hVNlZxeFFTemVmMDU4MmQyWXM1dm8xSUhRUEdDNUdnSVZZY240Y3JfenFadG0ydklRUEVoUjE5MzdDSEtTbjcyQ2FGbm9xdU1nelZYSjVlRXVld2FNSm0wbW9oZllUbW8xMW9WSjBjR2hidGxPSEhxVE8tSWtBdVUxb1JQaEdqd1R0MHJBdTRKN2JvVUpocVo?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFdWamdoOFNzUFE3VWhsbGc0dUxJQmZ4dEN3Rk1MMkQ5c3piakNuOHhaNUtsUFZLSlFRQ19uSEoxaHRHQWZscWlsbnhrUk53cEtyRzZBN210LWh0SC1ZdWtLbzJtckVQcGJfa1hQMUFhVlhOeWRwLXFZa3NSdE5rZVR5NnB1dXAyV21lOWRLLThSSlZMQ2ZrbXNQN0dQU3ZoUFN3aF8zR3B4YjhwcjI0ZTRuYTXSAcgBQVVfeXFMT2ctbUZ4YkNRcUdSYW84Q3piMGVFZW1sNW8xWGg5SUFDeWd6NHltc2NqYnViZkc1U2hVNlZxeFFTemVmMDU4MmQyWXM1dm8xSUhRUEdDNUdnSVZZY240Y3JfenFadG0ydklRUEVoUjE5MzdDSEtTbjcyQ2FGbm9xdU1nelZYSjVlRXVld2FNSm0wbW9oZllUbW8xMW9WSjBjR2hidGxPSEhxVE8tSWtBdVUxb1JQaEdqd1R0MHJBdTRKN2JvVUpocVo?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-29 18:31",
-      "timestamp": 1798569060
-    },
-    {
-      "id": "c3d34b4fd106",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Comienza en Dhamar un taller avanzado de capacitación en inteligencia artificial",
-      "resumen": "Comienza en Dhamar un taller avanzado de capacitación en inteligencia artificial وكالة سبأ",
-      "contenido": "Comienza en Dhamar un taller avanzado de capacitación en inteligencia artificial وكالة سبأ",
-      "fuente": "وكالة سبأ",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vRDJjYnhmTlJvZWwzMXluV0IyZFhicDFBM1l6aDBFUEVjSEgyRUlZam5IdWNEUG11dXU2THNuQWZRcWZwQTB3bVFCd2YyYzg?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vRDJjYnhmTlJvZWwzMXluV0IyZFhicDFBM1l6aDBFUEVjSEgyRUlZam5IdWNEUG11dXU2THNuQWZRcWZwQTB3bVFCd2YyYzg?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-29 18:07",
-      "timestamp": 1798567658
-    },
-    {
       "id": "fccc55e8113f",
       "categoria": "Nueva Tecnología",
       "titulo": "El regreso de Silent Hill era solo el principio: Konami prepara dos nuevas oleadas de juegos",
@@ -196,19 +209,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-29 17:01",
       "timestamp": 1798563702
-    },
-    {
-      "id": "2edb3001a821",
-      "categoria": "Nuevo Software",
-      "titulo": "¡Vota por tu distro, escritorio y navegador favoritos de 2026!",
-      "resumen": "Entramos en la recta final del año y eso significa una cosa: publicamos nuestra habitual encuesta, en la que os preguntamos por vuestra distribución, escritorio y navegador favoritos de 2026. Es toda una tradición en MuyLinux, qué más os puedo decir. Aun así, unas breves notas informativas de cómo funciona esto:...",
-      "contenido": "Entramos en la recta final del año y eso significa una cosa: publicamos nuestra habitual encuesta, en la que os preguntamos por vuestra distribución, escritorio y navegador favoritos de 2026. Es toda una tradición en MuyLinux, qué más os puedo decir. Aun así, unas breves notas informativas de cómo funciona esto:...",
-      "fuente": "muylinux.com",
-      "url": "https://www.muylinux.com/2026/12/29/encuesta-2026/",
-      "url_original": "https://www.muylinux.com/2026/12/29/encuesta-2026/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-29 15:34",
-      "timestamp": 1798558443
     },
     {
       "id": "9817ed9a50f4",
@@ -328,6 +328,19 @@
       "timestamp": 1796371200
     },
     {
+      "id": "4a4203a2b8f1",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Mejores auriculares gaming ¿Cuál comprar?",
+      "resumen": "Mejores auriculares gaming ¿Cuál comprar? Profesional Review",
+      "contenido": "Mejores auriculares gaming ¿Cuál comprar? Profesional Review\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
+      "fuente": "Profesional Review",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83UmdzZ1pCLS1FcEJ2OUd6SlR6eHRlZ3lIaVpwMThpOE80UHI0T1JfTVlqMmZoUmdfUHp4dWdaOFdSZ2pFMEc4MGtDRXRNNGF4M1puR291TjMyMkVmZ1pKV1pqa0lKSGZHX3VIc0lsUDNrN05oY05nOHZKbXYzQdIBogFBVV95cUxNOTNRZ1lBbHEtdkhjZndiVWd6MzZqa2ItWkRiZUg5Q2t4cGFNam9zUVBNUkNrei01SWlVY3ZpQnVaNVp3azBCWGdTRVNiY3ZRejlQdmNPVlpRRk1QU3FYLU44amNsc19wNktqdi12TVM0ckNfVDhTLVNmVTZ4Q3hSNW90cU92dTd3dmJDd2FQRnZrVXZfQWlyYnZ3SnVnMGpkM2c?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83UmdzZ1pCLS1FcEJ2OUd6SlR6eHRlZ3lIaVpwMThpOE80UHI0T1JfTVlqMmZoUmdfUHp4dWdaOFdSZ2pFMEc4MGtDRXRNNGF4M1puR291TjMyMkVmZ1pKV1pqa0lKSGZHX3VIc0lsUDNrN05oY05nOHZKbXYzQdIBogFBVV95cUxNOTNRZ1lBbHEtdkhjZndiVWd6MzZqa2ItWkRiZUg5Q2t4cGFNam9zUVBNUkNrei01SWlVY3ZpQnVaNVp3azBCWGdTRVNiY3ZRejlQdmNPVlpRRk1QU3FYLU44amNsc19wNktqdi12TVM0ckNfVDhTLVNmVTZ4Q3hSNW90cU92dTd3dmJDd2FQRnZrVXZfQWlyYnZ3SnVnMGpkM2c?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-11-30 08:00",
+      "timestamp": 1796025600
+    },
+    {
       "id": "5ca7fb07db4e",
       "categoria": "Datos Curiosos",
       "titulo": "Del gabinete de curiosidades a la experiencia inmersiva, así se repiensan los museos para captar nuevos públicos",
@@ -367,19 +380,6 @@
       "timestamp": 1794988800
     },
     {
-      "id": "f474e435bd85",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Análisis de Zelda Ocarina of Time Remake: una obra maestra que vuelve a brillar casi 30 años después",
-      "resumen": "Análisis de Zelda Ocarina of Time Remake: una obra maestra que vuelve a brillar casi 30 años después Vandal",
-      "contenido": "Análisis de Zelda Ocarina of Time Remake: una obra maestra que vuelve a brillar casi 30 años después Vandal\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
-      "fuente": "Vandal",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHY1NVdKdTNKYXRoWHJROEVxYnVIZXU3ZlhwSmtFOE5DWEt4c0NCbDkzenc3YTVJek9KOHowaVZJYnZPSHpJMnp2WEtqaWhWRjdFRW9FTF8xNFVnVzhzUk45SFZkTEY3QkNtMXZjSnpXajZaODkwUERuWWJKMlJFYlJCX2RaRTVCZTQxajBHYWJmZHdFTklKZndEMNIBoAFBVV95cUxPRXlMYS14U3NVOG8yUUp6WlRtcnAxT0trbFBpNFI5bGVjRlFUSnJ0aEtwNWFUOHZhTFhsSDd1UmpBUEFLYzluM0NVTkdxZUhvSy1nVHN6aXJMYmpxQ05HTTlkQTQ3NkVZR0pPbkFud2RjR1dZS1U2aVpWRk5UUlRUT2g3MzJsX1JwTG9mMFl4dUYzcXdyMm5ZbjcxN1VrOFRT?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHY1NVdKdTNKYXRoWHJROEVxYnVIZXU3ZlhwSmtFOE5DWEt4c0NCbDkzenc3YTVJek9KOHowaVZJYnZPSHpJMnp2WEtqaWhWRjdFRW9FTF8xNFVnVzhzUk45SFZkTEY3QkNtMXZjSnpXajZaODkwUERuWWJKMlJFYlJCX2RaRTVCZTQxajBHYWJmZHdFTklKZndEMNIBoAFBVV95cUxPRXlMYS14U3NVOG8yUUp6WlRtcnAxT0trbFBpNFI5bGVjRlFUSnJ0aEtwNWFUOHZhTFhsSDd1UmpBUEFLYzluM0NVTkdxZUhvSy1nVHN6aXJMYmpxQ05HTTlkQTQ3NkVZR0pPbkFud2RjR1dZS1U2aVpWRk5UUlRUT2g3MzJsX1JwTG9mMFl4dUYzcXdyMm5ZbjcxN1VrOFRT?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-04 08:00",
-      "timestamp": 1793779200
-    },
-    {
       "id": "1115e4501a38",
       "categoria": "Biotecnología",
       "titulo": "Biotecnología e IA: tres valores para seguir la transformación de la medicina",
@@ -404,6 +404,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-20 07:00",
       "timestamp": 1792479600
+    },
+    {
+      "id": "98dfa37877e9",
+      "categoria": "Datos Curiosos",
+      "titulo": "Samsung y Civitatis invitan a descubrir el Madrid de los Austrias con visitas guiadas gratuitas en octubre",
+      "resumen": "Samsung y Civitatis invitan a descubrir el Madrid de los Austrias con visitas guiadas gratuitas en octubre samsung.com",
+      "contenido": "Samsung y Civitatis invitan a descubrir el Madrid de los Austrias con visitas guiadas gratuitas en octubre samsung.com",
+      "fuente": "samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRXh6SHRxTDJBZEI2NUtVZmxiNFBHa2FGYkwzRzNramZJOUs3UXV2NFpTbE5WUjB4ak1NQUpPN3NKNWZUQ2RJeTNtaFB5dm1NbXBweUYyM1ZPN25oQ3pfeVdoMTMxVjVCVUkxbTlIMUZIOEhTWVBEb2ZhTE1KbFY1RGl0VGdXTDZUd0FlOUUxVHAzdzJIS3pybHZieVRxX1VVQ2N2Q2VYMXZWaHhJY2ZKUDkxcXdyalRPeFFTa3VUUkR4bENsSUhqMk5Ta18xWnlBaXJ5YUpZOHhwVFFPTzBVVA?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRXh6SHRxTDJBZEI2NUtVZmxiNFBHa2FGYkwzRzNramZJOUs3UXV2NFpTbE5WUjB4ak1NQUpPN3NKNWZUQ2RJeTNtaFB5dm1NbXBweUYyM1ZPN25oQ3pfeVdoMTMxVjVCVUkxbTlIMUZIOEhTWVBEb2ZhTE1KbFY1RGl0VGdXTDZUd0FlOUUxVHAzdzJIS3pybHZieVRxX1VVQ2N2Q2VYMXZWaHhJY2ZKUDkxcXdyalRPeFFTa3VUUkR4bENsSUhqMk5Ta18xWnlBaXJ5YUpZOHhwVFFPTzBVVA?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-14 07:00",
+      "timestamp": 1791961200
     },
     {
       "id": "4487236946f0",
@@ -443,19 +456,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-07-29 07:00",
       "timestamp": 1785308400
-    },
-    {
-      "id": "5eb2b31c61ba",
-      "categoria": "Datos Curiosos",
-      "titulo": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral",
-      "resumen": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral Municipalidad de Córdoba.",
-      "contenido": "Una de las primeras postales panorámicas de la ciudad: visita guiada al campanario de la Catedral Municipalidad de Córdoba.",
-      "fuente": "Municipalidad de Córdoba.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SdTNWX3g1Ri1HM29BbXh1SDk5UFZmMWpsVXNjYjBvQnNOdUNPVTRTYkhicHpNeDdzd0t4N01TOGFFMHZCLThWbTdIbWJiRzhPTEZCT2FHV1R4SG1BWFA4VmtHcw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SdTNWX3g1Ri1HM29BbXh1SDk5UFZmMWpsVXNjYjBvQnNOdUNPVTRTYkhicHpNeDdzd0t4N01TOGFFMHZCLThWbTdIbWJiRzhPTEZCT2FHV1R4SG1BWFA4VmtHcw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-07-15 07:00",
-      "timestamp": 1784098800
     }
   ]
 }
