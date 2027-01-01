@@ -1,7 +1,85 @@
 {
-  "ultima_actualizacion": "2027-01-01 17:56 UTC",
+  "ultima_actualizacion": "2027-01-01 23:21 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "d1f15cc3f0c1",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Yván Gil presenta balance de hitos científicos y tecnológicos alcanzados por Venezuela en 2026",
+      "resumen": "Yván Gil presenta balance de hitos científicos y tecnológicos alcanzados por Venezuela en 2026 Noticias Venevisión",
+      "contenido": "Yván Gil presenta balance de hitos científicos y tecnológicos alcanzados por Venezuela en 2026 Noticias Venevisión",
+      "fuente": "Noticias Venevisión",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3lIdjNqRVFTbHl5dTN2Z2RWVG9kRXFzSW9TQ0RrckVsRFJiRXlQN3IyQU5NN1ZIOTUxczVVLU5rZ2QwRnlTdzJUeXIzd1l4d0ZEdXY5OEwtTDA2YVRhYjV0d3Q5a2JKeDFWUmFCUFdIN2RUVnhOLUl5dmxfRUQ2NXpYMG4xZko3RUpJSkZGa3A5eHdscmRMUG1ELTJ4SkxsbWszUl9jSF9sbnhvcWZVcFF3dTdCVUFYNU15ZU5ZdjdPcDdQbmxJM0cya0hpUW9rbFJ5ZGNza1h4TmM?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3lIdjNqRVFTbHl5dTN2Z2RWVG9kRXFzSW9TQ0RrckVsRFJiRXlQN3IyQU5NN1ZIOTUxczVVLU5rZ2QwRnlTdzJUeXIzd1l4d0ZEdXY5OEwtTDA2YVRhYjV0d3Q5a2JKeDFWUmFCUFdIN2RUVnhOLUl5dmxfRUQ2NXpYMG4xZko3RUpJSkZGa3A5eHdscmRMUG1ELTJ4SkxsbWszUl9jSF9sbnhvcWZVcFF3dTdCVUFYNU15ZU5ZdjdPcDdQbmxJM0cya0hpUW9rbFJ5ZGNza1h4TmM?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 22:21",
+      "timestamp": 1798842060
+    },
+    {
+      "id": "27eb898a8b5e",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Ministro Yván Gil destaca los logros de Venezuela en ciencia y tecnología en 2026 - Radio Nacional de Venezuela",
+      "resumen": "Ministro Yván Gil destaca los logros de Venezuela en ciencia y tecnología en 2026 Radio Nacional de Venezuela - RNV",
+      "contenido": "Ministro Yván Gil destaca los logros de Venezuela en ciencia y tecnología en 2026 Radio Nacional de Venezuela - RNV",
+      "fuente": "RNV",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTmM0d2IzUk9aZkVMbTBUMDRkb2ZZeW5kTjZueTlCeHN0UkpxVWZpR1NHMlhTd1RwZzFMZjdJYnVLUVJxQnZ5dEpYS1VQbEQwX1pZRUFhSHk1ODhGNTFpdXFIZmRyY2pTR0tPS3JCdEJZTkhpU3NZeWtwdVdWb2s?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTmM0d2IzUk9aZkVMbTBUMDRkb2ZZeW5kTjZueTlCeHN0UkpxVWZpR1NHMlhTd1RwZzFMZjdJYnVLUVJxQnZ5dEpYS1VQbEQwX1pZRUFhSHk1ODhGNTFpdXFIZmRyY2pTR0tPS3JCdEJZTkhpU3NZeWtwdVdWb2s?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 20:24",
+      "timestamp": 1798835047
+    },
+    {
+      "id": "c18999fa58a7",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Los mejores accesorios para Steam Deck: docks, fundas, mochilas, protectores, joysticks Hall effect",
+      "resumen": "Si tienes una Steam Deck , es posible que te apetezca equiparla con accesorios , ya sea para llevarla más protegida, para modificarla, o simplemente por comodidad, ya que hay múltiples dispositivos que podemos comprar para este tipo de equipos. En el día de hoy veremos una recopilación de docks, fundas, mochilas,...",
+      "contenido": "Si tienes una Steam Deck , es posible que te apetezca equiparla con accesorios , ya sea para llevarla más protegida, para modificarla, o simplemente por comodidad, ya que hay múltiples dispositivos que podemos comprar para este tipo de equipos. En el día de hoy veremos una recopilación de docks, fundas, mochilas,...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/perifericos/mejores-accesorios-steam-deck-docks-fundas-mochilas-protectores-joysticks-hall-effect/",
+      "url_original": "https://hardzone.es/noticias/perifericos/mejores-accesorios-steam-deck-docks-fundas-mochilas-protectores-joysticks-hall-effect/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 20:02",
+      "timestamp": 1798833741
+    },
+    {
+      "id": "5caaa4ef90f4",
+      "categoria": "Nuevo Software",
+      "titulo": "Una moneda con un elefante apareció en una granja de hace 2.300 años. Remite a un rey que desencadenó una revuelta",
+      "resumen": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se ha podido datar. Está relacionada con un rey seléucida gracias a una inscripción y también a la imagen de un elefante...",
+      "contenido": "Se ha encontrado en la localidad israelí de Ness Ziona una granja del período helenístico. En esta construcción, de hace unos 2.300 años , se ha encontrado una moneda muy antigua cuya acuñación se ha podido datar. Está relacionada con un rey seléucida gracias a una inscripción y también a la imagen de un elefante...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "url_original": "https://www.genbeta.com/ciencia-1/moneda-elefante-aparecio-granja-hace-2-300-anos-remite-a-rey-que-desencadeno-revuelta",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 19:30",
+      "timestamp": 1798828249
+    },
+    {
+      "id": "7cf04ee85650",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Por qué tus auriculares Bluetooth suenan peor al activar el micrófono",
+      "resumen": "Si habitualmente utilizas auriculares Bluetooth para jugar en solitario, seguro que has notado una bajada en la calidad de los auriculares cuando pasas a un juego multijugador. A diferencia de lo que piensan muchos usuarios, no se trata de un problema con el juego. Tampoco con los auriculares. Se debe a que has...",
+      "contenido": "Si habitualmente utilizas auriculares Bluetooth para jugar en solitario, seguro que has notado una bajada en la calidad de los auriculares cuando pasas a un juego multijugador. A diferencia de lo que piensan muchos usuarios, no se trata de un problema con el juego. Tampoco con los auriculares. Se debe a que has...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/perifericos/calidad-sonido-auriculares-bluetooth-microfono/",
+      "url_original": "https://hardzone.es/noticias/perifericos/calidad-sonido-auriculares-bluetooth-microfono/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 18:02",
+      "timestamp": 1798826527
+    },
+    {
+      "id": "f6d79cc7bc2e",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Senacyt impulsó la planificación y el financiamiento científico en 2026",
+      "resumen": "Senacyt impulsó la planificación y el financiamiento científico en 2026 Agencia Guatemalteca de Noticias | AGN",
+      "contenido": "Senacyt impulsó la planificación y el financiamiento científico en 2026 Agencia Guatemalteca de Noticias | AGN",
+      "fuente": "Agencia Guatemalteca de Noticias | AGN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUY4RDRpQUh5TlREZmJXYnlxS3RUNEtaRUdCUVMxcUJkSHBHeE9TSFFWQllWTXhNT083eGlZZHhjcl80b0t1OE9iLWV4MmFMd19fNFppUFZNeDBOT0dKUmE2TWFsb3pOUXlGTlhTczhrYU9hMU9TbnYwTVRpdElFM2E4eGNyUXI3cEN4Q3h5RQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUY4RDRpQUh5TlREZmJXYnlxS3RUNEtaRUdCUVMxcUJkSHBHeE9TSFFWQllWTXhNT083eGlZZHhjcl80b0t1OE9iLWV4MmFMd19fNFppUFZNeDBOT0dKUmE2TWFsb3pOUXlGTlhTczhrYU9hMU9TbnYwTVRpdElFM2E4eGNyUXI3cEN4Q3h5RQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 18:01",
+      "timestamp": 1798826464
+    },
     {
       "id": "49cf155e0159",
       "categoria": "Criptomonedas",
@@ -172,45 +250,6 @@
       "timestamp": 1798799120
     },
     {
-      "id": "51a51419d2c1",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Lao Cai: Utilizar la eficacia práctica como medida de la aplicación de la Resolución No. 57-NQ/TW.",
-      "resumen": "Lao Cai: Utilizar la eficacia práctica como medida de la aplicación de la Resolución No. 57-NQ/TW. Vietnam.vn",
-      "contenido": "Lao Cai: Utilizar la eficacia práctica como medida de la aplicación de la Resolución No. 57-NQ/TW. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWxoR3AzYWdUclFVNWZvNGEwR3I3Nmktdm16N2psRllBc0hENnFjRnJlcFozWkZQcGZMR25RTUNTZU43Rl8tamloT3RLZmtvUWNRN1ZuNzYyZWNoQkloRkpyQmVxd2xzUThOQWJKTnFfdVBXcHJELXg3MzBjWUh0WnppT0ZQVURNYnJsVnRYV1piOW5UT2R0NFZsYXBKMmlkZjk0cQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWxoR3AzYWdUclFVNWZvNGEwR3I3Nmktdm16N2psRllBc0hENnFjRnJlcFozWkZQcGZMR25RTUNTZU43Rl8tamloT3RLZmtvUWNRN1ZuNzYyZWNoQkloRkpyQmVxd2xzUThOQWJKTnFfdVBXcHJELXg3MzBjWUh0WnppT0ZQVURNYnJsVnRYV1piOW5UT2R0NFZsYXBKMmlkZjk0cQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 09:59",
-      "timestamp": 1798797589
-    },
-    {
-      "id": "a9d45005c1f4",
-      "categoria": "Nueva Tecnología",
-      "titulo": "DOSBox y el reto de ejecutar juegos antiguos: por qué los procesadores modernos no saben qué hacer con el código directo de los 90",
-      "resumen": "La evolución de los procesos de fabricación de los procesadores ha permitido incrementar el número de transistores que podemos meter en el mismo espacio que antaño. Por este, y otros motivos, cualquier procesador actual tiene millones de veces más capacidad de cálculo que todos los procesadores de los años 90, la,...",
-      "contenido": "La evolución de los procesos de fabricación de los procesadores ha permitido incrementar el número de transistores que podemos meter en el mismo espacio que antaño. Por este, y otros motivos, cualquier procesador actual tiene millones de veces más capacidad de cálculo que todos los procesadores de los años 90, la,...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/dosbox-reto-ejecutar-juegos-antiguos-procesadores-modernos/",
-      "url_original": "https://hardzone.es/noticias/juegos/dosbox-reto-ejecutar-juegos-antiguos-procesadores-modernos/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 08:10",
-      "timestamp": 1798791042
-    },
-    {
-      "id": "ba15e3b8a498",
-      "categoria": "Nuevo Software",
-      "titulo": "Hacienda confirma que ingresar dinero en la cuenta de ahorro de un niño es una donación que hay que declarar por cada aportación",
-      "resumen": "Abrir una cuenta de ahorro a nombre de un hijo e ir ingresándole dinero para cuando sea mayor tiene una implicación fiscal que puede pasar desapercibida . La Dirección General de Tributos ha respondido a una consulta vinculante del 13 de noviembre de 2026 formulada en nombre de un niño de dos años y medio. Sus...",
-      "contenido": "Abrir una cuenta de ahorro a nombre de un hijo e ir ingresándole dinero para cuando sea mayor tiene una implicación fiscal que puede pasar desapercibida . La Dirección General de Tributos ha respondido a una consulta vinculante del 13 de noviembre de 2026 formulada en nombre de un niño de dos años y medio. Sus...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/espana/hacienda-confirma-que-ingresar-dinero-cuenta-ahorro-nino-donacion-que-hay-que-declarar-cada-aportacion",
-      "url_original": "https://www.genbeta.com/espana/hacienda-confirma-que-ingresar-dinero-cuenta-ahorro-nino-donacion-que-hay-que-declarar-cada-aportacion",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 09:00",
-      "timestamp": 1798790449
-    },
-    {
       "id": "19712c8e76b4",
       "categoria": "Avances Tecnológicos",
       "titulo": "Damion Demeter, investigador: «Los nuevos mapas de alta precisión revelan cómo se organiza el cerebro infantil»",
@@ -222,45 +261,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2027-01-01 08:00",
       "timestamp": 1798790400
-    },
-    {
-      "id": "9b80d8bf8645",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Es hora de dar oportunidad a las tecnologías climáticas experimentales",
-      "resumen": "Es hora de dar oportunidad a las tecnologías climáticas experimentales MILENIO",
-      "contenido": "Es hora de dar oportunidad a las tecnologías climáticas experimentales MILENIO",
-      "fuente": "MILENIO",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZllZcEk4d0wwZFlDOGltTU90cmFvMUZYVGUtb1BGT3RvMUxLTGRDMkNneElZVl82NjZ1WXNyZ3dsX2huVUt2aGhfekp1cmNYZ2lxY3NzSkR0dVljaTc2UXBjTk1oQ1k0aTlBcUhyaV9hRnZBLXJ2TU1BMG1DR0tpQVVpVVZkb2VaVHc2VWdaU0VNQnM2NjVRT3VvWEVtM0pjdC1lNnhKQXREWE5QVmxBM0J2MFFXckRvc0E40gG7AUFVX3lxTE5VaHI5UzlvM25La21RZG45V1c3NXlWamgxVW85QzFORXVQdlBDRHZZcWJqc3NWSVAybk9JYzRxLW9zTG44YlF5Y0FINkRLdkI1Ym1lYUZqTEQ1U0cwSkUzM1l3ODlteWF2SldGNFVCUjdkWUpOV1ZtM3U3RDVadGNPcm9ORGRteXBWLVUxVXY5aWFkdVBtbmVIOHhISWdhaGpMenNKWlN6R3ItSEJ0VlZhV283TFRVc19qcGs?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZllZcEk4d0wwZFlDOGltTU90cmFvMUZYVGUtb1BGT3RvMUxLTGRDMkNneElZVl82NjZ1WXNyZ3dsX2huVUt2aGhfekp1cmNYZ2lxY3NzSkR0dVljaTc2UXBjTk1oQ1k0aTlBcUhyaV9hRnZBLXJ2TU1BMG1DR0tpQVVpVVZkb2VaVHc2VWdaU0VNQnM2NjVRT3VvWEVtM0pjdC1lNnhKQXREWE5QVmxBM0J2MFFXckRvc0E40gG7AUFVX3lxTE5VaHI5UzlvM25La21RZG45V1c3NXlWamgxVW85QzFORXVQdlBDRHZZcWJqc3NWSVAybk9JYzRxLW9zTG44YlF5Y0FINkRLdkI1Ym1lYUZqTEQ1U0cwSkUzM1l3ODlteWF2SldGNFVCUjdkWUpOV1ZtM3U3RDVadGNPcm9ORGRteXBWLVUxVXY5aWFkdVBtbmVIOHhISWdhaGpMenNKWlN6R3ItSEJ0VlZhV283TFRVc19qcGs?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 07:04",
-      "timestamp": 1798787043
-    },
-    {
-      "id": "0b0dd6f28e3a",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Instituto Militar de Ciencia y Tecnología: Utilizar el contenido del trabajo como motivación para la formación en lenguas extranjeras. -...",
-      "resumen": "Instituto Militar de Ciencia y Tecnología: Utilizar el contenido del trabajo como motivación para la formación en lenguas extranjeras. Vietnam.vn",
-      "contenido": "Instituto Militar de Ciencia y Tecnología: Utilizar el contenido del trabajo como motivación para la formación en lenguas extranjeras. Vietnam.vn",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0RMNy0wWEZ5cklrZWJIVWpmQncwTHA1cmlfVDdOOHdrRXlmN0JncER3ajN0MVVVbWhBWHVsNGV5czN3MHp1VXpYdXFfbUI5RlItMHpreDhxUl85ZWo4LXBZTjZ4Qm9nX2h0Y0lrcDdhM2hGSHRfeGREZk1HNnI3dXZ4OXFLS1hXWEFzdWlVaVZRQTZIaU1GQVhaTnZnODQ4aWppNEZhd3JIOVE2Z0xkYTNWbDBweHNo?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0RMNy0wWEZ5cklrZWJIVWpmQncwTHA1cmlfVDdOOHdrRXlmN0JncER3ajN0MVVVbWhBWHVsNGV5czN3MHp1VXpYdXFfbUI5RlItMHpreDhxUl85ZWo4LXBZTjZ4Qm9nX2h0Y0lrcDdhM2hGSHRfeGREZk1HNnI3dXZ4OXFLS1hXWEFzdWlVaVZRQTZIaU1GQVhaTnZnODQ4aWppNEZhd3JIOVE2Z0xkYTNWbDBweHNo?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 06:24",
-      "timestamp": 1798784692
-    },
-    {
-      "id": "e8fc00b898ac",
-      "categoria": "Nueva Tecnología",
-      "titulo": "Steam añade casi 400 juegos en poco más de dos días y más del 65% de ellos habría utilizado IA",
-      "resumen": "En los últimos 2 días se han añadido a Steam 400 juegos , sin embargo, a diferencia de otros años, la mayoría de ellos no son creados por humanos, sino por un IA, lo que hace que el mercado tenga mucho más donde elegir, pero sin la esencia de una persona detrás. Y es que sí, al final todos ellos siguen la idea de...",
-      "contenido": "En los últimos 2 días se han añadido a Steam 400 juegos , sin embargo, a diferencia de otros años, la mayoría de ellos no son creados por humanos, sino por un IA, lo que hace que el mercado tenga mucho más donde elegir, pero sin la esencia de una persona detrás. Y es que sí, al final todos ellos siguen la idea de...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/juegos/steam-400-juegos-ia-2026/",
-      "url_original": "https://hardzone.es/noticias/juegos/steam-400-juegos-ia-2026/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 19:55",
-      "timestamp": 1798746937
     },
     {
       "id": "d6ddda06e194",
@@ -302,6 +302,19 @@
       "timestamp": 1797408000
     },
     {
+      "id": "52d5874b9a04",
+      "categoria": "Biotecnología",
+      "titulo": "Importancia de la validación de las líneas celulares utilizadas en investigación",
+      "resumen": "Importancia de la validación de las líneas celulares utilizadas en investigación Genotipia",
+      "contenido": "Importancia de la validación de las líneas celulares utilizadas en investigación Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pY2ZGVXBOMWJwODFNaGU5b19YVVdqTXRaZ2VtaXRVOWRKSlZVR1NzaGc5NXl2X3BHbDBrRDZFTkF6ZFBMSTlUN1NWSGRGLTdsZldMdmRSWV9mUlM0VUtFWEpDUGZhbDFtV1Rn?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pY2ZGVXBOMWJwODFNaGU5b19YVVdqTXRaZ2VtaXRVOWRKSlZVR1NzaGc5NXl2X3BHbDBrRDZFTkF6ZFBMSTlUN1NWSGRGLTdsZldMdmRSWV9mUlM0VUtFWEpDUGZhbDFtV1Rn?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-10 20:22",
+      "timestamp": 1796934149
+    },
+    {
       "id": "a5d4ad4d00aa",
       "categoria": "Juegos y Reseñas",
       "titulo": "Raider Kid and the Ruby Chest: análisis y veredicto final",
@@ -313,19 +326,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-08 08:00",
       "timestamp": 1796716800
-    },
-    {
-      "id": "b2b93818a90b",
-      "categoria": "Juegos y Reseñas",
-      "titulo": "Mejores auriculares gaming ¿Cuál comprar?",
-      "resumen": "Mejores auriculares gaming ¿Cuál comprar? Profesional Review",
-      "contenido": "Mejores auriculares gaming ¿Cuál comprar? Profesional Review\n\nReseña y técnica para ganar: priorizá el control de recursos y la economía temprana antes de forzar peleas arriesgadas.",
-      "fuente": "Profesional Review",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83UmdzZ1pCLS1FcEJ2OUd6SlR6eHRlZ3lIaVpwMThpOE80UHI0T1JfTVlqMmZoUmdfUHp4dWdaOFdSZ2pFMEc4MGtDRXRNNGF4M1puR291TjMyMkVmZ1pKV1pqa0lKSGZHX3VIc0lsUDNrN05oY05nOHZKbXYzQdIBgwFBVV95cUxQdTR2eFd4ejdrT0w0MFpldi1qR1p6em83UVYzb2c3X1RlTG9mSzF4bll3N0haaUM5cFpRWXl1cDcxNnQyQURXcmhKaG9xdFY1YVI5emliejQ4dHN1dXRWVk53UHY1RjA3Zk43UVlGSE5mUEd4WXZuVHdNVjUyNDRiOWQ5QQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83UmdzZ1pCLS1FcEJ2OUd6SlR6eHRlZ3lIaVpwMThpOE80UHI0T1JfTVlqMmZoUmdfUHp4dWdaOFdSZ2pFMEc4MGtDRXRNNGF4M1puR291TjMyMkVmZ1pKV1pqa0lKSGZHX3VIc0lsUDNrN05oY05nOHZKbXYzQdIBgwFBVV95cUxQdTR2eFd4ejdrT0w0MFpldi1qR1p6em83UVYzb2c3X1RlTG9mSzF4bll3N0haaUM5cFpRWXl1cDcxNnQyQURXcmhKaG9xdFY1YVI5emliejQ4dHN1dXRWVk53UHY1RjA3Zk43UVlGSE5mUEd4WXZuVHdNVjUyNDRiOWQ5QQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-11-30 08:00",
-      "timestamp": 1796025600
     },
     {
       "id": "5ca7fb07db4e",
@@ -393,6 +393,19 @@
       "timestamp": 1793257200
     },
     {
+      "id": "20626efdfb45",
+      "categoria": "Juegos y Reseñas",
+      "titulo": "Embargo de reseñas de GTA 6: fecha, hora y nota en Metacritic",
+      "resumen": "Embargo de reseñas de GTA 6: fecha, hora y nota en Metacritic games.gg",
+      "contenido": "Embargo de reseñas de GTA 6: fecha, hora y nota en Metacritic games.gg\n\nAnálisis y guía práctica: ajustá sensibilidad, audio direccional y mapa de teclas para reducir el tiempo de reacción.",
+      "fuente": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOak40Y0N2RGVMbW5ZN2JBNmJST0ZzWFlIaU5kSV9uQW1pekRlSXJWNTNEaDJqVjYxYWpWNVhSb01CVEw0dF92NW9mRElHei1kNS1OelBqRjZiWHJpVHAzTXVLYU5jMTB4Q3pGd2NkbC1oQ19LTnY1T0lfRFQzZmpqSGt5dE1sQWtrVHdvZ0s1SURaNGhfX1JJdGlabWlxcnBTeHdrdjRkVlctcWV4?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOak40Y0N2RGVMbW5ZN2JBNmJST0ZzWFlIaU5kSV9uQW1pekRlSXJWNTNEaDJqVjYxYWpWNVhSb01CVEw0dF92NW9mRElHei1kNS1OelBqRjZiWHJpVHAzTXVLYU5jMTB4Q3pGd2NkbC1oQ19LTnY1T0lfRFQzZmpqSGt5dE1sQWtrVHdvZ0s1SURaNGhfX1JJdGlabWlxcnBTeHdrdjRkVlctcWV4?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-29 07:00",
+      "timestamp": 1793257200
+    },
+    {
       "id": "ec41c8457687",
       "categoria": "Biotecnología",
       "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
@@ -417,19 +430,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-14 07:00",
       "timestamp": 1791961200
-    },
-    {
-      "id": "4487236946f0",
-      "categoria": "Biotecnología",
-      "titulo": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA",
-      "resumen": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
-      "contenido": "Las 3 carreras que podrían tener mayor demanda laboral en el futuro, según la IA Red Uno",
-      "fuente": "Red Uno",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSXlzWmZZSjFOcG5IeFRrcE1nYTNKQ1UtaVAzcjRvSUxIMHZGZFlqdG93NHNxWjFidU5rU3R1a0lKaEZNVThpWklfS0ctcEREMHdGaDh1S3JFXzNpZVdKQTkwbU5XZkdjTTFPQXdTTTN6d3NHOWN2dFZHZ2JLOVljOHYzWkh6dGpsd0k2WVFObm5hcURtZko4cnVIWlNROTFnQW5wUjlRRllxRWFONk9LLU1YenVtVWpXQzc3M2VGVW9tamYtR3dTMHVn?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-08-23 07:00",
-      "timestamp": 1787468400
     },
     {
       "id": "ba343e9cecc9",
