@@ -1,19 +1,110 @@
 {
-  "ultima_actualizacion": "2027-01-01 01:12 UTC",
+  "ultima_actualizacion": "2027-01-01 09:20 UTC",
   "total": 35,
   "noticias": [
     {
-      "id": "9a9aae87af11",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Atienden con soporte tecnológico a más de 117 mil estudiantes en Chihuahua durante 2026",
-      "resumen": "Atienden con soporte tecnológico a más de 117 mil estudiantes en Chihuahua durante 2026 El Sol de México",
-      "contenido": "Atienden con soporte tecnológico a más de 117 mil estudiantes en Chihuahua durante 2026 El Sol de México",
-      "fuente": "El Sol de México",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUZzZFd3bTlmY0xHSjFTUmNyeG04MTBFUGxQbnZKT3pvZklzYTI2Tjlkdm82RjVET3dha1BCVVVDeU41VFBJOUhxV201eG5qM20tVDB5RTZ6SEpmR0tneTlKNkUzRHItWm5vOVpCdHdzMDBlZTUwUk5hNERDVXJWTnJybUZmSUtYXzNEX1JkdTE5Y2hjeE9YUUVSQ21USXBzMlpCbzZEbWRfOEVucTdyTGcwMThuN1pDSDhNMGRCdEJSN2FOblEtbnRXTlROSXlmV1JFMFZQalJYQQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUZzZFd3bTlmY0xHSjFTUmNyeG04MTBFUGxQbnZKT3pvZklzYTI2Tjlkdm82RjVET3dha1BCVVVDeU41VFBJOUhxV201eG5qM20tVDB5RTZ6SEpmR0tneTlKNkUzRHItWm5vOVpCdHdzMDBlZTUwUk5hNERDVXJWTnJybUZmSUtYXzNEX1JkdTE5Y2hjeE9YUUVSQ21USXBzMlpCbzZEbWRfOEVucTdyTGcwMThuN1pDSDhNMGRCdEJSN2FOblEtbnRXTlROSXlmV1JFMFZQalJYQQ?oc=5",
+      "id": "a9d45005c1f4",
+      "categoria": "Nueva Tecnología",
+      "titulo": "DOSBox y el reto de ejecutar juegos antiguos: por qué los procesadores modernos no saben qué hacer con el código directo de los 90",
+      "resumen": "La evolución de los procesos de fabricación de los procesadores ha permitido incrementar el número de transistores que podemos meter en el mismo espacio que antaño. Por este, y otros motivos, cualquier procesador actual tiene millones de veces más capacidad de cálculo que todos los procesadores de los años 90, la,...",
+      "contenido": "La evolución de los procesos de fabricación de los procesadores ha permitido incrementar el número de transistores que podemos meter en el mismo espacio que antaño. Por este, y otros motivos, cualquier procesador actual tiene millones de veces más capacidad de cálculo que todos los procesadores de los años 90, la,...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/juegos/dosbox-reto-ejecutar-juegos-antiguos-procesadores-modernos/",
+      "url_original": "https://hardzone.es/noticias/juegos/dosbox-reto-ejecutar-juegos-antiguos-procesadores-modernos/",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 21:11",
-      "timestamp": 1798751475
+      "fecha": "2027-01-01 08:10",
+      "timestamp": 1798791042
+    },
+    {
+      "id": "ba15e3b8a498",
+      "categoria": "Nuevo Software",
+      "titulo": "Hacienda confirma que ingresar dinero en la cuenta de ahorro de un niño es una donación que hay que declarar por cada aportación",
+      "resumen": "Abrir una cuenta de ahorro a nombre de un hijo e ir ingresándole dinero para cuando sea mayor tiene una implicación fiscal que puede pasar desapercibida . La Dirección General de Tributos ha respondido a una consulta vinculante del 13 de noviembre de 2026 formulada en nombre de un niño de dos años y medio. Sus...",
+      "contenido": "Abrir una cuenta de ahorro a nombre de un hijo e ir ingresándole dinero para cuando sea mayor tiene una implicación fiscal que puede pasar desapercibida . La Dirección General de Tributos ha respondido a una consulta vinculante del 13 de noviembre de 2026 formulada en nombre de un niño de dos años y medio. Sus...",
+      "fuente": "genbeta.com",
+      "url": "https://www.genbeta.com/espana/hacienda-confirma-que-ingresar-dinero-cuenta-ahorro-nino-donacion-que-hay-que-declarar-cada-aportacion",
+      "url_original": "https://www.genbeta.com/espana/hacienda-confirma-que-ingresar-dinero-cuenta-ahorro-nino-donacion-que-hay-que-declarar-cada-aportacion",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 09:00",
+      "timestamp": 1798790449
+    },
+    {
+      "id": "3e5e035bca88",
+      "categoria": "Criptomonedas",
+      "titulo": "Bitcoin en 2027: cuánto margen de seguridad le queda frente a la IA y la cuántica",
+      "resumen": "Un solo traslado puede reducir la exposición de miles de bitcoin. Para quien cobra a diario, el riesgo puede volver con el siguiente pago. La nota Bitcoin en 2027: cuánto margen de seguridad le queda frente a la IA y la cuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Un solo traslado puede reducir la exposición de miles de bitcoin. Para quien cobra a diario, el riesgo puede volver con el siguiente pago. La nota Bitcoin en 2027: cuánto margen de seguridad le queda frente a la IA y la cuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/tecnologia/bitcoin-ante-2027-cuanto-margen-seguridad-le-queda/",
+      "url_original": "https://www.criptonoticias.com/tecnologia/bitcoin-ante-2027-cuanto-margen-seguridad-le-queda/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 08:00",
+      "timestamp": 1798790400
+    },
+    {
+      "id": "9b80d8bf8645",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Es hora de dar oportunidad a las tecnologías climáticas experimentales",
+      "resumen": "Es hora de dar oportunidad a las tecnologías climáticas experimentales Milenio",
+      "contenido": "Es hora de dar oportunidad a las tecnologías climáticas experimentales Milenio",
+      "fuente": "Milenio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZllZcEk4d0wwZFlDOGltTU90cmFvMUZYVGUtb1BGT3RvMUxLTGRDMkNneElZVl82NjZ1WXNyZ3dsX2huVUt2aGhfekp1cmNYZ2lxY3NzSkR0dVljaTc2UXBjTk1oQ1k0aTlBcUhyaV9hRnZBLXJ2TU1BMG1DR0tpQVVpVVZkb2VaVHc2VWdaU0VNQnM2NjVRT3VvWEVtM0pjdC1lNnhKQXREWE5QVmxBM0J2MFFXckRvc0E40gG7AUFVX3lxTE5VaHI5UzlvM25La21RZG45V1c3NXlWamgxVW85QzFORXVQdlBDRHZZcWJqc3NWSVAybk9JYzRxLW9zTG44YlF5Y0FINkRLdkI1Ym1lYUZqTEQ1U0cwSkUzM1l3ODlteWF2SldGNFVCUjdkWUpOV1ZtM3U3RDVadGNPcm9ORGRteXBWLVUxVXY5aWFkdVBtbmVIOHhISWdhaGpMenNKWlN6R3ItSEJ0VlZhV283TFRVc19qcGs?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZllZcEk4d0wwZFlDOGltTU90cmFvMUZYVGUtb1BGT3RvMUxLTGRDMkNneElZVl82NjZ1WXNyZ3dsX2huVUt2aGhfekp1cmNYZ2lxY3NzSkR0dVljaTc2UXBjTk1oQ1k0aTlBcUhyaV9hRnZBLXJ2TU1BMG1DR0tpQVVpVVZkb2VaVHc2VWdaU0VNQnM2NjVRT3VvWEVtM0pjdC1lNnhKQXREWE5QVmxBM0J2MFFXckRvc0E40gG7AUFVX3lxTE5VaHI5UzlvM25La21RZG45V1c3NXlWamgxVW85QzFORXVQdlBDRHZZcWJqc3NWSVAybk9JYzRxLW9zTG44YlF5Y0FINkRLdkI1Ym1lYUZqTEQ1U0cwSkUzM1l3ODlteWF2SldGNFVCUjdkWUpOV1ZtM3U3RDVadGNPcm9ORGRteXBWLVUxVXY5aWFkdVBtbmVIOHhISWdhaGpMenNKWlN6R3ItSEJ0VlZhV283TFRVc19qcGs?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 07:04",
+      "timestamp": 1798787043
+    },
+    {
+      "id": "1f4db316a0d0",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "La inteligencia artificial dio en 2026 un salto hacia la autonomía y los descubrimientos científicos",
+      "resumen": "La inteligencia artificial dio en 2026 un salto hacia la autonomía y los descubrimientos científicos Diario Libre",
+      "contenido": "La inteligencia artificial dio en 2026 un salto hacia la autonomía y los descubrimientos científicos Diario Libre",
+      "fuente": "Diario Libre",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekswa0lqTzFnVFlpVTg1VklVcWtGeHBZbGh6Nmc2bjhTUE1pTlkyb2w2LXZ3QlFiVTBVYnR4Zm9LVlFKVGE0LXNqNkdreXYzYjNPb056MzZmc0p4RmQyQmlCSUsyckxEZ2xxZ0hOalFEdmxFb252UlFBQWpuUDRralhaUG12TkJuSTNmTnpId1pTcU9kV3pXSjNxUW5oOFEtTTZwMmM3Nk1mYXhtMVc2TjkzOEw2eHZyV2pDVEVheUtpemRqU1NwNWV30gHPAUFVX3lxTE82cFhpb2Y0V1ZPNlk0ck1rek5JNnRlUC1LZk5HYmZ5ay1CQmNHZHVMcEFrT3RWbEhmMnlhSWR4cmgtTm0zVkdhb1NtOHNKdEZqbnpqb1QwTm9iUDVfWHJERlAxRFp4SW9DOHpBMHN6YzJmSzJhX1VKbnBiVktudXdfNDU3TTJyRGZZeFpBc19SeERBR1VjNzF2RG1xWWMzSUpRTjVyN0NEY3F0QkhxaFdPb3JsUFJWTTBDeVIzMmwzY2RRSGtYU2dCb1g3czgzdw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekswa0lqTzFnVFlpVTg1VklVcWtGeHBZbGh6Nmc2bjhTUE1pTlkyb2w2LXZ3QlFiVTBVYnR4Zm9LVlFKVGE0LXNqNkdreXYzYjNPb056MzZmc0p4RmQyQmlCSUsyckxEZ2xxZ0hOalFEdmxFb252UlFBQWpuUDRralhaUG12TkJuSTNmTnpId1pTcU9kV3pXSjNxUW5oOFEtTTZwMmM3Nk1mYXhtMVc2TjkzOEw2eHZyV2pDVEVheUtpemRqU1NwNWV30gHPAUFVX3lxTE82cFhpb2Y0V1ZPNlk0ck1rek5JNnRlUC1LZk5HYmZ5ay1CQmNHZHVMcEFrT3RWbEhmMnlhSWR4cmgtTm0zVkdhb1NtOHNKdEZqbnpqb1QwTm9iUDVfWHJERlAxRFp4SW9DOHpBMHN6YzJmSzJhX1VKbnBiVktudXdfNDU3TTJyRGZZeFpBc19SeERBR1VjNzF2RG1xWWMzSUpRTjVyN0NEY3F0QkhxaFdPb3JsUFJWTTBDeVIzMmwzY2RRSGtYU2dCb1g3czgzdw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 05:58",
+      "timestamp": 1798783103
+    },
+    {
+      "id": "3f8afe1d38b5",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "La Red Global de Expertos en IA de Vietnam abre el plazo de inscripción para participar en 2027.",
+      "resumen": "La Red Global de Expertos en IA de Vietnam abre el plazo de inscripción para participar en 2027. Vietnam.vn",
+      "contenido": "La Red Global de Expertos en IA de Vietnam abre el plazo de inscripción para participar en 2027. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnRKMkQxeTctTVIxRm5ZRDlUekJ3emhRanE4dkdfTmVRS3dqS0pJM3IxVTRsUV9TQS1wLU1yWHB5d1dqM3JsMHJVMmJaLUtXNHR1d3dJUjdRbFQ2S3oxSnhlQ2I3WkR6UFBNd1M4ckVheUFBTDVWVUpTYlRlTElFRTYwWjU2Q3VaMXBTU1ZHN2FsQlJVWFNvbU5UcHVIYko0QVVmaEpZMU4tZw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnRKMkQxeTctTVIxRm5ZRDlUekJ3emhRanE4dkdfTmVRS3dqS0pJM3IxVTRsUV9TQS1wLU1yWHB5d1dqM3JsMHJVMmJaLUtXNHR1d3dJUjdRbFQ2S3oxSnhlQ2I3WkR6UFBNd1M4ckVheUFBTDVWVUpTYlRlTElFRTYwWjU2Q3VaMXBTU1ZHN2FsQlJVWFNvbU5UcHVIYko0QVVmaEpZMU4tZw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 05:48",
+      "timestamp": 1798782525
+    },
+    {
+      "id": "fbf5611f9dd3",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Dando la bienvenida al Año de la Cabra 2027: Mirando hacia nuevas oportunidades para las ciencias sociales y las humanidades.",
+      "resumen": "Dando la bienvenida al Año de la Cabra 2027: Mirando hacia nuevas oportunidades para las ciencias sociales y las humanidades. Vietnam.vn",
+      "contenido": "Dando la bienvenida al Año de la Cabra 2027: Mirando hacia nuevas oportunidades para las ciencias sociales y las humanidades. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkJEakhmSE9UUnRlY1hwNk82NWozWEFfWE13ekRfU0JmN0NkcjFyWEMwRl9wTURLTk0zQ18xaUJJY1BhUXk1NTY2djRGMU1KRGFBbHJacVp6MTh0QmtPQUZpTXZYN19iYzF3bWhkN1FpVFIxUG43SUx4SGlxWE1SVDRJdjVBRlEtRWJMWU10ZzYtRTFsSTE4TlpFNHRrSndtYkE?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkJEakhmSE9UUnRlY1hwNk82NWozWEFfWE13ekRfU0JmN0NkcjFyWEMwRl9wTURLTk0zQ18xaUJJY1BhUXk1NTY2djRGMU1KRGFBbHJacVp6MTh0QmtPQUZpTXZYN19iYzF3bWhkN1FpVFIxUG43SUx4SGlxWE1SVDRJdjVBRlEtRWJMWU10ZzYtRTFsSTE4TlpFNHRrSndtYkE?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 04:57",
+      "timestamp": 1798779420
+    },
+    {
+      "id": "cf23095f9ea6",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Las tecnologías que marcaron 2026: separar prototipos de productos reales",
+      "resumen": "Las tecnologías que marcaron 2026: separar prototipos de productos reales CineMedios",
+      "contenido": "Las tecnologías que marcaron 2026: separar prototipos de productos reales CineMedios",
+      "fuente": "CineMedios",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1M0dHJkYzVRUkN4VFZqTEZrZTdhcHNTamZ3VDU2em91NVVVdUZFcklkaS1fM2dKTnVjbm9DYVJRNUZQUUlGWTV3Q1BuOHhlRjIyWVN3SWE5ZDBPN1J3ZzlMOXhPcVlIS1lzMmxfMHFxaFNIR1hUaGJnTWt5UjAtVEhKbw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1M0dHJkYzVRUkN4VFZqTEZrZTdhcHNTamZ3VDU2em91NVVVdUZFcklkaS1fM2dKTnVjbm9DYVJRNUZQUUlGWTV3Q1BuOHhlRjIyWVN3SWE5ZDBPN1J3ZzlMOXhPcVlIS1lzMmxfMHFxaFNIR1hUaGJnTWt5UjAtVEhKbw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-01 01:19",
+      "timestamp": 1798766340
     },
     {
       "id": "e8fc00b898ac",
@@ -40,19 +131,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-31 19:45",
       "timestamp": 1798746343
-    },
-    {
-      "id": "eaf6de76fe36",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "La alerta de Anthropic tras sufrir un intento de ciberataque en plena carrera por la inteligencia artificial",
-      "resumen": "La alerta de Anthropic tras sufrir un intento de ciberataque en plena carrera por la inteligencia artificial MUNDIARIO",
-      "contenido": "La alerta de Anthropic tras sufrir un intento de ciberataque en plena carrera por la inteligencia artificial MUNDIARIO",
-      "fuente": "MUNDIARIO",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTC1rdDRUZmdodG4wdnB6UzdMLWE3dmRWTlR0MkZBQXJkRHAwaE9CdjU4eERhajVlX0daNXprM2ExXzFaZ2wyZ25NMDlWM3o4Z1dVUmNEcDFCVmtWSnRUVXhOcVBCeTRDT3d0MGc3dS1aMFdUMV9MWHVwTjR2UUI2OWNnM2ZCRGViTGp2NkdveWM4RDh1MmNiMEdVdlU0YmlNZTRiMnNfOW14X1NtWUYxUVBUcUk5cnVSZ1pQYXFLd0Exa0ZCbW90ZUNGaHQxM01zSERzQVhMMU9iRWhfcERnNzZWX0k0SU3SAewBQVVfeXFMUDYzaWdrMVRqdEpsWW9XX1hpN0FObFliY05Kc0hfR2ZqVWI5elkwUmtKWGZ6VWVObFA5WFNOcTZiTHRFOFdKY2ZvZWMwRlFKSzBtOUZPWGVZaktWbHdsRWxJeW8zZktmeENGVU03Tm42VWVndmQ3aWdYeXJYc1dobi1sSGtrSktwNjYzbFV6aC1KcUEtSGRyQ01YRnFvdE9mSnZvUE01b1NrU2dDX2QzZXJZcjJLTWp2dWN6M3ZnTmlCd0JXbUlxYlU4b0ZxSU1BRE4tZUdqRDRFSkFuYVloZURQQXpxOHc3NXJFME0?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTC1rdDRUZmdodG4wdnB6UzdMLWE3dmRWTlR0MkZBQXJkRHAwaE9CdjU4eERhajVlX0daNXprM2ExXzFaZ2wyZ25NMDlWM3o4Z1dVUmNEcDFCVmtWSnRUVXhOcVBCeTRDT3d0MGc3dS1aMFdUMV9MWHVwTjR2UUI2OWNnM2ZCRGViTGp2NkdveWM4RDh1MmNiMEdVdlU0YmlNZTRiMnNfOW14X1NtWUYxUVBUcUk5cnVSZ1pQYXFLd0Exa0ZCbW90ZUNGaHQxM01zSERzQVhMMU9iRWhfcERnNzZWX0k0SU3SAewBQVVfeXFMUDYzaWdrMVRqdEpsWW9XX1hpN0FObFliY05Kc0hfR2ZqVWI5elkwUmtKWGZ6VWVObFA5WFNOcTZiTHRFOFdKY2ZvZWMwRlFKSzBtOUZPWGVZaktWbHdsRWxJeW8zZktmeENGVU03Tm42VWVndmQ3aWdYeXJYc1dobi1sSGtrSktwNjYzbFV6aC1KcUEtSGRyQ01YRnFvdE9mSnZvUE01b1NrU2dDX2QzZXJZcjJLTWp2dWN6M3ZnTmlCd0JXbUlxYlU4b0ZxSU1BRE4tZUdqRDRFSkFuYVloZURQQXpxOHc3NXJFME0?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 18:43",
-      "timestamp": 1798742592
     },
     {
       "id": "6983081c7920",
@@ -120,19 +198,6 @@
       "timestamp": 1798739214
     },
     {
-      "id": "ae7c4510b5ef",
-      "categoria": "Criptomonedas",
-      "titulo": "Investigador de Ethereum insta a retirar fondos de protocolos de privacidad y advierte que hay 500 millones de dólares en riesgo",
-      "resumen": "Justin Drake advirtió que los pools que dependen de la curva elíptica BN254 podrían vaciarse en cuestión de días o semanas, aunque no presentó pruebas verificables públicamente.",
-      "contenido": "Justin Drake advirtió que los pools que dependen de la curva elíptica BN254 podrían vaciarse en cuestión de días o semanas, aunque no presentó pruebas verificables públicamente.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
-      "fecha": "2026-12-31 16:59",
-      "timestamp": 1798736369
-    },
-    {
       "id": "eca17e9a02a1",
       "categoria": "Nueva Tecnología",
       "titulo": "Un usuario lleva inFAMOUS a PC y consigue hasta 278 FPS con una RTX 2070 SUPER",
@@ -159,32 +224,6 @@
       "timestamp": 1798732849
     },
     {
-      "id": "9bf4b804f866",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Yucatán impulsa la ciencia y tecnología con becas y proyectos innovadores",
-      "resumen": "Yucatán impulsa la ciencia y tecnología con becas y proyectos innovadores Quadratín Michoacán",
-      "contenido": "Yucatán impulsa la ciencia y tecnología con becas y proyectos innovadores Quadratín Michoacán",
-      "fuente": "Quadratín Michoacán",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjBNcmZuSW8zU05aM19lYll4Rno4emItRmJSczdTWXBkNk1MUGhXRzRaaXQwUTB3YVVUVzAzeHR2cUQxNTNGLVU2U1lHTjdQbGw5R3BhTVZvWFpGVWlaSlI1NUpEN1NlUkhfV1RiTFMtQzBrajJZYmdUME5qUHZBcHRoai1Jc1U2Y2JxSndoVE5tcGlHLUYwRHlRbUdXYk9hVE5Oa3A0RkEwYUlpV0dzUVNHUGxQQQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjBNcmZuSW8zU05aM19lYll4Rno4emItRmJSczdTWXBkNk1MUGhXRzRaaXQwUTB3YVVUVzAzeHR2cUQxNTNGLVU2U1lHTjdQbGw5R3BhTVZvWFpGVWlaSlI1NUpEN1NlUkhfV1RiTFMtQzBrajJZYmdUME5qUHZBcHRoai1Jc1U2Y2JxSndoVE5tcGlHLUYwRHlRbUdXYk9hVE5Oa3A0RkEwYUlpV0dzUVNHUGxQQQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 16:00",
-      "timestamp": 1798732800
-    },
-    {
-      "id": "36e63957e71b",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Integrar la ciencia y la tecnología en la vida cotidiana y crear medios de vida sostenibles para las personas.",
-      "resumen": "Integrar la ciencia y la tecnología en la vida cotidiana y crear medios de vida sostenibles para las personas. Vietnam.vn",
-      "contenido": "Integrar la ciencia y la tecnología en la vida cotidiana y crear medios de vida sostenibles para las personas. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNW1iOWFFV1R3UUk4cEJHV1Z4U1NZb2Mwdnp4SlEzaHZHbVBBMG9fTWRXZll5TkhONzJ0bGlUWTZLaUxkd1dxdUtfMGpnS0tXQ1c5cVFxMjVwem11Z2xaNTAxTGtvRzVXZWJCeDZleTFmWENLVzJyT3QwRlF4bmNPWm9EM2VzQkR4UFhKZ3ZhQTZUbUpzM2NJaHl2aTJsdw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNW1iOWFFV1R3UUk4cEJHV1Z4U1NZb2Mwdnp4SlEzaHZHbVBBMG9fTWRXZll5TkhONzJ0bGlUWTZLaUxkd1dxdUtfMGpnS0tXQ1c5cVFxMjVwem11Z2xaNTAxTGtvRzVXZWJCeDZleTFmWENLVzJyT3QwRlF4bmNPWm9EM2VzQkR4UFhKZ3ZhQTZUbUpzM2NJaHl2aTJsdw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 15:52",
-      "timestamp": 1798732375
-    },
-    {
       "id": "de364e5e9b5d",
       "categoria": "Nueva Tecnología",
       "titulo": "La consola ROG Xbox Ally X esconde una forma de pasar de 42 a 75 FPS y un usuario acaba de descubrirla",
@@ -196,32 +235,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-31 15:33",
       "timestamp": 1798731186
-    },
-    {
-      "id": "c0d46284d02c",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Promover la ciencia y la tecnología como motor del crecimiento.",
-      "resumen": "Promover la ciencia y la tecnología como motor del crecimiento. Vietnam.vn",
-      "contenido": "Promover la ciencia y la tecnología como motor del crecimiento. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0lwU3RMal9LRVhhX3ZmWXlnZGVlVnJ0LVNGRVpiMEVvSm9CemEwNkhoRHRBRzJYNmdlSDM0cVphbGxveVI0TjFWUDRtc05oQUpUY1FlLV9UZFJFX0JYSzZfV2VsTTNzSG9IVExVYjQ0V21XTzZxZ3psQlhoUEp1THU2akxyS2M?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0lwU3RMal9LRVhhX3ZmWXlnZGVlVnJ0LVNGRVpiMEVvSm9CemEwNkhoRHRBRzJYNmdlSDM0cVphbGxveVI0TjFWUDRtc05oQUpUY1FlLV9UZFJFX0JYSzZfV2VsTTNzSG9IVExVYjQ0V21XTzZxZ3psQlhoUEp1THU2akxyS2M?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 14:21",
-      "timestamp": 1798726896
-    },
-    {
-      "id": "cb9fe040ff9b",
-      "categoria": "Nueva Tecnología",
-      "titulo": "El nuevo Intel Core Ultra 9 4950H aparece por sorpresa, pero su rendimiento deja mucho que desear",
-      "resumen": "Los nuevos procesadores siempre llaman la atención, sobre todo a esas personas que están esperando para renovar sus ordenadores y buscan lo último de lo último. Sin embargo, en ocasiones, no sorprenden, como ocurriría con el Intel Core Ultra 9 4950H. Y es que, ya lo hemos podido ver por sorpresa, pese a que, como...",
-      "contenido": "Los nuevos procesadores siempre llaman la atención, sobre todo a esas personas que están esperando para renovar sus ordenadores y buscan lo último de lo último. Sin embargo, en ocasiones, no sorprenden, como ocurriría con el Intel Core Ultra 9 4950H. Y es que, ya lo hemos podido ver por sorpresa, pese a que, como...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/procesadores/nuevo-intel-core-ultra-9-4950h-rendimiento/",
-      "url_original": "https://hardzone.es/noticias/procesadores/nuevo-intel-core-ultra-9-4950h-rendimiento/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 14:02",
-      "timestamp": 1798725764
     },
     {
       "id": "48aae49c163b",
@@ -248,19 +261,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-31 11:57",
       "timestamp": 1798718229
-    },
-    {
-      "id": "2d0054c5d5a4",
-      "categoria": "Nuevo Software",
-      "titulo": "Hacienda puede utilizar los pagos con tarjeta y las facturas de luz y agua para determinar en qué comunidad autónoma debe tributar un...",
-      "resumen": "Esta contribuyente tenía varias propiedades en Navarra y mantenía cuentas corrientes en esta comunidad autónoma. Su arraigo en Navarra no estaba cuestionado por Hacienda. Sin embargo, para la Agencia Tributaria era en Barcelona donde pasaba gran parte del año . Para demostrarlo, ha utilizado diversos elementos,...",
-      "contenido": "Esta contribuyente tenía varias propiedades en Navarra y mantenía cuentas corrientes en esta comunidad autónoma. Su arraigo en Navarra no estaba cuestionado por Hacienda. Sin embargo, para la Agencia Tributaria era en Barcelona donde pasaba gran parte del año . Para demostrarlo, ha utilizado diversos elementos,...",
-      "fuente": "genbeta.com",
-      "url": "https://www.genbeta.com/laboral/hacienda-puede-utilizar-pagos-tarjeta-facturas-luz-agua-para-determinar-que-comunidad-autonoma-debe-tributar-contribuyente",
-      "url_original": "https://www.genbeta.com/laboral/hacienda-puede-utilizar-pagos-tarjeta-facturas-luz-agua-para-determinar-que-comunidad-autonoma-debe-tributar-contribuyente",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 11:30",
-      "timestamp": 1798713045
     },
     {
       "id": "d6ddda06e194",
@@ -326,19 +326,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-08 08:00",
       "timestamp": 1796716800
-    },
-    {
-      "id": "b3b413f766a6",
-      "categoria": "Biotecnología",
-      "titulo": "Nicaragua se adhiere al Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología",
-      "resumen": "Nicaragua se adhiere al Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología El 19 Digital",
-      "contenido": "Nicaragua se adhiere al Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología El 19 Digital",
-      "fuente": "El 19 Digital",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWx0UldmQzNXUjNac1lDTWkzZVF6THQ0bFJoZVF2RXVJNVpqMzQzR3ZNaE5rWVFNb3A4N0NkVHRFVnk1YnJoV1JQTzh2Qm00VjFkaXVXWTVOdTROUE81bU9YQ2RBYVFuaDJaa29BOEQ4RmVlaUczbkQxaW5VMTMyNGl4UFVVOWs4cFRCdU9mZmlZS255eTBZbjFST1RjZUotclFHc0VyTVZUeU9CU0tWUnFkeDE0OVY4ZXlnVk1qcF8ySFNMb2YxMTNoNTduMU5DTThySWwwYm9vQjVvaFE?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWx0UldmQzNXUjNac1lDTWkzZVF6THQ0bFJoZVF2RXVJNVpqMzQzR3ZNaE5rWVFNb3A4N0NkVHRFVnk1YnJoV1JQTzh2Qm00VjFkaXVXWTVOdTROUE81bU9YQ2RBYVFuaDJaa29BOEQ4RmVlaUczbkQxaW5VMTMyNGl4UFVVOWs4cFRCdU9mZmlZS255eTBZbjFST1RjZUotclFHc0VyTVZUeU9CU0tWUnFkeDE0OVY4ZXlnVk1qcF8ySFNMb2YxMTNoNTduMU5DTThySWwwYm9vQjVvaFE?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-03 08:00",
-      "timestamp": 1796284800
     },
     {
       "id": "5ca7fb07db4e",
@@ -417,6 +404,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-29 07:00",
       "timestamp": 1793257200
+    },
+    {
+      "id": "ec41c8457687",
+      "categoria": "Biotecnología",
+      "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
+      "resumen": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
+      "contenido": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
+      "fuente": "IM Médico",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-10-20 07:00",
+      "timestamp": 1792479600
     },
     {
       "id": "98dfa37877e9",
