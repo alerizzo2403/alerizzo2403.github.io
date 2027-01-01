@@ -1,7 +1,46 @@
 {
-  "ultima_actualizacion": "2026-12-31 19:36 UTC",
+  "ultima_actualizacion": "2027-01-01 01:12 UTC",
   "total": 35,
   "noticias": [
+    {
+      "id": "9a9aae87af11",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Atienden con soporte tecnológico a más de 117 mil estudiantes en Chihuahua durante 2026",
+      "resumen": "Atienden con soporte tecnológico a más de 117 mil estudiantes en Chihuahua durante 2026 El Sol de México",
+      "contenido": "Atienden con soporte tecnológico a más de 117 mil estudiantes en Chihuahua durante 2026 El Sol de México",
+      "fuente": "El Sol de México",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUZzZFd3bTlmY0xHSjFTUmNyeG04MTBFUGxQbnZKT3pvZklzYTI2Tjlkdm82RjVET3dha1BCVVVDeU41VFBJOUhxV201eG5qM20tVDB5RTZ6SEpmR0tneTlKNkUzRHItWm5vOVpCdHdzMDBlZTUwUk5hNERDVXJWTnJybUZmSUtYXzNEX1JkdTE5Y2hjeE9YUUVSQ21USXBzMlpCbzZEbWRfOEVucTdyTGcwMThuN1pDSDhNMGRCdEJSN2FOblEtbnRXTlROSXlmV1JFMFZQalJYQQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUZzZFd3bTlmY0xHSjFTUmNyeG04MTBFUGxQbnZKT3pvZklzYTI2Tjlkdm82RjVET3dha1BCVVVDeU41VFBJOUhxV201eG5qM20tVDB5RTZ6SEpmR0tneTlKNkUzRHItWm5vOVpCdHdzMDBlZTUwUk5hNERDVXJWTnJybUZmSUtYXzNEX1JkdTE5Y2hjeE9YUUVSQ21USXBzMlpCbzZEbWRfOEVucTdyTGcwMThuN1pDSDhNMGRCdEJSN2FOblEtbnRXTlROSXlmV1JFMFZQalJYQQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-31 21:11",
+      "timestamp": 1798751475
+    },
+    {
+      "id": "e8fc00b898ac",
+      "categoria": "Nueva Tecnología",
+      "titulo": "Steam añade casi 400 juegos en poco más de dos días y más del 65% de ellos habría utilizado IA",
+      "resumen": "En los últimos 2 días se han añadido a Steam 400 juegos , sin embargo, a diferencia de otros años, la mayoría de ellos no son creados por humanos, sino por un IA, lo que hace que el mercado tenga mucho más donde elegir, pero sin la esencia de una persona detrás. Y es que sí, al final todos ellos siguen la idea de...",
+      "contenido": "En los últimos 2 días se han añadido a Steam 400 juegos , sin embargo, a diferencia de otros años, la mayoría de ellos no son creados por humanos, sino por un IA, lo que hace que el mercado tenga mucho más donde elegir, pero sin la esencia de una persona detrás. Y es que sí, al final todos ellos siguen la idea de...",
+      "fuente": "hardzone.es",
+      "url": "https://hardzone.es/noticias/juegos/steam-400-juegos-ia-2026/",
+      "url_original": "https://hardzone.es/noticias/juegos/steam-400-juegos-ia-2026/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-31 19:55",
+      "timestamp": 1798746937
+    },
+    {
+      "id": "5d5aff46e715",
+      "categoria": "Criptomonedas",
+      "titulo": "Las 30 personalidades más influyentes de Bitcoin y las criptomonedas en 2026",
+      "resumen": "Desde los grandes centros de poder mundial hasta pequeños pueblos de Latinoamérica, estas personas dejaron su huella en la historia de Bitcoin. La nota Las 30 personalidades más influyentes de Bitcoin y las criptomonedas en 2026 se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "contenido": "Desde los grandes centros de poder mundial hasta pequeños pueblos de Latinoamérica, estas personas dejaron su huella en la historia de Bitcoin. La nota Las 30 personalidades más influyentes de Bitcoin y las criptomonedas en 2026 se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas .",
+      "fuente": "criptonoticias.com",
+      "url": "https://www.criptonoticias.com/comunidad/30-personalidades-mas-influyentes-bitcoin-criptomonedas-2026/",
+      "url_original": "https://www.criptonoticias.com/comunidad/30-personalidades-mas-influyentes-bitcoin-criptomonedas-2026/",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-31 19:45",
+      "timestamp": 1798746343
+    },
     {
       "id": "eaf6de76fe36",
       "categoria": "Avances Tecnológicos",
@@ -120,6 +159,19 @@
       "timestamp": 1798732849
     },
     {
+      "id": "9bf4b804f866",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Yucatán impulsa la ciencia y tecnología con becas y proyectos innovadores",
+      "resumen": "Yucatán impulsa la ciencia y tecnología con becas y proyectos innovadores Quadratín Michoacán",
+      "contenido": "Yucatán impulsa la ciencia y tecnología con becas y proyectos innovadores Quadratín Michoacán",
+      "fuente": "Quadratín Michoacán",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjBNcmZuSW8zU05aM19lYll4Rno4emItRmJSczdTWXBkNk1MUGhXRzRaaXQwUTB3YVVUVzAzeHR2cUQxNTNGLVU2U1lHTjdQbGw5R3BhTVZvWFpGVWlaSlI1NUpEN1NlUkhfV1RiTFMtQzBrajJZYmdUME5qUHZBcHRoai1Jc1U2Y2JxSndoVE5tcGlHLUYwRHlRbUdXYk9hVE5Oa3A0RkEwYUlpV0dzUVNHUGxQQQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjBNcmZuSW8zU05aM19lYll4Rno4emItRmJSczdTWXBkNk1MUGhXRzRaaXQwUTB3YVVUVzAzeHR2cUQxNTNGLVU2U1lHTjdQbGw5R3BhTVZvWFpGVWlaSlI1NUpEN1NlUkhfV1RiTFMtQzBrajJZYmdUME5qUHZBcHRoai1Jc1U2Y2JxSndoVE5tcGlHLUYwRHlRbUdXYk9hVE5Oa3A0RkEwYUlpV0dzUVNHUGxQQQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-31 16:00",
+      "timestamp": 1798732800
+    },
+    {
       "id": "36e63957e71b",
       "categoria": "Avances Tecnológicos",
       "titulo": "Integrar la ciencia y la tecnología en la vida cotidiana y crear medios de vida sostenibles para las personas.",
@@ -146,19 +198,6 @@
       "timestamp": 1798731186
     },
     {
-      "id": "c49b3e0be21c",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Llevar la transformación digital de una escala amplia a un nivel más profundo.",
-      "resumen": "Llevar la transformación digital de una escala amplia a un nivel más profundo. Vietnam.vn",
-      "contenido": "Llevar la transformación digital de una escala amplia a un nivel más profundo. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rLV9DRjJZSDIxbmNhd0ZtRWtXN0ZfQjFnTUNDWUhETGZ5RmlMakZua0pjNFQ0T01XTF80dVBYQmdITV9PSU5NNGgwYUVFTFdiTFFWNG4wMk1FREl3cGZ3a2RRYnVlX25zeDFrbkJZTVlZSnkzWnF5WEpn?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rLV9DRjJZSDIxbmNhd0ZtRWtXN0ZfQjFnTUNDWUhETGZ5RmlMakZua0pjNFQ0T01XTF80dVBYQmdITV9PSU5NNGgwYUVFTFdiTFFWNG4wMk1FREl3cGZ3a2RRYnVlX25zeDFrbkJZTVlZSnkzWnF5WEpn?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 14:32",
-      "timestamp": 1798727520
-    },
-    {
       "id": "c0d46284d02c",
       "categoria": "Avances Tecnológicos",
       "titulo": "Promover la ciencia y la tecnología como motor del crecimiento.",
@@ -170,19 +209,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-31 14:21",
       "timestamp": 1798726896
-    },
-    {
-      "id": "6dedbbb0c1db",
-      "categoria": "Criptomonedas",
-      "titulo": "Esto es lo que ocurrió hoy en el mundo cripto",
-      "resumen": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
-      "contenido": "¿Quieres saber qué ocurrió hoy en el mundo cripto? Estas son las últimas noticias sobre tendencias y acontecimientos diarios que afectan al precio de Bitcoin, la blockchain, las DeFi, la Web3 y la regulación cripto.",
-      "fuente": "es.cointelegraph.com",
-      "url": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "url_original": "https://cointelegraph.es/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "imagen": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-      "fecha": "2026-12-31 14:10",
-      "timestamp": 1798726218
     },
     {
       "id": "cb9fe040ff9b",
@@ -198,19 +224,6 @@
       "timestamp": 1798725764
     },
     {
-      "id": "df5d8313f3ac",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Generar avances reales a través de la ciencia, la tecnología y la transformación digital.",
-      "resumen": "Generar avances reales a través de la ciencia, la tecnología y la transformación digital. Vietnam.vn",
-      "contenido": "Generar avances reales a través de la ciencia, la tecnología y la transformación digital. Vietnam.vn",
-      "fuente": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVFEVk5rYlhnQ09BaTFtVGxmdkp0VDJHUEdGcUxPejV0LVRzVU5Ka3JoTmVnTFUxeEZnc1UzUHlIY0RfUERoN1AzeHExUWJfZ2VSWDlTVzFMVlJUaUR2OEpCQUNXR3NEaEtTTnRicVZjNjBJeEZqMGtkdVJmcVlqSHlwOXJ5YndIdWFPWU1vZw?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVFEVk5rYlhnQ09BaTFtVGxmdkp0VDJHUEdGcUxPejV0LVRzVU5Ka3JoTmVnTFUxeEZnc1UzUHlIY0RfUERoN1AzeHExUWJfZ2VSWDlTVzFMVlJUaUR2OEpCQUNXR3NEaEtTTnRicVZjNjBJeEZqMGtkdVJmcVlqSHlwOXJ5YndIdWFPWU1vZw?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 13:21",
-      "timestamp": 1798723260
-    },
-    {
       "id": "48aae49c163b",
       "categoria": "Nuevo Software",
       "titulo": "Robert Lewandowski compara España con Alemania: “Cuando fui a Alemania, la gente es más cerrada porque se centra en el trabajo y en lo que...",
@@ -222,19 +235,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-31 14:00",
       "timestamp": 1798722053
-    },
-    {
-      "id": "a309e4558ea1",
-      "categoria": "Nueva Tecnología",
-      "titulo": "La memoria DDR5 empieza a desplomarse: cae un 38 % en el mercado y podría aliviar la crisis de la RAM",
-      "resumen": "Después de más de un año de subidas que han llevado el precio de la memoria RAM a niveles desorbitados, empiezan a aparecer las primeras señales de corrección en el mercado. La memoria DDR5 ha registrado una caída del 38% en su mercado al contado ( spot ), con módulos que han pasado de costar 2.200 a 1.365 dólares...",
-      "contenido": "Después de más de un año de subidas que han llevado el precio de la memoria RAM a niveles desorbitados, empiezan a aparecer las primeras señales de corrección en el mercado. La memoria DDR5 ha registrado una caída del 38% en su mercado al contado ( spot ), con módulos que han pasado de costar 2.200 a 1.365 dólares...",
-      "fuente": "hardzone.es",
-      "url": "https://hardzone.es/noticias/componentes/memoria-ddr5-cae-ciento-mercado-servidores/",
-      "url_original": "https://hardzone.es/noticias/componentes/memoria-ddr5-cae-ciento-mercado-servidores/",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-12-31 12:25",
-      "timestamp": 1798719952
     },
     {
       "id": "c36ecfd4f636",
@@ -261,6 +261,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-31 11:30",
       "timestamp": 1798713045
+    },
+    {
+      "id": "d6ddda06e194",
+      "categoria": "Biotecnología",
+      "titulo": "2026 en perspectiva",
+      "resumen": "2026 en perspectiva Genotipia",
+      "contenido": "2026 en perspectiva Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XdFY5VE5GekNHZkNXV1pPYTI1TkNLeXRMbVI0XzJNZEZ2Wk5Yd0lsblc1dTdBWXhVbHQtQTEzUXo1WmZ3YWpGdUtnUTQyVzFTSXJnUmp0U0JDVThkT2E2ZXYzUDRvNE1CQy0wXzVIdGs?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XdFY5VE5GekNHZkNXV1pPYTI1TkNLeXRMbVI0XzJNZEZ2Wk5Yd0lsblc1dTdBWXhVbHQtQTEzUXo1WmZ3YWpGdUtnUTQyVzFTSXJnUmp0U0JDVThkT2E2ZXYzUDRvNE1CQy0wXzVIdGs?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-30 13:05",
+      "timestamp": 1798635900
     },
     {
       "id": "ab9723f7fcfb",
@@ -404,19 +417,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-29 07:00",
       "timestamp": 1793257200
-    },
-    {
-      "id": "ec41c8457687",
-      "categoria": "Biotecnología",
-      "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
-      "resumen": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
-      "contenido": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
-      "fuente": "IM Médico",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-20 07:00",
-      "timestamp": 1792479600
     },
     {
       "id": "98dfa37877e9",
