@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2027-01-01 23:21 UTC",
+  "ultima_actualizacion": "2027-01-02 04:54 UTC",
   "total": 35,
   "noticias": [
     {
@@ -12,15 +12,54 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3lIdjNqRVFTbHl5dTN2Z2RWVG9kRXFzSW9TQ0RrckVsRFJiRXlQN3IyQU5NN1ZIOTUxczVVLU5rZ2QwRnlTdzJUeXIzd1l4d0ZEdXY5OEwtTDA2YVRhYjV0d3Q5a2JKeDFWUmFCUFdIN2RUVnhOLUl5dmxfRUQ2NXpYMG4xZko3RUpJSkZGa3A5eHdscmRMUG1ELTJ4SkxsbWszUl9jSF9sbnhvcWZVcFF3dTdCVUFYNU15ZU5ZdjdPcDdQbmxJM0cya0hpUW9rbFJ5ZGNza1h4TmM?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3lIdjNqRVFTbHl5dTN2Z2RWVG9kRXFzSW9TQ0RrckVsRFJiRXlQN3IyQU5NN1ZIOTUxczVVLU5rZ2QwRnlTdzJUeXIzd1l4d0ZEdXY5OEwtTDA2YVRhYjV0d3Q5a2JKeDFWUmFCUFdIN2RUVnhOLUl5dmxfRUQ2NXpYMG4xZko3RUpJSkZGa3A5eHdscmRMUG1ELTJ4SkxsbWszUl9jSF9sbnhvcWZVcFF3dTdCVUFYNU15ZU5ZdjdPcDdQbmxJM0cya0hpUW9rbFJ5ZGNza1h4TmM?oc=5",
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 22:21",
-      "timestamp": 1798842060
+      "fecha": "2027-01-02 04:24",
+      "timestamp": 1798863869
+    },
+    {
+      "id": "6e7a70d091d1",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Aspiraciones de faro: 6 historias de personas que están dando forma al futuro de Vietnam.",
+      "resumen": "Aspiraciones de faro: 6 historias de personas que están dando forma al futuro de Vietnam. Vietnam.vn",
+      "contenido": "Aspiraciones de faro: 6 historias de personas que están dando forma al futuro de Vietnam. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdUVKb1FSckNydGJrSXNGbjJBTmM3dnZUWlJ4eUhfWXkyc1oyYjV0WUcxQUtIQWZPM0V5czN6N1lvb1lRdDZaWG1GNTRmQWdYYUxwc3FBTHJwSEdkX0UtMDlfZUdIeFFhek5HVWtiaW4xcVZ2RlFHV2sweE5xZ29VZ05XaWlmSWdBUnZnMTR1OHgweHNnOUNzWlpZN3Z2em4wVnNxTlNOeWJRZ08tYnc?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdUVKb1FSckNydGJrSXNGbjJBTmM3dnZUWlJ4eUhfWXkyc1oyYjV0WUcxQUtIQWZPM0V5czN6N1lvb1lRdDZaWG1GNTRmQWdYYUxwc3FBTHJwSEdkX0UtMDlfZUdIeFFhek5HVWtiaW4xcVZ2RlFHV2sweE5xZ29VZ05XaWlmSWdBUnZnMTR1OHgweHNnOUNzWlpZN3Z2em4wVnNxTlNOeWJRZ08tYnc?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-02 02:57",
+      "timestamp": 1798858675
+    },
+    {
+      "id": "c49d5c054bce",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Conectando recursos para el desarrollo de IA autónoma.",
+      "resumen": "Conectando recursos para el desarrollo de IA autónoma. Vietnam.vn",
+      "contenido": "Conectando recursos para el desarrollo de IA autónoma. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QYWNXTUZTT2w5N0dxTzBFaFVoVEE4RkVITzFLZnNiT2Q1MkFaSnRXRWJBdFk3RzZnR0VKMGJ3QW5VTTh1d1ZjdVlBMGdySkxMOWJ0SXZ0eEE3cUFQSm8zU3NSZ3NmLVlDWXpIV0tVMmNFZw?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QYWNXTUZTT2w5N0dxTzBFaFVoVEE4RkVITzFLZnNiT2Q1MkFaSnRXRWJBdFk3RzZnR0VKMGJ3QW5VTTh1d1ZjdVlBMGdySkxMOWJ0SXZ0eEE3cUFQSm8zU3NSZ3NmLVlDWXpIV0tVMmNFZw?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-02 02:53",
+      "timestamp": 1798858405
+    },
+    {
+      "id": "a7b3af3fcb7b",
+      "categoria": "Avances Tecnológicos",
+      "titulo": "Promover la investigación y conectar recursos para el desarrollo de la IA autónoma.",
+      "resumen": "Promover la investigación y conectar recursos para el desarrollo de la IA autónoma. Vietnam.vn",
+      "contenido": "Promover la investigación y conectar recursos para el desarrollo de la IA autónoma. Vietnam.vn",
+      "fuente": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnc5SHgxZGFGanJScnR4djc4UUlDa25LU0NZNTEtV2lTSTFzdUl0SjVjTnV3WlJya1pIbmFuX0s2eXo1RjBldVNKeVpXb19sWDBNaHF1d0x1VnVGSWMzS2ZNV2pySjVhYm5pR3p2WU5kM0hTZTRXel82TmVKQm80R1ZQWS1lV0lPS2p5UQ?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnc5SHgxZGFGanJScnR4djc4UUlDa25LU0NZNTEtV2lTSTFzdUl0SjVjTnV3WlJya1pIbmFuX0s2eXo1RjBldVNKeVpXb19sWDBNaHF1d0x1VnVGSWMzS2ZNV2pySjVhYm5pR3p2WU5kM0hTZTRXel82TmVKQm80R1ZQWS1lV0lPS2p5UQ?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2027-01-02 02:37",
+      "timestamp": 1798857445
     },
     {
       "id": "27eb898a8b5e",
       "categoria": "Avances Tecnológicos",
-      "titulo": "Ministro Yván Gil destaca los logros de Venezuela en ciencia y tecnología en 2026 - Radio Nacional de Venezuela",
-      "resumen": "Ministro Yván Gil destaca los logros de Venezuela en ciencia y tecnología en 2026 Radio Nacional de Venezuela - RNV",
-      "contenido": "Ministro Yván Gil destaca los logros de Venezuela en ciencia y tecnología en 2026 Radio Nacional de Venezuela - RNV",
+      "titulo": "Ministro Gil destaca logros del país en ciencia y tecnología - Radio Nacional de Venezuela",
+      "resumen": "Ministro Gil destaca logros del país en ciencia y tecnología Radio Nacional de Venezuela - RNV",
+      "contenido": "Ministro Gil destaca logros del país en ciencia y tecnología Radio Nacional de Venezuela - RNV",
       "fuente": "RNV",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTmM0d2IzUk9aZkVMbTBUMDRkb2ZZeW5kTjZueTlCeHN0UkpxVWZpR1NHMlhTd1RwZzFMZjdJYnVLUVJxQnZ5dEpYS1VQbEQwX1pZRUFhSHk1ODhGNTFpdXFIZmRyY2pTR0tPS3JCdEJZTkhpU3NZeWtwdVdWb2s?oc=5",
       "url_original": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJTmM0d2IzUk9aZkVMbTBUMDRkb2ZZeW5kTjZueTlCeHN0UkpxVWZpR1NHMlhTd1RwZzFMZjdJYnVLUVJxQnZ5dEpYS1VQbEQwX1pZRUFhSHk1ODhGNTFpdXFIZmRyY2pTR0tPS3JCdEJZTkhpU3NZeWtwdVdWb2s?oc=5",
@@ -66,19 +105,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2027-01-01 18:02",
       "timestamp": 1798826527
-    },
-    {
-      "id": "f6d79cc7bc2e",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Senacyt impulsó la planificación y el financiamiento científico en 2026",
-      "resumen": "Senacyt impulsó la planificación y el financiamiento científico en 2026 Agencia Guatemalteca de Noticias | AGN",
-      "contenido": "Senacyt impulsó la planificación y el financiamiento científico en 2026 Agencia Guatemalteca de Noticias | AGN",
-      "fuente": "Agencia Guatemalteca de Noticias | AGN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUY4RDRpQUh5TlREZmJXYnlxS3RUNEtaRUdCUVMxcUJkSHBHeE9TSFFWQllWTXhNT083eGlZZHhjcl80b0t1OE9iLWV4MmFMd19fNFppUFZNeDBOT0dKUmE2TWFsb3pOUXlGTlhTczhrYU9hMU9TbnYwTVRpdElFM2E4eGNyUXI3cEN4Q3h5RQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUY4RDRpQUh5TlREZmJXYnlxS3RUNEtaRUdCUVMxcUJkSHBHeE9TSFFWQllWTXhNT083eGlZZHhjcl80b0t1OE9iLWV4MmFMd19fNFppUFZNeDBOT0dKUmE2TWFsb3pOUXlGTlhTczhrYU9hMU9TbnYwTVRpdElFM2E4eGNyUXI3cEN4Q3h5RQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 18:01",
-      "timestamp": 1798826464
     },
     {
       "id": "49cf155e0159",
@@ -211,19 +237,6 @@
       "timestamp": 1798803422
     },
     {
-      "id": "1646ad555439",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "El Ministerio de Ciencia y Tecnología está decidido a lograr un avance significativo en la reforma de los procedimientos administrativos...",
-      "resumen": "El Ministerio de Ciencia y Tecnología está decidido a lograr un avance significativo en la reforma de los procedimientos administrativos basada en datos. Vietnam.vn",
-      "contenido": "El Ministerio de Ciencia y Tecnología está decidido a lograr un avance significativo en la reforma de los procedimientos administrativos basada en datos. Vietnam.vn",
-      "fuente": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGswbUpiZHVkaHFyYkhDeUVkbzNXZXAyTEhSb0VIYThZUUdmXzhMSVF5a2swZEZ3WHZRZkNtcTVtSWxLc29JV0RaZGJ0NmZnSGppMHo5ZHVtSEVaMmYwN3psX0luU1hHWjc3X093OXNQV2hVejRrSjdjRjNEVnQxSWdCWVFPUmIxZnRialYxVkROSGw1UEFyN3dPN2d3RVFvRkRUTUxNdDdJUVU?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGswbUpiZHVkaHFyYkhDeUVkbzNXZXAyTEhSb0VIYThZUUdmXzhMSVF5a2swZEZ3WHZRZkNtcTVtSWxLc29JV0RaZGJ0NmZnSGppMHo5ZHVtSEVaMmYwN3psX0luU1hHWjc3X093OXNQV2hVejRrSjdjRjNEVnQxSWdCWVFPUmIxZnRialYxVkROSGw1UEFyN3dPN2d3RVFvRkRUTUxNdDdJUVU?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 10:45",
-      "timestamp": 1798800313
-    },
-    {
       "id": "95204aaab146",
       "categoria": "Nuevo Software",
       "titulo": "Unai Simón: “Solo tengo un coche, es un Renault Vel Satis, llevo ocho años con él, y si sigo con él ocho más, mejor. Con que arranque y me...",
@@ -250,19 +263,6 @@
       "timestamp": 1798799120
     },
     {
-      "id": "19712c8e76b4",
-      "categoria": "Avances Tecnológicos",
-      "titulo": "Damion Demeter, investigador: «Los nuevos mapas de alta precisión revelan cómo se organiza el cerebro infantil»",
-      "resumen": "Damion Demeter, investigador: «Los nuevos mapas de alta precisión revelan cómo se organiza el cerebro infantil» MónTerrassa",
-      "contenido": "Damion Demeter, investigador: «Los nuevos mapas de alta precisión revelan cómo se organiza el cerebro infantil» MónTerrassa",
-      "fuente": "MónTerrassa",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSGRodjFQdHlENlZEbFVEN0JDaVcwdFFma3NRQUVsMXR5cHNuZjNPSExCeVlFMVBXRHhJeTZCSS0wc3gzaEVwOG5VQXFKX0xfbGVpZTJsU2RhdTRvNzgxS2s2U1FraGxscElkUGQ0QVhSaVNxTDZHbnE1alZrdGNnRl9yT0hJN1lIOEtCUnphR1pWUlNNaTJZN2F0MWxCd1VBY1hLdXB3NFk3aWkzbWU2dVFIX3FYZ1dOWFNRdWVSMWRvN01xQ3BRTTdudktiNnVYZVRITUgtM1daUV9TaVV3aDFCN2o3dTV4N01LU01SYVhKNXhz?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSGRodjFQdHlENlZEbFVEN0JDaVcwdFFma3NRQUVsMXR5cHNuZjNPSExCeVlFMVBXRHhJeTZCSS0wc3gzaEVwOG5VQXFKX0xfbGVpZTJsU2RhdTRvNzgxS2s2U1FraGxscElkUGQ0QVhSaVNxTDZHbnE1alZrdGNnRl9yT0hJN1lIOEtCUnphR1pWUlNNaTJZN2F0MWxCd1VBY1hLdXB3NFk3aWkzbWU2dVFIX3FYZ1dOWFNRdWVSMWRvN01xQ3BRTTdudktiNnVYZVRITUgtM1daUV9TaVV3aDFCN2o3dTV4N01LU01SYVhKNXhz?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2027-01-01 08:00",
-      "timestamp": 1798790400
-    },
-    {
       "id": "d6ddda06e194",
       "categoria": "Biotecnología",
       "titulo": "2026 en perspectiva",
@@ -287,6 +287,19 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-12-17 08:00",
       "timestamp": 1797494400
+    },
+    {
+      "id": "d2a8b63e71a6",
+      "categoria": "Biotecnología",
+      "titulo": "Bienvenidos al número 5 de Genética Médica y Genómica",
+      "resumen": "Bienvenidos al número 5 de Genética Médica y Genómica Genotipia",
+      "contenido": "Bienvenidos al número 5 de Genética Médica y Genómica Genotipia",
+      "fuente": "Genotipia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlPejc0RXBYRGUzYnlwTGxtMURMT0tKS1RSbnI1dFlXTlk4RGVBeFFZVjlvS2tKRkZnOXpXZ0N1OGtKd09VR0hGUzVKdHc5a1BCMUJxTElIendjeXl4UFAzTFdFa2xicnZ3SjJfY1UtUUhYLThtWGFrN1lSbUFkbV9MOUZmRm9PdTZVWHZpaXRkSllW?oc=5",
+      "url_original": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjlPejc0RXBYRGUzYnlwTGxtMURMT0tKS1RSbnI1dFlXTlk4RGVBeFFZVjlvS2tKRkZnOXpXZ0N1OGtKd09VR0hGUzVKdHc5a1BCMUJxTElIendjeXl4UFAzTFdFa2xicnZ3SjJfY1UtUUhYLThtWGFrN1lSbUFkbV9MOUZmRm9PdTZVWHZpaXRkSllW?oc=5",
+      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "fecha": "2026-12-16 08:00",
+      "timestamp": 1797408000
     },
     {
       "id": "9ae5db67ceee",
@@ -404,19 +417,6 @@
       "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
       "fecha": "2026-10-29 07:00",
       "timestamp": 1793257200
-    },
-    {
-      "id": "ec41c8457687",
-      "categoria": "Biotecnología",
-      "titulo": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable",
-      "resumen": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
-      "contenido": "El Longevity World Forum 2027 reúne a referentes internacionales en genética y envejecimiento saludable IM Médico",
-      "fuente": "IM Médico",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
-      "url_original": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOclI4WHljTDJ5Znd1QVlUcjNLSnNlaGhhdnE0ejF2WVZRQ3RIQVNqQ1QtWXJNYVROU0lxd1B1RUpXLXFpWkJzNjVEV0lodzNhODdOYUhqMDdVVVg2Yld4SkwyNmZRTkE2bXhZSFBzdDJ5RFhzU1BwVHpvcHp4aWtUMlpxeXJXa1ZIYTBYSWNUVk9KdGNaTjVPUl9wY0pZa3l5OW5JX0FJTW5vZEx3Y1RBUEpVQWtzaFpWbGpYaWZick5fQdIBvAFBVV95cUxQZHhjXzhrYVVPY1hyRlpteGFSc0wta3JESFhvdEtLS0pBZm5OR3MtaFdlZko4ZWdyeG56eVd3VEhpRnNyQnhmR3Ntc0lSWmlUc1BDT0FZSzRnR0dNRkxvbFZHV3BIWTlZTGxrTUY2M0h6Qng1UC1qOWRCU0F3SVdEVkdnYkZPaGQ0c0hvNFpRMEZNVkJ1UXNvcEJMa3lmSEpfZDFFNUxTc0xQanc5TjlqSzg4R1dMcGIxQmR0NQ?oc=5",
-      "imagen": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-      "fecha": "2026-10-20 07:00",
-      "timestamp": 1792479600
     },
     {
       "id": "98dfa37877e9",
